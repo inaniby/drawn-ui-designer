@@ -1,0 +1,243 @@
+{
+ "id": "synth-input",
+ "name": "合成密码框",
+ "schema": "drawlib/1.3",
+ "designSize": [
+  320,
+  180
+ ],
+ "properties": [
+  {
+   "id": "text",
+   "type": "text",
+   "default": ""
+  },
+  {
+   "id": "label",
+   "type": "text",
+   "default": "密码"
+  },
+  {
+   "id": "cancelText",
+   "type": "text",
+   "default": "取消"
+  },
+  {
+   "id": "confirmText",
+   "type": "text",
+   "default": "确认"
+  },
+  {
+   "id": "expanded",
+   "type": "boolean",
+   "default": false
+  }
+ ],
+ "events": [
+  {
+   "id": "clicked"
+  },
+  {
+   "id": "textChanged"
+  },
+  {
+   "id": "submitted"
+  },
+  {
+   "id": "confirmed"
+  },
+  {
+   "id": "cancelled"
+  },
+  {
+   "id": "focusChanged"
+  },
+  {
+   "id": "overlayChanged"
+  }
+ ],
+ "behaviors": [
+  {
+   "primitive": "textEdit",
+   "property": "text",
+   "event": "textChanged",
+   "params": {
+    "textLayer": "inputText",
+    "placeholder": "请输入密码",
+    "inputType": "password",
+    "action": "search",
+    "maxLength": 32,
+    "submitEvent": "submitted",
+    "validate": {
+     "required": true,
+     "minLength": 6
+    }
+   }
+  },
+  {
+   "primitive": "overlay",
+   "property": "expanded",
+   "event": "overlayChanged",
+   "params": {
+    "kind": "dialog",
+    "modal": true,
+    "focusTrap": false,
+    "dismissOnOutside": false,
+    "dismissOnBack": false,
+    "closeOnEvents": [
+     "cancelled"
+    ],
+    "content": [
+     "panel",
+     "confirmLabel",
+     "cancelLabel"
+    ]
+   }
+  },
+  {
+   "primitive": "focus",
+   "params": {
+    "order": [
+     "bg"
+    ],
+    "wrap": true
+   }
+  },
+  {
+   "primitive": "tap"
+  }
+ ],
+ "animations": [],
+ "layers": [
+  {
+   "id": "bg",
+   "kind": "path",
+   "shape": {
+    "type": "roundRect",
+    "rect": [
+     0,
+     0,
+     320,
+     64
+    ],
+    "radius": 8
+   },
+   "fill": {
+    "token": "surface"
+   },
+   "opacity": 1
+  },
+  {
+   "id": "label",
+   "kind": "text",
+   "rect": [
+    16,
+    6,
+    240,
+    18
+   ],
+   "bind": "label",
+   "style": "body",
+   "align": "left",
+   "opacity": 1
+  },
+  {
+   "id": "inputText",
+   "kind": "text",
+   "rect": [
+    16,
+    28,
+    288,
+    24
+   ],
+   "bind": "text",
+   "style": "body",
+   "align": "left",
+   "opacity": 1
+  },
+  {
+   "id": "panel",
+   "kind": "path",
+   "shape": {
+    "type": "roundRect",
+    "rect": [
+     20,
+     80,
+     280,
+     84
+    ],
+    "radius": 8
+   },
+   "fill": {
+    "token": "surface"
+   },
+   "opacity": 1
+  },
+  {
+   "id": "confirmLabel",
+   "kind": "text",
+   "rect": [
+    180,
+    120,
+    100,
+    24
+   ],
+   "bind": "confirmText",
+   "style": "body",
+   "align": "left",
+   "opacity": 1
+  },
+  {
+   "id": "cancelLabel",
+   "kind": "text",
+   "rect": [
+    40,
+    120,
+    100,
+    24
+   ],
+   "bind": "cancelText",
+   "style": "body",
+   "align": "left",
+   "opacity": 1
+  }
+ ],
+ "states": [
+  "normal",
+  "focused"
+ ],
+ "stateOverrides": {},
+ "variantAxes": [],
+ "variantOverrides": {},
+ "semantics": {
+  "role": "textbox",
+  "labelFrom": "label",
+  "valueFrom": "text",
+  "focusable": true,
+  "stableId": "synth-input"
+ },
+ "hitAreas": [
+  {
+   "follow": "bg",
+   "event": "clicked"
+  },
+  {
+   "rect": [
+    180,
+    110,
+    110,
+    40
+   ],
+   "event": "confirmed"
+  },
+  {
+   "rect": [
+    30,
+    110,
+    110,
+    40
+   ],
+   "event": "cancelled"
+  }
+ ]
+}

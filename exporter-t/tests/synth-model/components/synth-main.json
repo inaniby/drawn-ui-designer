@@ -1,0 +1,574 @@
+{
+ "id": "synth-main",
+ "name": "合成主件",
+ "schema": "drawlib/1.3",
+ "designSize": [
+  320,
+  240
+ ],
+ "properties": [
+  {
+   "id": "text",
+   "type": "text",
+   "default": "合成"
+  },
+  {
+   "id": "value",
+   "type": "number",
+   "default": 25
+  },
+  {
+   "id": "ratio",
+   "type": "number",
+   "default": 1
+  },
+  {
+   "id": "scrollOffset",
+   "type": "number",
+   "default": 0
+  },
+  {
+   "id": "expanded",
+   "type": "boolean",
+   "default": false
+  },
+  {
+   "id": "selected",
+   "type": "boolean",
+   "default": false
+  }
+ ],
+ "events": [
+  {
+   "id": "clicked"
+  },
+  {
+   "id": "selectionChanged"
+  },
+  {
+   "id": "valueChanged"
+  },
+  {
+   "id": "scrollChanged"
+  },
+  {
+   "id": "overlayChanged"
+  },
+  {
+   "id": "longPressed"
+  },
+  {
+   "id": "swiped"
+  },
+  {
+   "id": "dragged"
+  },
+  {
+   "id": "focusChanged"
+  }
+ ],
+ "behaviors": [
+  {
+   "primitive": "layout",
+   "params": {
+    "direction": "grid",
+    "columns": 3,
+    "gap": 6,
+    "padding": 10,
+    "align": "end",
+    "justify": "spaceBetween",
+    "items": [
+     "a",
+     "b",
+     "c",
+     "d"
+    ]
+   }
+  },
+  {
+   "primitive": "scroll",
+   "property": "scrollOffset",
+   "event": "scrollChanged",
+   "params": {
+    "axis": "horizontal",
+    "viewport": [
+     0,
+     100,
+     320,
+     80
+    ],
+    "contentSize": [
+     640,
+     80
+    ],
+    "itemSize": 80,
+    "itemCount": 4,
+    "overscan": 20,
+    "items": [
+     "e",
+     "f"
+    ]
+   }
+  },
+  {
+   "primitive": "select",
+   "property": "selected",
+   "event": "selectionChanged",
+   "params": {
+    "mode": "multiple",
+    "group": "g1",
+    "value": "v1"
+   }
+  },
+  {
+   "primitive": "valueDrag",
+   "property": "value",
+   "event": "valueChanged",
+   "params": {
+    "axis": "horizontal",
+    "min": 0,
+    "max": 50,
+    "step": 5,
+    "trackLayer": "track"
+   }
+  },
+  {
+   "primitive": "gesture",
+   "params": {
+    "kinds": [
+     "longPress",
+     "drag",
+     "swipe"
+    ],
+    "longPressMs": 500,
+    "swipeThreshold": 30
+   }
+  },
+  {
+   "primitive": "overlay",
+   "property": "expanded",
+   "event": "overlayChanged",
+   "params": {
+    "kind": "dialog",
+    "anchor": "a",
+    "modal": true,
+    "dismissOnOutside": false,
+    "dismissOnBack": false,
+    "content": [
+     "panel"
+    ]
+   }
+  },
+  {
+   "primitive": "focus",
+   "params": {
+    "order": [
+     "a"
+    ],
+    "group": "fg",
+    "wrap": true
+   }
+  },
+  {
+   "primitive": "tap"
+  }
+ ],
+ "stateMachine": {
+  "initial": "off",
+  "transitions": [
+   {
+    "from": "off",
+    "to": "on",
+    "trigger": "select",
+    "animation": "fade"
+   },
+   {
+    "from": "on",
+    "to": "off",
+    "trigger": "toggle",
+    "animation": "fade"
+   }
+  ]
+ },
+ "animations": [
+  {
+   "id": "fade",
+   "durationMs": 300,
+   "motion": "ease",
+   "trigger": "stateChange",
+   "progressBinding": {
+    "property": "ratio",
+    "min": 0,
+    "max": 2
+   },
+   "keyframes": [
+    {
+     "at": 0,
+     "layers": {
+      "a": {
+       "opacity": 0
+      }
+     }
+    },
+    {
+     "at": 1,
+     "layers": {
+      "a": {
+       "opacity": 1
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "appear",
+   "durationMs": 200,
+   "motion": "springy",
+   "trigger": "appear",
+   "keyframes": [
+    {
+     "at": 0,
+     "layers": {
+      "a": {
+       "seed": [
+        10,
+        10
+       ]
+      },
+      "b": {
+       "opacity": 0
+      }
+     }
+    },
+    {
+     "at": 1,
+     "layers": {
+      "b": {
+       "opacity": 1
+      }
+     }
+    }
+   ]
+  }
+ ],
+ "layers": [
+  {
+   "id": "a",
+   "kind": "path",
+   "shape": {
+    "type": "roundRect",
+    "rect": [
+     0,
+     0,
+     90,
+     40
+    ],
+    "radius": 8
+   },
+   "fill": {
+    "backdrop": {
+     "blur": 10,
+     "color": "#AABBCCDD",
+     "opacity": 0.5
+    }
+   },
+   "opacity": 1
+  },
+  {
+   "id": "b",
+   "kind": "path",
+   "name": "混合层",
+   "locked": true,
+   "blend": "multiply",
+   "shape": {
+    "type": "ellipse",
+    "rect": [
+     100,
+     0,
+     40,
+     40
+    ]
+   },
+   "fill": {
+    "token": "primary"
+   },
+   "opacity": 1
+  },
+  {
+   "id": "c",
+   "kind": "text",
+   "bind": "value",
+   "rect": [
+    150,
+    0,
+    60,
+    20
+   ],
+   "style": "body",
+   "align": "center",
+   "opacity": 1
+  },
+  {
+   "id": "d",
+   "kind": "path",
+   "shape": {
+    "type": "path",
+    "closed": true,
+    "anchors": [
+     [
+      220,
+      0
+     ],
+     [
+      260,
+      0
+     ],
+     [
+      240,
+      30
+     ]
+    ]
+   },
+   "fill": {
+    "gradient": {
+     "angle": 30,
+     "stops": [
+      {
+       "at": 0,
+       "token": "primary"
+      },
+      {
+       "at": 1,
+       "color": "#FF0000FF"
+      }
+     ]
+    }
+   },
+   "opacity": 0.9
+  },
+  {
+   "id": "e",
+   "kind": "instance",
+   "blend": "overlay",
+   "component": "synth-child",
+   "rect": [
+    0,
+    100,
+    80,
+    40
+   ],
+   "state": [
+    "hover"
+   ],
+   "properties": {
+    "selected": true,
+    "expanded": true,
+    "amount": 0.75,
+    "label": "子件"
+   }
+  },
+  {
+   "id": "f",
+   "kind": "text",
+   "bind": "text",
+   "rect": [
+    90,
+    110,
+    60,
+    20
+   ],
+   "style": "body",
+   "opacity": 1,
+   "positionBinding": {
+    "property": "value",
+    "min": 0,
+    "max": 50,
+    "pathLayer": "track"
+   }
+  },
+  {
+   "id": "track",
+   "kind": "path",
+   "shape": {
+    "type": "path",
+    "closed": false,
+    "anchors": [
+     [
+      10,
+      200
+     ],
+     [
+      160,
+      180
+     ],
+     [
+      310,
+      200
+     ]
+    ]
+   },
+   "fill": {
+    "token": "primary"
+   },
+   "visible": false,
+   "opacity": 1
+  },
+  {
+   "id": "panel",
+   "kind": "path",
+   "shape": {
+    "type": "roundRect",
+    "rect": [
+     60,
+     60,
+     200,
+     80
+    ],
+    "radius": 12
+   },
+   "fill": {
+    "backdrop": {
+     "blur": 14,
+     "token": "glass"
+    }
+   },
+   "opacity": 1
+  },
+  {
+   "id": "c4style",
+   "kind": "path",
+   "shape": {
+    "type": "ellipse",
+    "rect": [
+     210,
+     150,
+     90,
+     70
+    ]
+   },
+   "fill": {
+    "gradient": {
+     "type": "radial",
+     "center": [
+      0.35,
+      0.4
+     ],
+     "radius": 0.75,
+     "stops": [
+      {
+       "at": 0,
+       "color": "#FF7043FF"
+      },
+      {
+       "at": 0.6,
+       "color": "#AB47BCFF"
+      },
+      {
+       "at": 1,
+       "color": "#283593FF"
+      }
+     ]
+    }
+   },
+   "stroke": {
+    "gradient": {
+     "type": "linear",
+     "angle": 30,
+     "stops": [
+      {
+       "at": 0,
+       "color": "#00ACC1FF"
+      },
+      {
+       "at": 1,
+       "color": "#00897BFF"
+      }
+     ]
+    },
+    "width": 3,
+    "dash": {
+     "on": 8,
+     "off": 5,
+     "offset": 2
+    },
+    "cap": "round",
+    "join": "bevel",
+    "align": "outside"
+   },
+   "opacity": 1
+  }
+ ],
+ "states": [
+  "normal",
+  "hover",
+  "focused",
+  "pressed",
+  "selected",
+  "expanded",
+  "disabled"
+ ],
+ "stateOverrides": {
+  "expanded": {
+   "a": {
+    "fill": {
+     "backdrop": {
+      "blur": 6,
+      "token": "glass",
+      "opacity": 0.3
+     }
+    }
+   }
+  },
+  "selected": {
+   "b": {
+    "fill": {
+     "color": "#00FF00FF"
+    },
+    "blend": "screen"
+   }
+  },
+  "pressed": {
+   "c4style": {
+    "stroke": {
+     "color": "#111111FF"
+    }
+   }
+  }
+ },
+ "variantAxes": [
+  {
+   "id": "tone",
+   "values": [
+    "plain",
+    "accent"
+   ],
+   "default": "plain"
+  }
+ ],
+ "variantOverrides": {
+  "tone": {
+   "accent": {
+    "b": {
+     "opacity": 0.5
+    }
+   }
+  }
+ },
+ "semantics": {
+  "role": "slider",
+  "labelFrom": "text",
+  "valueFrom": "value",
+  "focusable": true,
+  "stableId": "synth-main"
+ },
+ "hitAreas": [
+  {
+   "follow": "a",
+   "event": "valueChanged"
+  },
+  {
+   "follow": "b",
+   "event": "clicked"
+  }
+ ]
+}

@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+*/build/
+*cache*/
+frames/
+judge-*/
+backup*/
+host-*/
+*.apk
+*.so
+*.mapping
+*.tlb
+.DS_Store

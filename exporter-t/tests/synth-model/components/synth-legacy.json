@@ -1,0 +1,131 @@
+{
+ "id": "synth-legacy",
+ "name": "合成旧输入",
+ "schema": "drawlib/1.3",
+ "designSize": [
+  320,
+  120
+ ],
+ "properties": [
+  {
+   "id": "text",
+   "type": "text",
+   "default": ""
+  },
+  {
+   "id": "label",
+   "type": "text",
+   "default": "备注"
+  }
+ ],
+ "events": [
+  {
+   "id": "clicked"
+  },
+  {
+   "id": "textChanged"
+  },
+  {
+   "id": "submitted"
+  }
+ ],
+ "behaviors": [
+  {
+   "primitive": "input",
+   "property": "text",
+   "params": {
+    "textLayer": "inputText",
+    "placeholder": "旧式多行输入",
+    "multiline": true,
+    "readOnly": true,
+    "inputType": "email",
+    "initialText": "初始备注",
+    "maxLength": 200,
+    "validate": {
+     "minLength": 4
+    }
+   }
+  },
+  {
+   "primitive": "focus",
+   "params": {
+    "order": [
+     "bg"
+    ],
+    "wrap": true
+   }
+  },
+  {
+   "primitive": "tap"
+  }
+ ],
+ "animations": [],
+ "layers": [
+  {
+   "id": "bg",
+   "kind": "path",
+   "shape": {
+    "type": "roundRect",
+    "rect": [
+     0,
+     0,
+     320,
+     120
+    ],
+    "radius": 8
+   },
+   "fill": {
+    "token": "surface"
+   },
+   "opacity": 1
+  },
+  {
+   "id": "label",
+   "kind": "text",
+   "rect": [
+    16,
+    6,
+    240,
+    18
+   ],
+   "bind": "label",
+   "style": "body",
+   "align": "left",
+   "opacity": 1
+  },
+  {
+   "id": "inputText",
+   "kind": "text",
+   "rect": [
+    16,
+    28,
+    288,
+    80
+   ],
+   "bind": "text",
+   "style": "body",
+   "align": "left",
+   "opacity": 1
+  }
+ ],
+ "states": [
+  "normal",
+  "focused"
+ ],
+ "stateOverrides": {},
+ "variantAxes": [],
+ "variantOverrides": {},
+ "semantics": {
+  "role": "textbox",
+  "labelFrom": "label",
+  "valueFrom": "text",
+  "focusable": true,
+  "stableId": "synth-legacy"
+ },
+ "hitAreas": [
+  {
+   "follow": "bg",
+   "event": "clicked"
+  }
+ ]
+}

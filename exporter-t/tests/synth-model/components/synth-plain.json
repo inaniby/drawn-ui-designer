@@ -1,0 +1,51 @@
+{
+ "id": "synth-plain",
+ "name": "合成素件",
+ "schema": "drawlib/1.3",
+ "designSize": [
+  100,
+  50
+ ],
+ "properties": [],
+ "events": [],
+ "behaviors": [],
+ "animations": [],
+ "layers": [
+  {
+   "id": "img",
+   "kind": "image",
+   "rect": [
+    0,
+    0,
+    50,
+    50
+   ],
+   "opacity": 1
+  },
+  {
+   "id": "shape",
+   "kind": "path",
+   "shape": {
+    "type": "ellipse",
+    "rect": [
+     50,
+     0,
+     50,
+     50
+    ]
+   },
+   "fill": {
+    "color": "#12345678"
+   },
+   "opacity": 1
+  }
+ ],
+ "states": [
+  "normal"
+ ],
+ "stateOverrides": {},
+ "variantAxes": [],
+ "variantOverrides": {},
+ "semantics": {},
+ "hitAreas": []
+}
