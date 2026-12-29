@@ -1,0 +1,126 @@
+{
+ "animations": [],
+ "behaviors": [
+  {
+   "primitive": "tap"
+  },
+  {
+   "primitive": "focus"
+  }
+ ],
+ "designSize": [
+  160,
+  56
+ ],
+ "escapeHatches": [],
+ "events": [
+  {
+   "id": "clicked"
+  }
+ ],
+ "hitAreas": [
+  {
+   "event": "clicked",
+   "follow": "bg"
+  }
+ ],
+ "id": "starter-button",
+ "layers": [
+  {
+   "fill": {
+    "token": "primary"
+   },
+   "id": "bg",
+   "kind": "path",
+   "opacity": 1,
+   "shadow": {
+    "blur": 4,
+    "dx": 0,
+    "dy": 2,
+    "opacity": 0.25,
+    "token": "shadow"
+   },
+   "shape": {
+    "radius": 12,
+    "rect": [
+     4,
+     4,
+     152,
+     48
+    ],
+    "type": "roundRect"
+   },
+   "stroke": {
+    "token": "outline",
+    "width": 1
+   }
+  },
+  {
+   "align": "center",
+   "bind": "text",
+   "id": "label",
+   "kind": "text",
+   "maxLines": 1,
+   "opacity": 1,
+   "overflow": "ellipsis",
+   "rect": [
+    16,
+    16,
+    128,
+    24
+   ],
+   "slot": "text",
+   "style": "button-text"
+  }
+ ],
+ "name": "起始按钮",
+ "properties": [
+  {
+   "default": "按钮",
+   "id": "text",
+   "type": "text"
+  }
+ ],
+ "schema": "drawlib/1.1",
+ "semantics": {
+  "focusable": true,
+  "labelFrom": "text",
+  "role": "button",
+  "stableId": "starter-button"
+ },
+ "stateOverrides": {
+  "disabled": {
+   "bg": {
+    "fill": {
+     "token": "primaryDisabled"
+    }
+   },
+   "label": {
+    "opacity": 0.6
+   }
+  },
+  "focused": {
+   "bg": {
+    "stroke": {
+     "token": "focusRing",
+     "width": 2.5
+    }
+   }
+  },
+  "pressed": {
+   "bg": {
+    "fill": {
+     "token": "primaryPressed"
+    }
+   }
+  }
+ },
+ "states": [
+  "normal",
+  "pressed",
+  "disabled",
+  "focused"
+ ],
+ "variantAxes": [],
+ "variantOverrides": {}
+}

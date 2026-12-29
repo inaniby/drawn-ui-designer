@@ -1,0 +1,196 @@
+{
+ "animations": [],
+ "behaviors": [
+  {
+   "event": "textChanged",
+   "params": {
+    "action": "none",
+    "inputType": "text",
+    "maxLength": 200,
+    "multiline": true,
+    "placeholder": "请输入多行内容",
+    "submitEvent": "submitted",
+    "textLayer": "inputText",
+    "validate": {
+     "minLength": 4
+    }
+   },
+   "primitive": "textEdit",
+   "property": "text"
+  },
+  {
+   "params": {
+    "order": [
+     "bg"
+    ],
+    "wrap": true
+   },
+   "primitive": "focus"
+  },
+  {
+   "primitive": "tap"
+  }
+ ],
+ "designSize": [
+  320,
+  132
+ ],
+ "escapeHatches": [],
+ "events": [
+  {
+   "id": "clicked"
+  },
+  {
+   "id": "textChanged"
+  },
+  {
+   "id": "submitted"
+  },
+  {
+   "id": "focusChanged"
+  }
+ ],
+ "hitAreas": [
+  {
+   "event": "clicked",
+   "follow": "bg"
+  }
+ ],
+ "id": "text-area",
+ "layers": [
+  {
+   "fill": {
+    "token": "inputSurface"
+   },
+   "id": "bg",
+   "kind": "path",
+   "opacity": 1,
+   "shape": {
+    "radius": 14,
+    "rect": [
+     0,
+     0,
+     320,
+     132
+    ],
+    "type": "roundRect"
+   },
+   "stroke": {
+    "token": "cardOutline",
+    "width": 1
+   }
+  },
+  {
+   "align": "left",
+   "bind": "label",
+   "id": "label",
+   "kind": "text",
+   "maxLines": 1,
+   "opacity": 1,
+   "overflow": "ellipsis",
+   "rect": [
+    16,
+    8,
+    240,
+    18
+   ],
+   "slot": "label",
+   "style": "input-label"
+  },
+  {
+   "align": "left",
+   "bind": "text",
+   "id": "inputText",
+   "kind": "text",
+   "maxLines": 4,
+   "opacity": 1,
+   "overflow": "wrap",
+   "rect": [
+    16,
+    32,
+    288,
+    88
+   ],
+   "slot": "text",
+   "style": "input-text"
+  }
+ ],
+ "name": "多行文本区",
+ "properties": [
+  {
+   "default": "多行文本区",
+   "id": "label",
+   "type": "text"
+  },
+  {
+   "default": "",
+   "id": "text",
+   "type": "text"
+  }
+ ],
+ "schema": "drawlib/1.3",
+ "semantics": {
+  "focusable": true,
+  "labelFrom": "label",
+  "role": "textbox",
+  "stableId": "text-area",
+  "valueFrom": "text"
+ },
+ "stateOverrides": {
+  "disabled": {
+   "bg": {
+    "opacity": 0.55
+   }
+  },
+  "expanded": {
+   "bg": {
+    "stroke": {
+     "token": "primary",
+     "width": 1.5
+    }
+   }
+  },
+  "focused": {
+   "bg": {
+    "stroke": {
+     "token": "focusRing",
+     "width": 2.5
+    }
+   }
+  },
+  "hover": {
+   "bg": {
+    "stroke": {
+     "token": "outline",
+     "width": 1.5
+    }
+   }
+  },
+  "pressed": {
+   "bg": {
+    "fill": {
+     "token": "quietLight"
+    }
+   }
+  },
+  "selected": {
+   "bg": {
+    "stroke": {
+     "token": "primary",
+     "width": 1.5
+    }
+   }
+  }
+ },
+ "states": [
+  "normal",
+  "hover",
+  "focused",
+  "pressed",
+  "selected",
+  "expanded",
+  "disabled"
+ ],
+ "variantAxes": [],
+ "variantOverrides": {}
+}

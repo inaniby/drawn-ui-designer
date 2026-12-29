@@ -1,0 +1,94 @@
+{
+ "author": "",
+ "budgets": {
+  "maxLayers": 64,
+  "maxShadowArea": 120000,
+  "maxVertices": 4096
+ },
+ "capabilities": {
+  "optional": [
+   "backdropBlur",
+   "reducedMotionSignal"
+  ],
+  "required": [
+   "pathFill",
+   "pathStroke",
+   "textDraw",
+   "hitShape",
+   "semantics",
+   "focusOrder"
+  ]
+ },
+ "components": [
+  "starter-button"
+ ],
+ "dependencies": [],
+ "examples": [
+  "starter-button"
+ ],
+ "focusOrder": [
+  "starter-button"
+ ],
+ "icons": {},
+ "id": "blanklib",
+ "motions": {
+  "easeOut": {
+   "points": [
+    0,
+    0,
+    0.58,
+    1
+   ],
+   "type": "bezier"
+  }
+ },
+ "name": "空白链路库",
+ "preview": {
+  "longText": true,
+  "scrub": true,
+  "sizes": true,
+  "states": true,
+  "themes": true
+ },
+ "root": {
+  "id": "root",
+  "name": "根容器"
+ },
+ "schema": "drawlib/1.1",
+ "textStyles": {
+  "button-text": {
+   "colorToken": "onPrimary",
+   "fontSize": 16,
+   "fontWeight": 600,
+   "letterSpacing": 0.5,
+   "lineHeight": 1.25
+  }
+ },
+ "tokens": {
+  "dark": {
+   "focusRing": "#FBBF24FF",
+   "mutedText": "#9DB0CCFF",
+   "onPrimary": "#0B1526FF",
+   "onSurface": "#E6EDF7FF",
+   "outline": "#A9C2F7FF",
+   "primary": "#7AA5F5FF",
+   "primaryDisabled": "#44557AFF",
+   "primaryPressed": "#5B8DEFFF",
+   "shadow": "#000000FF",
+   "surface": "#141A24FF"
+  },
+  "light": {
+   "focusRing": "#F59E0BFF",
+   "mutedText": "#5A6B8AFF",
+   "onPrimary": "#FFFFFFFF",
+   "onSurface": "#17233BFF",
+   "outline": "#1D4FB8FF",
+   "primary": "#2F6FEDFF",
+   "primaryDisabled": "#9DB8E8FF",
+   "primaryPressed": "#1D4FB8FF",
+   "shadow": "#1B2A4AFF",
+   "surface": "#F5F7FAFF"
+  }
+ },
+ "version": "0.1.0"
+}

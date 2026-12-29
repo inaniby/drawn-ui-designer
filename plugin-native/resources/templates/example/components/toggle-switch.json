@@ -1,0 +1,238 @@
+{
+ "animations": [],
+ "behaviors": [
+  {
+   "event": "selectionChanged",
+   "params": {
+    "mode": "toggle"
+   },
+   "primitive": "select",
+   "property": "selected"
+  },
+  {
+   "params": {
+    "order": [
+     "bg"
+    ],
+    "wrap": true
+   },
+   "primitive": "focus"
+  },
+  {
+   "primitive": "tap"
+  }
+ ],
+ "designSize": [
+  320,
+  56
+ ],
+ "escapeHatches": [],
+ "events": [
+  {
+   "id": "clicked"
+  },
+  {
+   "id": "selectionChanged"
+  },
+  {
+   "id": "focusChanged"
+  }
+ ],
+ "hitAreas": [
+  {
+   "event": "clicked",
+   "follow": "bg"
+  }
+ ],
+ "id": "toggle-switch",
+ "layers": [
+  {
+   "fill": {
+    "token": "cardSurface"
+   },
+   "id": "bg",
+   "kind": "path",
+   "opacity": 1,
+   "shape": {
+    "radius": 12,
+    "rect": [
+     0,
+     2,
+     320,
+     52
+    ],
+    "type": "roundRect"
+   },
+   "stroke": {
+    "token": "cardOutline",
+    "width": 1
+   }
+  },
+  {
+   "align": "left",
+   "bind": "text",
+   "id": "label",
+   "kind": "text",
+   "maxLines": 1,
+   "opacity": 1,
+   "overflow": "ellipsis",
+   "rect": [
+    16,
+    17,
+    220,
+    22
+   ],
+   "slot": "text",
+   "style": "row-title"
+  },
+  {
+   "fill": {
+    "token": "switchOff"
+   },
+   "id": "track",
+   "kind": "path",
+   "opacity": 1,
+   "shape": {
+    "radius": 16,
+    "rect": [
+     256,
+     12,
+     56,
+     32
+    ],
+    "type": "roundRect"
+   }
+  },
+  {
+   "fill": {
+    "token": "switchOff"
+   },
+   "id": "thumbPath",
+   "kind": "path",
+   "opacity": 1,
+   "shape": {
+    "anchors": [
+     [
+      272,
+      28
+     ],
+     [
+      296,
+      28
+     ]
+    ],
+    "closed": false,
+    "type": "path"
+   },
+   "visible": false
+  },
+  {
+   "fill": {
+    "token": "thumb"
+   },
+   "id": "thumb",
+   "kind": "path",
+   "opacity": 1,
+   "positionBinding": {
+    "max": 1,
+    "min": 0,
+    "pathLayer": "thumbPath",
+    "property": "onAmount"
+   },
+   "shape": {
+    "rect": [
+     260,
+     16,
+     24,
+     24
+    ],
+    "type": "ellipse"
+   },
+   "stroke": {
+    "token": "cardOutline",
+    "width": 1
+   }
+  }
+ ],
+ "name": "切换开关",
+ "properties": [
+  {
+   "default": "开关项",
+   "id": "text",
+   "type": "text"
+  },
+  {
+   "default": false,
+   "id": "selected",
+   "type": "boolean"
+  },
+  {
+   "default": 0,
+   "id": "onAmount",
+   "type": "number"
+  }
+ ],
+ "schema": "drawlib/1.3",
+ "semantics": {
+  "focusable": true,
+  "labelFrom": "text",
+  "role": "switch",
+  "stableId": "toggle-switch",
+  "valueFrom": "selected"
+ },
+ "stateOverrides": {
+  "disabled": {
+   "bg": {
+    "opacity": 0.55
+   }
+  },
+  "expanded": {
+   "track": {
+    "fill": {
+     "token": "switchOn"
+    }
+   }
+  },
+  "focused": {
+   "bg": {
+    "stroke": {
+     "token": "focusRing",
+     "width": 2.5
+    }
+   }
+  },
+  "hover": {
+   "bg": {
+    "stroke": {
+     "token": "outline",
+     "width": 1.5
+    }
+   }
+  },
+  "pressed": {
+   "bg": {
+    "fill": {
+     "token": "quietDeep"
+    }
+   }
+  },
+  "selected": {
+   "track": {
+    "fill": {
+     "token": "switchOn"
+    }
+   }
+  }
+ },
+ "states": [
+  "normal",
+  "hover",
+  "focused",
+  "pressed",
+  "selected",
+  "expanded",
+  "disabled"
+ ],
+ "variantAxes": [],
+ "variantOverrides": {}
+}

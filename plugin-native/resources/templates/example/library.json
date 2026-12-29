@@ -1,0 +1,404 @@
+{
+ "author": "drawlib contributors",
+ "budgets": {
+  "maxLayers": 128,
+  "maxShadowArea": 240000,
+  "maxVertices": 8192
+ },
+ "capabilities": {
+  "optional": [
+   "imageDraw",
+   "semanticBridge",
+   "reducedMotionSignal"
+  ],
+  "required": [
+   "pathFill",
+   "pathStroke",
+   "textDraw",
+   "hitShape",
+   "animationKeyframe",
+   "semantics",
+   "gradientFill",
+   "shadow",
+   "nestedInstance",
+   "variantAxis",
+   "iconDraw",
+   "focusOrder",
+   "layoutContainer",
+   "scroll",
+   "focusTraversal",
+   "selection",
+   "valueDrag",
+   "pathScrub",
+   "gesture",
+   "overlay",
+   "stateMachine",
+   "progressBinding",
+   "backdropBlur",
+   "textEdit",
+   "clipboard",
+   "rootInsets",
+   "keyboardAvoidance",
+   "imeComposition"
+  ]
+ },
+ "components": [
+  "cloud-button",
+  "badge",
+  "card",
+  "list-row",
+  "toggle-switch",
+  "value-slider",
+  "expand-panel",
+  "glass-card",
+  "scroll-list",
+  "text-field",
+  "text-area",
+  "dialog-panel"
+ ],
+ "dependencies": [],
+ "examples": [
+  "cloud-button",
+  "badge",
+  "card",
+  "list-row",
+  "toggle-switch",
+  "value-slider",
+  "expand-panel",
+  "glass-card",
+  "scroll-list",
+  "text-field",
+  "text-area",
+  "dialog-panel"
+ ],
+ "focusOrder": [
+  "cloud-button",
+  "badge",
+  "card",
+  "list-row",
+  "toggle-switch",
+  "value-slider",
+  "expand-panel",
+  "glass-card",
+  "scroll-list",
+  "text-field",
+  "text-area",
+  "dialog-panel"
+ ],
+ "icons": {
+  "check": {
+   "layers": [
+    {
+     "fill": {
+      "token": "selected"
+     },
+     "id": "check-path",
+     "kind": "path",
+     "shape": {
+      "anchors": [
+       [
+        9.5,
+        16.2
+       ],
+       [
+        4.8,
+        11.5
+       ],
+       [
+        3.4,
+        12.9
+       ],
+       [
+        9.5,
+        19
+       ],
+       [
+        20.6,
+        7.9
+       ],
+       [
+        19.2,
+        6.5
+       ]
+      ],
+      "closed": true,
+      "type": "path"
+     }
+    }
+   ],
+   "viewBox": [
+    24,
+    24
+   ]
+  },
+  "star": {
+   "layers": [
+    {
+     "fill": {
+      "token": "selected"
+     },
+     "id": "star-path",
+     "kind": "path",
+     "shape": {
+      "anchors": [
+       [
+        12,
+        2
+       ],
+       [
+        14.9,
+        8.6
+       ],
+       [
+        22,
+        9.3
+       ],
+       [
+        16.7,
+        14
+       ],
+       [
+        18.2,
+        21
+       ],
+       [
+        12,
+        17.3
+       ],
+       [
+        5.8,
+        21
+       ],
+       [
+        7.3,
+        14
+       ],
+       [
+        2,
+        9.3
+       ],
+       [
+        9.1,
+        8.6
+       ]
+      ],
+      "closed": true,
+      "type": "path"
+     }
+    }
+   ],
+   "viewBox": [
+    24,
+    24
+   ]
+  }
+ },
+ "id": "{{library_id}}",
+ "motions": {
+  "easeOut": {
+   "points": [
+    0,
+    0,
+    0.58,
+    1
+   ],
+   "type": "bezier"
+  },
+  "fade": {
+   "points": [
+    0.25,
+    0.1,
+    0.25,
+    1
+   ],
+   "type": "bezier"
+  },
+  "gentleSpring": {
+   "damping": 0.82,
+   "stiffness": 170,
+   "type": "spring"
+  }
+ },
+ "name": "{{library_name}}",
+ "preview": {
+  "longText": true,
+  "scrub": true,
+  "sizes": true,
+  "states": true,
+  "themes": true
+ },
+ "root": {
+  "darkMode": "follow",
+  "id": "root",
+  "insets": {
+   "bottom": 0,
+   "left": 0,
+   "right": 0,
+   "top": 0
+  },
+  "keyboardAvoidance": "resize",
+  "name": "根容器"
+ },
+ "schema": "drawlib/1.3",
+ "textStyles": {
+  "badge-text": {
+   "colorToken": "onSurface",
+   "fontSize": 13,
+   "fontWeight": 600,
+   "letterSpacing": 0.3,
+   "lineHeight": 1.25
+  },
+  "button-text": {
+   "colorToken": "onPrimary",
+   "fontSize": 16,
+   "fontWeight": 600,
+   "letterSpacing": 0.5,
+   "lineHeight": 1.25
+  },
+  "card-body": {
+   "colorToken": "mutedText",
+   "fontSize": 13,
+   "fontWeight": 400,
+   "letterSpacing": 0,
+   "lineHeight": 1.45
+  },
+  "card-title": {
+   "colorToken": "onSurface",
+   "fontSize": 18,
+   "fontWeight": 700,
+   "letterSpacing": 0.2,
+   "lineHeight": 1.3
+  },
+  "glass-title": {
+   "colorToken": "onSurface",
+   "fontSize": 17,
+   "fontWeight": 700,
+   "letterSpacing": 0.2,
+   "lineHeight": 1.3
+  },
+  "input-label": {
+   "colorToken": "mutedText",
+   "fontSize": 12,
+   "fontWeight": 600,
+   "letterSpacing": 0.2,
+   "lineHeight": 1.3
+  },
+  "input-text": {
+   "colorToken": "onSurface",
+   "fontSize": 16,
+   "fontWeight": 400,
+   "letterSpacing": 0,
+   "lineHeight": 1.35
+  },
+  "panel-title": {
+   "colorToken": "onSurface",
+   "fontSize": 16,
+   "fontWeight": 700,
+   "letterSpacing": 0.2,
+   "lineHeight": 1.3
+  },
+  "row-body": {
+   "colorToken": "mutedText",
+   "fontSize": 12,
+   "fontWeight": 400,
+   "letterSpacing": 0,
+   "lineHeight": 1.3
+  },
+  "row-title": {
+   "colorToken": "onSurface",
+   "fontSize": 15,
+   "fontWeight": 600,
+   "letterSpacing": 0,
+   "lineHeight": 1.3
+  }
+ },
+ "tokens": {
+  "dark": {
+   "badgeSurface": "#22304AFF",
+   "blobA": "#B45309FF",
+   "blobB": "#9D2C5FFF",
+   "cardOutline": "#33465FFF",
+   "cardSurface": "#1C2636FF",
+   "caret": "#7AA5F5FF",
+   "chevron": "#9DB0CCFF",
+   "error": "#F28B82FF",
+   "focusRing": "#FBBF24FF",
+   "glassOutline": "#46587AFF",
+   "glassTint": "#22304AFF",
+   "inputSurface": "#1C2636FF",
+   "mutedText": "#9DB0CCFF",
+   "onPrimary": "#0B1526FF",
+   "onSurface": "#E6EDF7FF",
+   "outline": "#A9C2F7FF",
+   "panelSurface": "#1C2636FF",
+   "placeholder": "#7E8FADFF",
+   "primary": "#7AA5F5FF",
+   "primaryDeep": "#4A74D6FF",
+   "primaryDisabled": "#44557AFF",
+   "primaryFocused": "#7AA5F5FF",
+   "primaryHover": "#8FB2F7FF",
+   "primaryLight": "#A9C2F7FF",
+   "primaryPressed": "#5B8DEFFF",
+   "primarySelected": "#3E63B8FF",
+   "quietDeep": "#1D2738FF",
+   "quietLight": "#2A3648FF",
+   "rowSelected": "#27406EFF",
+   "rowSurface": "#1C2636FF",
+   "scrim": "#000000FF",
+   "selected": "#34D399FF",
+   "selectedSurface": "#123B30FF",
+   "selection": "#27406EFF",
+   "shadow": "#000000FF",
+   "sliderFill": "#7AA5F5FF",
+   "sliderTrack": "#33465FFF",
+   "surface": "#141A24FF",
+   "switchOff": "#44557AFF",
+   "switchOn": "#7AA5F5FF",
+   "thumb": "#E6EDF7FF"
+  },
+  "light": {
+   "badgeSurface": "#E8EEF9FF",
+   "blobA": "#F59E0BFF",
+   "blobB": "#EC4899FF",
+   "cardOutline": "#C9D7F2FF",
+   "cardSurface": "#FFFFFFFF",
+   "caret": "#2F6FEDFF",
+   "chevron": "#5A6B8AFF",
+   "error": "#C62828FF",
+   "focusRing": "#F59E0BFF",
+   "glassOutline": "#B9CBE8FF",
+   "glassTint": "#FFFFFFFF",
+   "inputSurface": "#FFFFFFFF",
+   "mutedText": "#5A6B8AFF",
+   "onPrimary": "#FFFFFFFF",
+   "onSurface": "#17233BFF",
+   "outline": "#1D4FB8FF",
+   "panelSurface": "#FFFFFFFF",
+   "placeholder": "#8A99B5FF",
+   "primary": "#2F6FEDFF",
+   "primaryDeep": "#1D4FB8FF",
+   "primaryDisabled": "#9DB8E8FF",
+   "primaryFocused": "#2F6FEDFF",
+   "primaryHover": "#4A84F0FF",
+   "primaryLight": "#6FA1F7FF",
+   "primaryPressed": "#1D4FB8FF",
+   "primarySelected": "#123E96FF",
+   "quietDeep": "#C9D7F2FF",
+   "quietLight": "#E8EEF9FF",
+   "rowSelected": "#DCE9FDFF",
+   "rowSurface": "#FFFFFFFF",
+   "scrim": "#17233BFF",
+   "selected": "#0E7A5FFF",
+   "selectedSurface": "#D9F2E8FF",
+   "selection": "#B9D2FBFF",
+   "shadow": "#1B2A4AFF",
+   "sliderFill": "#2F6FEDFF",
+   "sliderTrack": "#C9D7F2FF",
+   "surface": "#F5F7FAFF",
+   "switchOff": "#B7C3D6FF",
+   "switchOn": "#2F6FEDFF",
+   "thumb": "#FFFFFFFF"
+  }
+ },
+ "version": "0.4.0"
+}

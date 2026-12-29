@@ -1,0 +1,371 @@
+{
+ "animations": [],
+ "behaviors": [
+  {
+   "params": {
+    "align": "center",
+    "direction": "column",
+    "gap": 0,
+    "items": [
+     "row1",
+     "row2",
+     "row3",
+     "row4",
+     "row5",
+     "row6",
+     "row7",
+     "row8"
+    ],
+    "justify": "start",
+    "padding": [
+     48,
+     0,
+     0,
+     0
+    ]
+   },
+   "primitive": "layout"
+  },
+  {
+   "event": "scrollChanged",
+   "params": {
+    "axis": "vertical",
+    "contentSize": [
+     320,
+     448
+    ],
+    "itemCount": 8,
+    "itemSize": 56,
+    "items": [
+     "row1",
+     "row2",
+     "row3",
+     "row4",
+     "row5",
+     "row6",
+     "row7",
+     "row8"
+    ],
+    "overscan": 56,
+    "viewport": [
+     0,
+     48,
+     320,
+     192
+    ]
+   },
+   "primitive": "scroll",
+   "property": "scrollOffset"
+  },
+  {
+   "params": {
+    "kinds": [
+     "drag",
+     "swipe"
+    ],
+    "swipeThreshold": 48
+   },
+   "primitive": "gesture"
+  },
+  {
+   "params": {
+    "order": [
+     "bg"
+    ],
+    "wrap": true
+   },
+   "primitive": "focus"
+  },
+  {
+   "primitive": "tap"
+  }
+ ],
+ "designSize": [
+  320,
+  240
+ ],
+ "escapeHatches": [],
+ "events": [
+  {
+   "id": "clicked"
+  },
+  {
+   "id": "scrollChanged"
+  },
+  {
+   "id": "focusChanged"
+  }
+ ],
+ "hitAreas": [
+  {
+   "event": "clicked",
+   "follow": "bg"
+  }
+ ],
+ "id": "scroll-list",
+ "layers": [
+  {
+   "fill": {
+    "token": "cardSurface"
+   },
+   "id": "bg",
+   "kind": "path",
+   "opacity": 1,
+   "shape": {
+    "radius": 14,
+    "rect": [
+     0,
+     0,
+     320,
+     240
+    ],
+    "type": "roundRect"
+   },
+   "stroke": {
+    "token": "cardOutline",
+    "width": 1
+   }
+  },
+  {
+   "align": "left",
+   "bind": "title",
+   "id": "title",
+   "kind": "text",
+   "maxLines": 1,
+   "opacity": 1,
+   "overflow": "ellipsis",
+   "rect": [
+    16,
+    12,
+    240,
+    22
+   ],
+   "slot": "title",
+   "style": "panel-title"
+  },
+  {
+   "component": "list-row",
+   "id": "row1",
+   "kind": "instance",
+   "properties": {
+    "selected": false,
+    "subtitle": "滚动列表第1项",
+    "text": "第甲行",
+    "value": "row1"
+   },
+   "rect": [
+    0,
+    48,
+    320,
+    56
+   ],
+   "state": []
+  },
+  {
+   "component": "list-row",
+   "id": "row2",
+   "kind": "instance",
+   "properties": {
+    "selected": true,
+    "subtitle": "滚动列表第2项",
+    "text": "第乙行",
+    "value": "row2"
+   },
+   "rect": [
+    0,
+    104,
+    320,
+    56
+   ],
+   "state": [
+    "selected"
+   ]
+  },
+  {
+   "component": "list-row",
+   "id": "row3",
+   "kind": "instance",
+   "properties": {
+    "selected": false,
+    "subtitle": "滚动列表第3项",
+    "text": "第丙行",
+    "value": "row3"
+   },
+   "rect": [
+    0,
+    160,
+    320,
+    56
+   ],
+   "state": []
+  },
+  {
+   "component": "list-row",
+   "id": "row4",
+   "kind": "instance",
+   "properties": {
+    "selected": false,
+    "subtitle": "滚动列表第4项",
+    "text": "第丁行",
+    "value": "row4"
+   },
+   "rect": [
+    0,
+    216,
+    320,
+    56
+   ],
+   "state": []
+  },
+  {
+   "component": "list-row",
+   "id": "row5",
+   "kind": "instance",
+   "properties": {
+    "selected": false,
+    "subtitle": "滚动列表第5项",
+    "text": "第戊行",
+    "value": "row5"
+   },
+   "rect": [
+    0,
+    272,
+    320,
+    56
+   ],
+   "state": []
+  },
+  {
+   "component": "list-row",
+   "id": "row6",
+   "kind": "instance",
+   "properties": {
+    "selected": false,
+    "subtitle": "滚动列表第6项",
+    "text": "第己行",
+    "value": "row6"
+   },
+   "rect": [
+    0,
+    328,
+    320,
+    56
+   ],
+   "state": []
+  },
+  {
+   "component": "list-row",
+   "id": "row7",
+   "kind": "instance",
+   "properties": {
+    "selected": false,
+    "subtitle": "滚动列表第7项",
+    "text": "第庚行",
+    "value": "row7"
+   },
+   "rect": [
+    0,
+    384,
+    320,
+    56
+   ],
+   "state": []
+  },
+  {
+   "component": "list-row",
+   "id": "row8",
+   "kind": "instance",
+   "properties": {
+    "selected": false,
+    "subtitle": "滚动列表第8项",
+    "text": "第辛行",
+    "value": "row8"
+   },
+   "rect": [
+    0,
+    440,
+    320,
+    56
+   ],
+   "state": []
+  }
+ ],
+ "name": "滚动列表",
+ "properties": [
+  {
+   "default": "滚动列表",
+   "id": "title",
+   "type": "text"
+  },
+  {
+   "default": 0,
+   "id": "scrollOffset",
+   "type": "number"
+  }
+ ],
+ "schema": "drawlib/1.3",
+ "semantics": {
+  "focusable": true,
+  "labelFrom": "title",
+  "role": "list",
+  "stableId": "scroll-list",
+  "valueFrom": "scrollOffset"
+ },
+ "stateOverrides": {
+  "disabled": {
+   "bg": {
+    "opacity": 0.55
+   }
+  },
+  "expanded": {
+   "bg": {
+    "stroke": {
+     "token": "primary",
+     "width": 1.5
+    }
+   }
+  },
+  "focused": {
+   "bg": {
+    "stroke": {
+     "token": "focusRing",
+     "width": 2.5
+    }
+   }
+  },
+  "hover": {
+   "bg": {
+    "stroke": {
+     "token": "outline",
+     "width": 1.5
+    }
+   }
+  },
+  "pressed": {
+   "bg": {
+    "fill": {
+     "token": "quietDeep"
+    }
+   }
+  },
+  "selected": {
+   "bg": {
+    "stroke": {
+     "token": "primary",
+     "width": 1.5
+    }
+   }
+  }
+ },
+ "states": [
+  "normal",
+  "hover",
+  "focused",
+  "pressed",
+  "selected",
+  "expanded",
+  "disabled"
+ ],
+ "variantAxes": [],
+ "variantOverrides": {}
+}

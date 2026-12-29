@@ -1,0 +1,45 @@
+{
+ "name": "链路验证库",
+ "version": "0.2.0",
+ "schemaVersion": 1,
+ "package": "绘制.chainlib",
+ "layout": "绳包/链路验证库/{lib.json,绳包.json,README.md,组件元数据.json,源代码/*.t}",
+ "sourceModel": {
+  "id": "chainlib",
+  "schema": "drawlib/1.1"
+ },
+ "componentCount": 4,
+ "paletteCount": 4,
+ "files": [
+  {
+   "path": "README.md",
+   "bytes": 276,
+   "sha256": "4e06d049e7fbae56500031f97b3083f1022262d4e56e3cbbc219c75c6210059f"
+  },
+  {
+   "path": "lib.json",
+   "bytes": 175,
+   "sha256": "77be73920d2d6ddd64dbefab6369310bfdeec621e81516ad48bf4617bb572025"
+  },
+  {
+   "path": "源代码/内核.t",
+   "bytes": 42170,
+   "sha256": "486add54de9ef96022c5889b24c13c1f1b2ee0d3792b0ee6983e99bca9e2d85b"
+  },
+  {
+   "path": "源代码/字形.t",
+   "bytes": 86723,
+   "sha256": "e3ad37b42254a680b85b8c9501ec11baa00bc4502db5c24e09cffcc30ae64427"
+  },
+  {
+   "path": "源代码/组件.t",
+   "bytes": 63900,
+   "sha256": "2c9b6ea206e4afd3624adf53ea4beccbcda4815c63e3d1ddd69bc56e72bd5bcc"
+  },
+  {
+   "path": "组件元数据.json",
+   "bytes": 62105,
+   "sha256": "9550a4060c3620c439c9eb8a88f3cb35d76c0630cbe80fcf2f09cc11d15cb96c"
+  }
+ ]
+}

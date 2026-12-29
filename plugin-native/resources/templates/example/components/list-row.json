@@ -1,0 +1,296 @@
+{
+ "animations": [],
+ "behaviors": [
+  {
+   "params": {
+    "align": "center",
+    "direction": "row",
+    "gap": 12,
+    "items": [
+     "glyph",
+     "title",
+     "chevron"
+    ],
+    "justify": "start",
+    "padding": [
+     8,
+     12,
+     8,
+     12
+    ]
+   },
+   "primitive": "layout"
+  },
+  {
+   "event": "selectionChanged",
+   "params": {
+    "group": "listRows",
+    "mode": "single",
+    "value": "row"
+   },
+   "primitive": "select",
+   "property": "selected"
+  },
+  {
+   "params": {
+    "group": "rows",
+    "order": [
+     "bg",
+     "title"
+    ],
+    "wrap": true
+   },
+   "primitive": "focus"
+  },
+  {
+   "params": {
+    "kinds": [
+     "tap",
+     "longPress",
+     "swipe"
+    ],
+    "longPressMs": 450,
+    "swipeThreshold": 48
+   },
+   "primitive": "gesture"
+  },
+  {
+   "primitive": "tap"
+  }
+ ],
+ "designSize": [
+  320,
+  56
+ ],
+ "escapeHatches": [],
+ "events": [
+  {
+   "id": "clicked"
+  },
+  {
+   "id": "selectionChanged"
+  },
+  {
+   "id": "longPressed"
+  },
+  {
+   "id": "swiped"
+  },
+  {
+   "id": "focusChanged"
+  }
+ ],
+ "hitAreas": [
+  {
+   "event": "clicked",
+   "follow": "bg"
+  }
+ ],
+ "id": "list-row",
+ "layers": [
+  {
+   "fill": {
+    "token": "rowSurface"
+   },
+   "id": "bg",
+   "kind": "path",
+   "opacity": 1,
+   "shape": {
+    "radius": 12,
+    "rect": [
+     0,
+     2,
+     320,
+     52
+    ],
+    "type": "roundRect"
+   },
+   "stroke": {
+    "token": "cardOutline",
+    "width": 1
+   }
+  },
+  {
+   "fill": {
+    "token": "mutedText"
+   },
+   "icon": "star",
+   "id": "glyph",
+   "kind": "icon",
+   "opacity": 1,
+   "rect": [
+    12,
+    16,
+    24,
+    24
+   ]
+  },
+  {
+   "align": "left",
+   "bind": "text",
+   "id": "title",
+   "kind": "text",
+   "maxLines": 1,
+   "opacity": 1,
+   "overflow": "ellipsis",
+   "rect": [
+    48,
+    18,
+    224,
+    20
+   ],
+   "slot": "text",
+   "style": "row-title"
+  },
+  {
+   "align": "left",
+   "bind": "subtitle",
+   "id": "subtitle",
+   "kind": "text",
+   "maxLines": 1,
+   "opacity": 1,
+   "overflow": "ellipsis",
+   "rect": [
+    48,
+    38,
+    224,
+    14
+   ],
+   "slot": "subtitle",
+   "style": "row-body"
+  },
+  {
+   "fill": {
+    "token": "chevron"
+   },
+   "id": "chevron",
+   "kind": "path",
+   "opacity": 1,
+   "shape": {
+    "anchors": [
+     [
+      288,
+      18
+     ],
+     [
+      300,
+      28
+     ],
+     [
+      288,
+      38
+     ],
+     [
+      284,
+      34
+     ],
+     [
+      292,
+      28
+     ],
+     [
+      284,
+      22
+     ]
+    ],
+    "closed": true,
+    "type": "path"
+   }
+  }
+ ],
+ "name": "列表行",
+ "properties": [
+  {
+   "default": "列表项",
+   "id": "text",
+   "type": "text"
+  },
+  {
+   "default": "副标题说明",
+   "id": "subtitle",
+   "type": "text"
+  },
+  {
+   "default": "row",
+   "id": "value",
+   "type": "text"
+  },
+  {
+   "default": false,
+   "id": "selected",
+   "type": "boolean"
+  }
+ ],
+ "schema": "drawlib/1.3",
+ "semantics": {
+  "focusable": true,
+  "labelFrom": "text",
+  "role": "listItem",
+  "stableId": "list-row",
+  "valueFrom": "value"
+ },
+ "stateOverrides": {
+  "disabled": {
+   "bg": {
+    "opacity": 0.55
+   }
+  },
+  "expanded": {
+   "chevron": {
+    "fill": {
+     "token": "primary"
+    }
+   }
+  },
+  "focused": {
+   "bg": {
+    "stroke": {
+     "token": "focusRing",
+     "width": 2.5
+    }
+   }
+  },
+  "hover": {
+   "bg": {
+    "stroke": {
+     "token": "outline",
+     "width": 1.5
+    }
+   }
+  },
+  "pressed": {
+   "bg": {
+    "fill": {
+     "token": "quietDeep"
+    }
+   }
+  },
+  "selected": {
+   "bg": {
+    "fill": {
+     "token": "rowSelected"
+    },
+    "stroke": {
+     "token": "primary",
+     "width": 1.5
+    }
+   },
+   "glyph": {
+    "fill": {
+     "token": "primary"
+    }
+   }
+  }
+ },
+ "states": [
+  "normal",
+  "hover",
+  "focused",
+  "pressed",
+  "selected",
+  "expanded",
+  "disabled"
+ ],
+ "variantAxes": [],
+ "variantOverrides": {}
+}

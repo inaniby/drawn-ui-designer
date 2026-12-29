@@ -1,0 +1,45 @@
+{
+ "name": "空白链路库",
+ "version": "0.1.0",
+ "schemaVersion": 1,
+ "package": "绘制.blanklib",
+ "layout": "绳包/空白链路库/{lib.json,绳包.json,README.md,组件元数据.json,源代码/*.t}",
+ "sourceModel": {
+  "id": "blanklib",
+  "schema": "drawlib/1.1"
+ },
+ "componentCount": 2,
+ "paletteCount": 2,
+ "files": [
+  {
+   "path": "README.md",
+   "bytes": 276,
+   "sha256": "7c46309182c026c13f9f982717dc16c922977dd74d24b0e475108da114d78d53"
+  },
+  {
+   "path": "lib.json",
+   "bytes": 175,
+   "sha256": "32e5ce243d5d6695a312492c14ec0c2a3d8664aa712b24660f0e7c3ae5bcf765"
+  },
+  {
+   "path": "源代码/内核.t",
+   "bytes": 42170,
+   "sha256": "9788f81e7a7adce6563764f1a6f2b2b8d8da023439b31f660f1bc3510c9ac074"
+  },
+  {
+   "path": "源代码/字形.t",
+   "bytes": 40062,
+   "sha256": "2441bae8dd829011fa35f9bd839ced48d6ecee465c75106dc08a7945e2e26910"
+  },
+  {
+   "path": "源代码/组件.t",
+   "bytes": 11096,
+   "sha256": "bfe97c6f904d37021f0be189248ffb04a45c89c36edd4f08b3eee9d6436d3057"
+  },
+  {
+   "path": "组件元数据.json",
+   "bytes": 14693,
+   "sha256": "228e117eafd6ffa83232132369f4285539b4b87dcf20e9a2f5f33361594a6070"
+  }
+ ]
+}

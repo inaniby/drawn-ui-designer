@@ -1,0 +1,222 @@
+{
+ "animations": [],
+ "behaviors": [
+  {
+   "event": "textChanged",
+   "params": {
+    "action": "done",
+    "inputType": "text",
+    "placeholder": "请输入内容",
+    "submitEvent": "submitted",
+    "textLayer": "inputText",
+    "validate": {
+     "required": true
+    }
+   },
+   "primitive": "textEdit",
+   "property": "text"
+  },
+  {
+   "params": {
+    "order": [
+     "bg"
+    ],
+    "wrap": true
+   },
+   "primitive": "focus"
+  },
+  {
+   "primitive": "tap"
+  }
+ ],
+ "designSize": [
+  320,
+  64
+ ],
+ "escapeHatches": [],
+ "events": [
+  {
+   "id": "clicked"
+  },
+  {
+   "id": "textChanged"
+  },
+  {
+   "id": "submitted"
+  },
+  {
+   "id": "focusChanged"
+  }
+ ],
+ "hitAreas": [
+  {
+   "event": "clicked",
+   "follow": "bg"
+  }
+ ],
+ "id": "text-field",
+ "layers": [
+  {
+   "fill": {
+    "token": "inputSurface"
+   },
+   "id": "bg",
+   "kind": "path",
+   "opacity": 1,
+   "shape": {
+    "radius": 12,
+    "rect": [
+     0,
+     0,
+     320,
+     64
+    ],
+    "type": "roundRect"
+   },
+   "stroke": {
+    "token": "cardOutline",
+    "width": 1
+   }
+  },
+  {
+   "align": "left",
+   "bind": "label",
+   "id": "label",
+   "kind": "text",
+   "maxLines": 1,
+   "opacity": 1,
+   "overflow": "ellipsis",
+   "rect": [
+    16,
+    6,
+    240,
+    18
+   ],
+   "slot": "label",
+   "style": "input-label"
+  },
+  {
+   "align": "left",
+   "bind": "text",
+   "id": "inputText",
+   "kind": "text",
+   "maxLines": 1,
+   "opacity": 1,
+   "overflow": "ellipsis",
+   "rect": [
+    16,
+    28,
+    288,
+    24
+   ],
+   "slot": "text",
+   "style": "input-text"
+  },
+  {
+   "fill": {
+    "token": "outline"
+   },
+   "id": "underline",
+   "kind": "path",
+   "opacity": 1,
+   "shape": {
+    "radius": 1,
+    "rect": [
+     16,
+     57,
+     288,
+     3
+    ],
+    "type": "roundRect"
+   }
+  }
+ ],
+ "name": "输入框",
+ "properties": [
+  {
+   "default": "输入框",
+   "id": "label",
+   "type": "text"
+  },
+  {
+   "default": "",
+   "id": "text",
+   "type": "text"
+  }
+ ],
+ "schema": "drawlib/1.3",
+ "semantics": {
+  "focusable": true,
+  "labelFrom": "label",
+  "role": "textbox",
+  "stableId": "text-field",
+  "valueFrom": "text"
+ },
+ "stateOverrides": {
+  "disabled": {
+   "bg": {
+    "opacity": 0.55
+   }
+  },
+  "expanded": {
+   "bg": {
+    "stroke": {
+     "token": "primary",
+     "width": 1.5
+    }
+   },
+   "underline": {
+    "fill": {
+     "token": "primary"
+    }
+   }
+  },
+  "focused": {
+   "bg": {
+    "stroke": {
+     "token": "focusRing",
+     "width": 2.5
+    }
+   },
+   "underline": {
+    "fill": {
+     "token": "primary"
+    }
+   }
+  },
+  "hover": {
+   "bg": {
+    "stroke": {
+     "token": "outline",
+     "width": 1.5
+    }
+   }
+  },
+  "pressed": {
+   "bg": {
+    "fill": {
+     "token": "quietLight"
+    }
+   }
+  },
+  "selected": {
+   "bg": {
+    "stroke": {
+     "token": "primary",
+     "width": 1.5
+    }
+   }
+  }
+ },
+ "states": [
+  "normal",
+  "hover",
+  "focused",
+  "pressed",
+  "selected",
+  "expanded",
+  "disabled"
+ ],
+ "variantAxes": [],
+ "variantOverrides": {}
+}

@@ -1,0 +1,286 @@
+{
+ "description": "新增「UI设计工程」项目类型：从空白绘制自绘 UI 组件/状态/动画（中立模型 drawlib/1.3（兼容 1/1.1/1.2）），设计器面由宿主扩展点渲染，导出绳包走本插件 .t 原生档工具链（project.toolchain），生成物直写工程根源代码/（工程即绳包工程、内核并入源代码单包打包，不建导出目录）",
+ "engine": "native",
+ "execution_modes": [
+  "worker_process"
+ ],
+ "extension": [
+  {
+   "class": "UI设计工程管理",
+   "designer_surface": {
+    "kind": "drawlib",
+    "model_dir": "模型",
+    "title": "设计组件"
+   },
+   "point": "project.manager",
+   "project_type": {
+    "build_target": "library",
+    "category": "library",
+    "create_fields": [
+     {
+      "key": "project_name",
+      "kind": "text",
+      "label": "工程名称",
+      "required": true
+     },
+     {
+      "default": "我的组件库",
+      "key": "library_name",
+      "kind": "text",
+      "label": "库名称",
+      "required": true
+     },
+     {
+      "default": "myuilib",
+      "key": "library_id",
+      "kind": "text",
+      "label": "库标识（小写字母开头，a-z0-9，连字符导出包名不合法）",
+      "required": true
+     },
+     {
+      "key": "template",
+      "kind": "template",
+      "label": "模板",
+      "required": true
+     }
+    ],
+    "identifier": "tiehuxer.ui-design",
+    "name": "UI设计工程",
+    "templates": [
+     {
+      "category": "ui-design",
+      "category_name": "UI设计",
+      "description": "drawlib/1.2 骨架：令牌（亮/暗）+ 文字样式 + 一个起始按钮，从空白画自己的 UI 库",
+      "files": [
+       {
+        "source": "resources/templates/blank/library.json",
+        "target": "模型/library.json"
+       },
+       {
+        "source": "resources/templates/blank/components/starter-button.json",
+        "target": "模型/components/starter-button.json"
+       },
+       {
+        "source": "resources/templates/blank/README.md",
+        "target": "说明.md"
+       }
+      ],
+      "id": "blank",
+      "name": "空白组件库"
+     },
+     {
+      "category": "ui-design",
+      "category_name": "UI设计",
+      "description": "十二组件示例（drawlib/1.3）：云朵按钮/徽标/卡片/列表行/开关/滑杆/展开面板/毛玻璃卡/滚动列表/输入框/多行文本区/对话面板（绘制+行为原语组合，含文本编辑/组词/键盘避让），改着学或删掉重画",
+      "files": [
+       {
+        "source": "resources/templates/example/library.json",
+        "target": "模型/library.json"
+       },
+       {
+        "source": "resources/templates/example/components/cloud-button.json",
+        "target": "模型/components/cloud-button.json"
+       },
+       {
+        "source": "resources/templates/example/components/badge.json",
+        "target": "模型/components/badge.json"
+       },
+       {
+        "source": "resources/templates/example/components/card.json",
+        "target": "模型/components/card.json"
+       },
+       {
+        "source": "resources/templates/example/components/list-row.json",
+        "target": "模型/components/list-row.json"
+       },
+       {
+        "source": "resources/templates/example/components/toggle-switch.json",
+        "target": "模型/components/toggle-switch.json"
+       },
+       {
+        "source": "resources/templates/example/components/value-slider.json",
+        "target": "模型/components/value-slider.json"
+       },
+       {
+        "source": "resources/templates/example/components/expand-panel.json",
+        "target": "模型/components/expand-panel.json"
+       },
+       {
+        "source": "resources/templates/example/components/glass-card.json",
+        "target": "模型/components/glass-card.json"
+       },
+       {
+        "source": "resources/templates/example/components/scroll-list.json",
+        "target": "模型/components/scroll-list.json"
+       },
+       {
+        "source": "resources/templates/example/components/text-field.json",
+        "target": "模型/components/text-field.json"
+       },
+       {
+        "source": "resources/templates/example/components/text-area.json",
+        "target": "模型/components/text-area.json"
+       },
+       {
+        "source": "resources/templates/example/components/dialog-panel.json",
+        "target": "模型/components/dialog-panel.json"
+       },
+       {
+        "source": "resources/templates/example/README.md",
+        "target": "说明.md"
+       }
+      ],
+      "id": "example",
+      "name": "示例组件库"
+     }
+    ],
+    "toolchain": "drawlib-export"
+   },
+   "run_configs": [
+    {
+     "action": "designer",
+     "id": "design",
+     "kind": "designer",
+     "order": 10,
+     "project_types": [
+      "tiehuxer.ui-design"
+     ],
+     "title": "设计组件"
+    },
+    {
+     "action": "custom",
+     "id": "validate",
+     "kind": "custom",
+     "order": 20,
+     "project_types": [
+      "tiehuxer.ui-design"
+     ],
+     "title": "完整性校验"
+    },
+    {
+     "action": "build_only",
+     "build_target": "library",
+     "id": "export",
+     "kind": "release",
+     "order": 30,
+     "project_types": [
+      "tiehuxer.ui-design"
+     ],
+     "title": "导出绳包",
+     "toolchain": "drawlib-export"
+    },
+    {
+     "action": "custom",
+     "id": "preview",
+     "kind": "custom",
+     "order": 40,
+     "project_types": [
+      "tiehuxer.ui-design"
+     ],
+     "title": "预览运行"
+    }
+   ]
+  },
+  {
+   "class": "UI设计工程管理",
+   "point": "domain.menu",
+   "ui": {
+    "group": "plugin",
+    "id": "validate",
+    "order": 610,
+    "title": "完整性校验（UI设计工程）",
+    "when": {
+     "project_types": [
+      "tiehuxer.ui-design"
+     ]
+    }
+   }
+  },
+  {
+   "class": "UI设计工程管理",
+   "point": "domain.menu",
+   "ui": {
+    "group": "plugin",
+    "id": "export",
+    "order": 620,
+    "title": "导出绳包说明（UI设计工程）",
+    "when": {
+     "project_types": [
+      "tiehuxer.ui-design"
+     ]
+    }
+   }
+  },
+  {
+   "class": "UI设计工程管理",
+   "point": "domain.menu",
+   "ui": {
+    "group": "plugin",
+    "id": "preview-info",
+    "order": 630,
+    "title": "预览运行说明（UI设计工程）",
+    "when": {
+     "project_types": [
+      "tiehuxer.ui-design"
+     ]
+    }
+   }
+  },
+  {
+   "class": "UI设计工程管理",
+   "editor": {
+    "file_extensions": [
+     ".json"
+    ],
+    "id": "drawlib-designer",
+    "priority": -10,
+    "title": "用组件设计器打开"
+   },
+   "point": "project.file.openWithEditor"
+  },
+  {
+   "class": "绳包导出工具链",
+   "point": "project.toolchain",
+   "tool": "drawlib-export"
+  }
+ ],
+ "id": "tiehuxer.ui-designer",
+ "main": "plugin.so",
+ "minSupport": 3,
+ "name": "UI库绘制设计器",
+ "page_size": "any",
+ "sdkVersion": 7,
+ "services": [
+  "tiehuxer.host.diagnostics",
+  "tiehuxer.host.workspace",
+  "tiehuxer.host.project",
+  "tiehuxer.host.progress"
+ ],
+ "settings": [
+  {
+   "default": "跟随系统",
+   "key": "default_theme",
+   "options": [
+    "跟随系统",
+    "亮色",
+    "暗色"
+   ],
+   "title_zh": "设计器默认主题",
+   "type": "enum"
+  },
+  {
+   "default": true,
+   "key": "validate_on_export",
+   "title_zh": "导出前先做完整性校验",
+   "type": "boolean"
+  }
+ ],
+ "target": "android-arm64-v8a",
+ "vendor": {
+  "email": "",
+  "name": "nanib",
+  "url": ""
+ },
+ "versionCode": 5,
+ "versionName": "0.5.0"
+}

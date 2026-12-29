@@ -1,0 +1,275 @@
+{
+ "author": "drawlib contributors",
+ "budgets": {
+  "maxLayers": 64,
+  "maxShadowArea": 120000,
+  "maxVertices": 4096
+ },
+ "capabilities": {
+  "optional": [
+   "backdropBlur",
+   "imeComposition",
+   "imageDraw",
+   "semanticBridge",
+   "reducedMotionSignal"
+  ],
+  "required": [
+   "pathFill",
+   "pathStroke",
+   "textDraw",
+   "hitShape",
+   "animationKeyframe",
+   "semantics",
+   "gradientFill",
+   "shadow",
+   "nestedInstance",
+   "variantAxis",
+   "iconDraw",
+   "focusOrder"
+  ]
+ },
+ "components": [
+  "cloud-button",
+  "badge",
+  "card"
+ ],
+ "dependencies": [],
+ "examples": [
+  "cloud-button",
+  "badge",
+  "card"
+ ],
+ "focusOrder": [
+  "cloud-button",
+  "badge",
+  "card"
+ ],
+ "icons": {
+  "check": {
+   "layers": [
+    {
+     "fill": {
+      "token": "selected"
+     },
+     "id": "check-path",
+     "kind": "path",
+     "shape": {
+      "anchors": [
+       [
+        9.5,
+        16.2
+       ],
+       [
+        4.8,
+        11.5
+       ],
+       [
+        3.4,
+        12.9
+       ],
+       [
+        9.5,
+        19
+       ],
+       [
+        20.6,
+        7.9
+       ],
+       [
+        19.2,
+        6.5
+       ]
+      ],
+      "closed": true,
+      "type": "path"
+     }
+    }
+   ],
+   "viewBox": [
+    24,
+    24
+   ]
+  },
+  "star": {
+   "layers": [
+    {
+     "fill": {
+      "token": "selected"
+     },
+     "id": "star-path",
+     "kind": "path",
+     "shape": {
+      "anchors": [
+       [
+        12,
+        2
+       ],
+       [
+        14.9,
+        8.6
+       ],
+       [
+        22,
+        9.3
+       ],
+       [
+        16.7,
+        14
+       ],
+       [
+        18.2,
+        21
+       ],
+       [
+        12,
+        17.3
+       ],
+       [
+        5.8,
+        21
+       ],
+       [
+        7.3,
+        14
+       ],
+       [
+        2,
+        9.3
+       ],
+       [
+        9.1,
+        8.6
+       ]
+      ],
+      "closed": true,
+      "type": "path"
+     }
+    }
+   ],
+   "viewBox": [
+    24,
+    24
+   ]
+  }
+ },
+ "id": "{{library_id}}",
+ "motions": {
+  "easeOut": {
+   "points": [
+    0,
+    0,
+    0.58,
+    1
+   ],
+   "type": "bezier"
+  },
+  "fade": {
+   "points": [
+    0.25,
+    0.1,
+    0.25,
+    1
+   ],
+   "type": "bezier"
+  },
+  "gentleSpring": {
+   "damping": 0.82,
+   "stiffness": 170,
+   "type": "spring"
+  }
+ },
+ "name": "{{library_name}}",
+ "preview": {
+  "longText": true,
+  "scrub": true,
+  "sizes": true,
+  "states": true,
+  "themes": true
+ },
+ "root": {
+  "id": "root",
+  "name": "根容器"
+ },
+ "schema": "drawlib/1.1",
+ "textStyles": {
+  "badge-text": {
+   "colorToken": "onSurface",
+   "fontSize": 13,
+   "fontWeight": 600,
+   "letterSpacing": 0.3,
+   "lineHeight": 1.25
+  },
+  "button-text": {
+   "colorToken": "onPrimary",
+   "fontSize": 16,
+   "fontWeight": 600,
+   "letterSpacing": 0.5,
+   "lineHeight": 1.25
+  },
+  "card-body": {
+   "colorToken": "mutedText",
+   "fontSize": 13,
+   "fontWeight": 400,
+   "letterSpacing": 0,
+   "lineHeight": 1.45
+  },
+  "card-title": {
+   "colorToken": "onSurface",
+   "fontSize": 18,
+   "fontWeight": 700,
+   "letterSpacing": 0.2,
+   "lineHeight": 1.3
+  }
+ },
+ "tokens": {
+  "dark": {
+   "badgeSurface": "#22304AFF",
+   "cardOutline": "#33465FFF",
+   "cardSurface": "#1C2636FF",
+   "focusRing": "#FBBF24FF",
+   "mutedText": "#9DB0CCFF",
+   "onPrimary": "#0B1526FF",
+   "onSurface": "#E6EDF7FF",
+   "outline": "#A9C2F7FF",
+   "primary": "#7AA5F5FF",
+   "primaryDeep": "#4A74D6FF",
+   "primaryDisabled": "#44557AFF",
+   "primaryFocused": "#7AA5F5FF",
+   "primaryHover": "#8FB2F7FF",
+   "primaryLight": "#A9C2F7FF",
+   "primaryPressed": "#5B8DEFFF",
+   "primarySelected": "#3E63B8FF",
+   "quietDeep": "#1D2738FF",
+   "quietLight": "#2A3648FF",
+   "selected": "#34D399FF",
+   "selectedSurface": "#123B30FF",
+   "shadow": "#000000FF",
+   "surface": "#141A24FF"
+  },
+  "light": {
+   "badgeSurface": "#E8EEF9FF",
+   "cardOutline": "#C9D7F2FF",
+   "cardSurface": "#FFFFFFFF",
+   "focusRing": "#F59E0BFF",
+   "mutedText": "#5A6B8AFF",
+   "onPrimary": "#FFFFFFFF",
+   "onSurface": "#17233BFF",
+   "outline": "#1D4FB8FF",
+   "primary": "#2F6FEDFF",
+   "primaryDeep": "#1D4FB8FF",
+   "primaryDisabled": "#9DB8E8FF",
+   "primaryFocused": "#2F6FEDFF",
+   "primaryHover": "#4A84F0FF",
+   "primaryLight": "#6FA1F7FF",
+   "primaryPressed": "#1D4FB8FF",
+   "primarySelected": "#123E96FF",
+   "quietDeep": "#C9D7F2FF",
+   "quietLight": "#E8EEF9FF",
+   "selected": "#0E7A5FFF",
+   "selectedSurface": "#D9F2E8FF",
+   "shadow": "#1B2A4AFF",
+   "surface": "#F5F7FAFF"
+  }
+ },
+ "version": "0.2.0"
+}
