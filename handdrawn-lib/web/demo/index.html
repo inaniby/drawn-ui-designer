@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>手绘风UI库 · Web Canvas 演示</title>
+<style>body{font-family:system-ui,sans-serif;margin:24px;background:#eef1f6}
+section{background:#fff;border-radius:16px;padding:16px;margin:16px 0}
+canvas{display:block;max-width:100%}small{color:#888}
+.log{color:#1763eb;min-height:1.2em;font-size:13px}</style></head>
+<body><h1>手绘风UI库 v1.0.0</h1>
+<p>drawlib 中立模型经 Web Canvas 适配器生成；点按/拖动/滚动/键盘/输入法均可交互。</p>
+<section><h2>手绘标题栏 <small>title-bar</small></h2><canvas data-component="title-bar"></canvas><p class="log" id="log-title-bar"></p></section>
+<section><h2>手绘搜索框 <small>search-box</small></h2><canvas data-component="search-box"></canvas><p class="log" id="log-search-box"></p></section>
+<section><h2>手绘按钮 <small>hand-button</small></h2><canvas data-component="hand-button"></canvas><p class="log" id="log-hand-button"></p></section>
+<section><h2>手绘卡片 <small>hand-card</small></h2><canvas data-component="hand-card"></canvas><p class="log" id="log-hand-card"></p></section>
+<section><h2>手绘开关 <small>hand-switch</small></h2><canvas data-component="hand-switch"></canvas><p class="log" id="log-hand-switch"></p></section>
+<section><h2>手绘滑杆 <small>hand-slider</small></h2><canvas data-component="hand-slider"></canvas><p class="log" id="log-hand-slider"></p></section>
+<section><h2>手绘进度条 <small>hand-progress</small></h2><canvas data-component="hand-progress"></canvas><p class="log" id="log-hand-progress"></p></section>
+<section><h2>手绘单选复选 <small>choice-group</small></h2><canvas data-component="choice-group"></canvas><p class="log" id="log-choice-group"></p></section>
+<section><h2>手绘对话框 <small>hand-dialog</small></h2><canvas data-component="hand-dialog"></canvas><p class="log" id="log-hand-dialog"></p></section>
+<section><h2>手绘列表 <small>hand-list</small></h2><canvas data-component="hand-list"></canvas><p class="log" id="log-hand-list"></p></section>
+<section><h2>手绘底部导航 <small>bottom-nav</small></h2><canvas data-component="bottom-nav"></canvas><p class="log" id="log-bottom-nav"></p></section>
+<section><h2>手绘徽标 <small>hand-badge</small></h2><canvas data-component="hand-badge"></canvas><p class="log" id="log-hand-badge"></p></section>
+<section><h2>手绘下拉列表框 <small>dropdown</small></h2><canvas data-component="dropdown"></canvas><p class="log" id="log-dropdown"></p></section>
+<script type="module">
+import lib from "../src/index.js";
+for (const canvas of document.querySelectorAll("canvas[data-component]")) {
+  const id = canvas.dataset.component;
+  lib.mount(canvas, id, { onEvent: e => {
+    document.getElementById("log-" + id).textContent =
+      e.event + " = " + JSON.stringify(e.value);
+  } });
+}
+</script></body></html>

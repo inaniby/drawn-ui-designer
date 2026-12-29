@@ -1,0 +1,52 @@
+{
+ "name": "水墨UI库",
+ "version": "1.0.0",
+ "schemaVersion": 1,
+ "package": "绘制.ink_lib",
+ "testEntry": "源代码/初始代码.t（测试入口，制作绳包打包排除）",
+ "layout": "绳包/水墨UI库/{lib.json,绳包.json,README.md,组件元数据.json,源代码/*.t}",
+ "sourceModel": {
+  "id": "ink-lib",
+  "schema": "drawlib/1.3"
+ },
+ "componentCount": 14,
+ "paletteCount": 14,
+ "dependencies": [],
+ "files": [
+  {
+   "path": "README.md",
+   "bytes": 449,
+   "sha256": "72f040d4bd9af698d42d4db7b1fd4bbefc0fc868b5df846281e34732b067d3cd"
+  },
+  {
+   "path": "lib.json",
+   "bytes": 186,
+   "sha256": "06e0ca1952384f02a886315d79834be7b6c3d9748955f4818005a96b79b4fff3"
+  },
+  {
+   "path": "源代码/内核.t",
+   "bytes": 272760,
+   "sha256": "ea0c31dcdf2b34de1c9b0e7f890113de56f2774e6293daf2b937881a0a43ba41"
+  },
+  {
+   "path": "源代码/初始代码.t",
+   "bytes": 2097,
+   "sha256": "d9aba1a19f16a4b3c00b61e8d31f104ee1110316a7971f28d429a392943a9e78"
+  },
+  {
+   "path": "源代码/字形.t",
+   "bytes": 21196,
+   "sha256": "b3ec109cad3c10d96aa61f1727109415bfa04050b5a30a95a44cd01c7bef88e3"
+  },
+  {
+   "path": "源代码/组件.t",
+   "bytes": 358834,
+   "sha256": "a16e138319c6a6f13fa6c755293162295a6121271026cf5bb66004d4aeafdfae"
+  },
+  {
+   "path": "组件元数据.json",
+   "bytes": 351863,
+   "sha256": "bc217be06d17978060d79984920c2aae33ac51fbb1a66e5a3ba5e5bb69177187"
+  }
+ ]
+}

@@ -1,0 +1,43 @@
+{
+  "name": "minilib-web",
+  "version": "0.4.0",
+  "description": "空白迷你库（drawlib Web Canvas 生成库）",
+  "type": "module",
+  "main": "src/index.js",
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "dependencies": {},
+  "drawlib": {
+    "schema": "drawlib/1.3",
+    "adapter": "web-canvas/1",
+    "components": [
+      "cloud-button",
+      "badge",
+      "card",
+      "list-row",
+      "toggle-switch",
+      "value-slider",
+      "expand-panel",
+      "glass-card",
+      "scroll-list",
+      "text-field",
+      "text-area",
+      "dialog-panel"
+    ],
+    "examples": [
+      "cloud-button",
+      "badge",
+      "card",
+      "list-row",
+      "toggle-switch",
+      "value-slider",
+      "expand-panel",
+      "glass-card",
+      "scroll-list",
+      "text-field",
+      "text-area",
+      "dialog-panel"
+    ]
+  }
+}

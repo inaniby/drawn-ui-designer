@@ -1,0 +1,45 @@
+{
+  "name": "ink-lib-web",
+  "version": "1.0.0",
+  "description": "水墨UI库（drawlib Web Canvas 生成库）",
+  "type": "module",
+  "main": "src/index.js",
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "dependencies": {},
+  "drawlib": {
+    "schema": "drawlib/1.3",
+    "adapter": "web-canvas/1",
+    "components": [
+      "ink-title-bar",
+      "ink-search",
+      "ink-button",
+      "ink-card",
+      "ink-switch",
+      "ink-slider",
+      "ink-progress",
+      "ink-radio",
+      "ink-dialog",
+      "ink-list",
+      "ink-bottom-bar",
+      "seal-badge",
+      "ink-dropdown"
+    ],
+    "examples": [
+      "ink-title-bar",
+      "ink-search",
+      "ink-button",
+      "ink-card",
+      "ink-switch",
+      "ink-slider",
+      "ink-progress",
+      "ink-radio",
+      "ink-dialog",
+      "ink-list",
+      "ink-bottom-bar",
+      "seal-badge",
+      "ink-dropdown"
+    ]
+  }
+}

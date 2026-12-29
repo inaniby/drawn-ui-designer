@@ -1,0 +1,45 @@
+{
+  "name": "handdrawn-lib-web",
+  "version": "1.0.0",
+  "description": "手绘风UI库（drawlib Web Canvas 生成库）",
+  "type": "module",
+  "main": "src/index.js",
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "dependencies": {},
+  "drawlib": {
+    "schema": "drawlib/1.3",
+    "adapter": "web-canvas/1",
+    "components": [
+      "title-bar",
+      "search-box",
+      "hand-button",
+      "hand-card",
+      "hand-switch",
+      "hand-slider",
+      "hand-progress",
+      "choice-group",
+      "hand-dialog",
+      "hand-list",
+      "bottom-nav",
+      "hand-badge",
+      "dropdown"
+    ],
+    "examples": [
+      "title-bar",
+      "search-box",
+      "hand-button",
+      "hand-card",
+      "hand-switch",
+      "hand-slider",
+      "hand-progress",
+      "choice-group",
+      "hand-dialog",
+      "hand-list",
+      "bottom-nav",
+      "hand-badge",
+      "dropdown"
+    ]
+  }
+}

@@ -1,0 +1,45 @@
+{
+ "name": "空白迷你库",
+ "version": "0.4.0",
+ "schemaVersion": 1,
+ "package": "绘制.minilib",
+ "layout": "绳包/空白迷你库/{lib.json,绳包.json,README.md,组件元数据.json,源代码/*.t}",
+ "sourceModel": {
+  "id": "minilib",
+  "schema": "drawlib/1.3"
+ },
+ "componentCount": 13,
+ "paletteCount": 13,
+ "files": [
+  {
+   "path": "README.md",
+   "bytes": 275,
+   "sha256": "b3456f3b2a7f345d0cb1cfb773eafbd4555ad32e945ef0b625bbe17d645d0b7b"
+  },
+  {
+   "path": "lib.json",
+   "bytes": 174,
+   "sha256": "490d703c59130695e8312f80ee5ae8656266235f9517b74d52dc307c96e3627a"
+  },
+  {
+   "path": "源代码/内核.t",
+   "bytes": 208514,
+   "sha256": "1290b6f8ebb0a1960cbf1471d14fda090c6cf30706a90ffed6133513d81da876"
+  },
+  {
+   "path": "源代码/字形.t",
+   "bytes": 559457,
+   "sha256": "a1599430b651b46376cf3ec65de32c0a75a6a112744c297418e34efa83665e16"
+  },
+  {
+   "path": "源代码/组件.t",
+   "bytes": 552624,
+   "sha256": "3295a4a64aba1e236a4da912a73a23a063869ab4d2350196fbe51d8e01c82e09"
+  },
+  {
+   "path": "组件元数据.json",
+   "bytes": 434842,
+   "sha256": "511ce1ec4d174e033dc883e1778772740f964ab506f9bfcf50db329f0825049f"
+  }
+ ]
+}

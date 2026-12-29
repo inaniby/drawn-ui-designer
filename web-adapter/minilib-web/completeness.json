@@ -1,0 +1,12 @@
+{
+  "issues": [
+    {
+      "code": "unmigrated-escape-hatch",
+      "severity": "warning",
+      "component": "cloud-button",
+      "message": "组件 cloud-button 逃生口 count-logic 未迁移到目标，导出差异报告须具名"
+    }
+  ],
+  "blocking": 0,
+  "warnings": 1
+}

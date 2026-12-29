@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>空白迷你库 · Web Canvas 演示</title>
+<style>body{font-family:system-ui,sans-serif;margin:24px;background:#eef1f6}
+section{background:#fff;border-radius:16px;padding:16px;margin:16px 0}
+canvas{display:block;max-width:100%}small{color:#888}
+.log{color:#1763eb;min-height:1.2em;font-size:13px}</style></head>
+<body><h1>空白迷你库 v0.4.0</h1>
+<p>drawlib 中立模型经 Web Canvas 适配器生成；点按/拖动/滚动/键盘/输入法均可交互。</p>
+<section><h2>云朵按钮 <small>cloud-button</small></h2><canvas data-component="cloud-button"></canvas><p class="log" id="log-cloud-button"></p></section>
+<section><h2>徽标 <small>badge</small></h2><canvas data-component="badge"></canvas><p class="log" id="log-badge"></p></section>
+<section><h2>卡片 <small>card</small></h2><canvas data-component="card"></canvas><p class="log" id="log-card"></p></section>
+<section><h2>列表行 <small>list-row</small></h2><canvas data-component="list-row"></canvas><p class="log" id="log-list-row"></p></section>
+<section><h2>切换开关 <small>toggle-switch</small></h2><canvas data-component="toggle-switch"></canvas><p class="log" id="log-toggle-switch"></p></section>
+<section><h2>滑杆 <small>value-slider</small></h2><canvas data-component="value-slider"></canvas><p class="log" id="log-value-slider"></p></section>
+<section><h2>展开面板 <small>expand-panel</small></h2><canvas data-component="expand-panel"></canvas><p class="log" id="log-expand-panel"></p></section>
+<section><h2>毛玻璃卡 <small>glass-card</small></h2><canvas data-component="glass-card"></canvas><p class="log" id="log-glass-card"></p></section>
+<section><h2>滚动列表 <small>scroll-list</small></h2><canvas data-component="scroll-list"></canvas><p class="log" id="log-scroll-list"></p></section>
+<section><h2>输入框 <small>text-field</small></h2><canvas data-component="text-field"></canvas><p class="log" id="log-text-field"></p></section>
+<section><h2>多行文本区 <small>text-area</small></h2><canvas data-component="text-area"></canvas><p class="log" id="log-text-area"></p></section>
+<section><h2>对话面板 <small>dialog-panel</small></h2><canvas data-component="dialog-panel"></canvas><p class="log" id="log-dialog-panel"></p></section>
+<script type="module">
+import lib from "../src/index.js";
+for (const canvas of document.querySelectorAll("canvas[data-component]")) {
+  const id = canvas.dataset.component;
+  lib.mount(canvas, id, { onEvent: e => {
+    document.getElementById("log-" + id).textContent =
+      e.event + " = " + JSON.stringify(e.value);
+  } });
+}
+</script></body></html>

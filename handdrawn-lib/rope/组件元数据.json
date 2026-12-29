@@ -1,0 +1,1284 @@
+{
+ "schema版本": 1,
+ "来源": "adapter_aster.py（中立模型 drawlib/1.3 生成）",
+ "组件数": 14,
+ "可拖放组件数": 14,
+ "属性总数": 215,
+ "事件总数": 45,
+ "配置表特殊键": [
+  "父布局",
+  "根布局",
+  "标识",
+  "语义标识"
+ ],
+ "公共属性schema": {"前段":[{"名":"左","类型":"小数","原始类型":"小数","通道":"自身","默认值":0.0,"单位":"dp","分组":"通用","可设计":false,"可读":true,"可写":false,"声明于":"绘制组件基类"},{"名":"上","类型":"小数","原始类型":"小数","通道":"自身","默认值":0.0,"单位":"dp","分组":"通用","可设计":false,"可读":true,"可写":false,"声明于":"绘制组件基类"},{"名":"实际宽度","类型":"小数","原始类型":"小数","通道":"自身","默认值":0.0,"单位":"dp","分组":"通用","可设计":false,"可读":true,"可写":false,"声明于":"绘制组件基类"},{"名":"实际高度","类型":"小数","原始类型":"小数","通道":"自身","默认值":0.0,"单位":"dp","分组":"通用","可设计":false,"可读":true,"可写":false,"声明于":"绘制组件基类"},{"名":"宽度","类型":"小数","原始类型":"小数","通道":"自身","默认值":-2,"单位":"dp","分组":"通用","可设计":true,"可读":true,"可写":true,"声明于":"绘制组件基类"},{"名":"高度","类型":"小数","原始类型":"小数","通道":"自身","默认值":-2,"单位":"dp","分组":"通用","可设计":true,"可读":true,"可写":true,"声明于":"绘制组件基类"},{"名":"可见","类型":"逻辑型","原始类型":"逻辑型","通道":"自身","默认值":true,"单位":"","分组":"通用","可设计":true,"可读":true,"可写":true,"声明于":"绘制组件基类"},{"名":"可用","类型":"逻辑型","原始类型":"逻辑型","通道":"自身","默认值":true,"单位":"","分组":"通用","可设计":true,"可读":true,"可写":true,"声明于":"绘制组件基类"}],"后段":[{"名":"选中","类型":"逻辑型","原始类型":"逻辑型","通道":"自身","默认值":false,"单位":"","分组":"状态","可设计":true,"可读":true,"可写":true,"声明于":"绘制组件基类"},{"名":"悬停","类型":"逻辑型","原始类型":"逻辑型","通道":"自身","默认值":false,"单位":"","分组":"状态","可设计":true,"可读":true,"可写":true,"声明于":"绘制组件基类"},{"名":"聚焦","类型":"逻辑型","原始类型":"逻辑型","通道":"自身","默认值":false,"单位":"","分组":"状态","可设计":true,"可读":true,"可写":true,"声明于":"绘制组件基类"},{"名":"展开","类型":"逻辑型","原始类型":"逻辑型","通道":"自身","默认值":false,"单位":"","分组":"状态","可设计":true,"可读":true,"可写":true,"声明于":"绘制组件基类"},{"名":"绑定进度","类型":"小数","原始类型":"小数","通道":"自身","默认值":0.0,"单位":"","分组":"动画","可设计":true,"可读":true,"可写":true,"声明于":"绘制组件基类"},{"名":"出现进度","类型":"小数","原始类型":"小数","通道":"自身","默认值":1.0,"单位":"","分组":"动画","可设计":true,"可读":true,"可写":true,"声明于":"绘制组件基类"}]},
+ "预览令牌": {
+  "caret": "#E5533F",
+  "cloudPaper": "#FFFDF4",
+  "coral": "#FF7A6B",
+  "coralDeep": "#E5533F",
+  "coralSoft": "#FF7A6B",
+  "error": "#E5533F",
+  "focusRing": "#3E8FC4",
+  "ink": "#3D3A33",
+  "mint": "#8FE3C0",
+  "mintDeep": "#2FA37C",
+  "mintSoft": "#8FE3C0",
+  "muted": "#8A8474",
+  "onCoral": "#FFFFFF",
+  "paper": "#FFFDF4",
+  "paperCard": "#FFF9E8",
+  "pencil": "#4E4A44",
+  "pencilSoft": "#9A958A",
+  "placeholder": "#A39B88",
+  "selected": "#2FA37C",
+  "selection": "#FFD66B",
+  "shadow": "#5A5A5A",
+  "sky": "#8ECDF0",
+  "skyDeep": "#3E8FC4",
+  "skySoft": "#8ECDF0",
+  "surface": "#FBF6E9",
+  "trackOff": "#E7E0CC",
+  "warm": "#FFD66B",
+  "warmDeep": "#D9A62E",
+  "warmSoft": "#FFD66B"
+ },
+ "绘制库": {"schema":"drawlib/1.3","id":"handdrawn-lib","version":"1.0.0","focusOrder":["title-bar","search-box","hand-button","hand-card","hand-switch","hand-slider","hand-progress","choice-group","hand-dialog","hand-list","bottom-nav","hand-badge","dropdown"],"examples":["title-bar","search-box","hand-button","hand-card","hand-switch","hand-slider","hand-progress","choice-group","hand-dialog","hand-list","bottom-nav","hand-badge","dropdown"],"dependencies":[],"budgets":{"maxLayers":192,"maxShadowArea":400000,"maxVertices":16384},"preview":{"longText":true,"scrub":true,"sizes":true,"states":true,"themes":true},"capabilities":{"optional":["semanticBridge","reducedMotionSignal","imageDraw"],"required":["pathFill","pathStroke","textDraw","hitShape","animationKeyframe","semantics","shadow","nestedInstance","variantAxis","iconDraw","focusOrder","layoutContainer","scroll","focusTraversal","selection","valueDrag","pathScrub","gesture","overlay","stateMachine","progressBinding","textEdit","clipboard","rootInsets","keyboardAvoidance","imeComposition","strokeStyle"]},"root":{"darkMode":"follow","id":"root","insets":{"bottom":0,"left":0,"right":0,"top":0},"keyboardAvoidance":"resize","name":"素描纸根容器"},"icons":["bell","check","heart","star"],"tokens":{"dark":{"caret":"#FF9A8CFF","cloudPaper":"#EDE6D4FF","coral":"#FF7A6BFF","coralDeep":"#FF9A8CFF","coralSoft":"#FF7A6BB8","error":"#FF9A8CFF","focusRing":"#8ECDF0FF","ink":"#F3ECDBFF","mint":"#8FE3C0FF","mintDeep":"#8FE3C0FF","mintSoft":"#8FE3C0B8","muted":"#B4AC99FF","onCoral":"#3D2018FF","paper":"#37342DFF","paperCard":"#3E3A32FF","pencil":"#CFC8B8FF","pencilSoft":"#8A8474FF","placeholder":"#8A8474FF","selected":"#8FE3C0FF","selection":"#FFD66B66","shadow":"#000000FF","sky":"#8ECDF0FF","skyDeep":"#8ECDF0FF","skySoft":"#8ECDF0B8","surface":"#2B2925FF","trackOff":"#55504AFF","warm":"#FFD66BFF","warmDeep":"#FFD66BFF","warmSoft":"#FFD66BB8"},"light":{"caret":"#E5533FFF","cloudPaper":"#FFFDF4FF","coral":"#FF7A6BFF","coralDeep":"#E5533FFF","coralSoft":"#FF7A6BC9","error":"#E5533FFF","focusRing":"#3E8FC4FF","ink":"#3D3A33FF","mint":"#8FE3C0FF","mintDeep":"#2FA37CFF","mintSoft":"#8FE3C0C9","muted":"#8A8474FF","onCoral":"#FFFFFFFF","paper":"#FFFDF4FF","paperCard":"#FFF9E8FF","pencil":"#4E4A44FF","pencilSoft":"#9A958AFF","placeholder":"#A39B88FF","selected":"#2FA37CFF","selection":"#FFD66B99","shadow":"#5A5A5AFF","sky":"#8ECDF0FF","skyDeep":"#3E8FC4FF","skySoft":"#8ECDF0C9","surface":"#FBF6E9FF","trackOff":"#E7E0CCFF","warm":"#FFD66BFF","warmDeep":"#D9A62EFF","warmSoft":"#FFD66BC9"}},"textStyles":{"badge":{"colorToken":"ink","fontSize":13,"fontWeight":700,"lineHeight":1.25},"body":{"colorToken":"muted","fontSize":13,"fontWeight":400,"lineHeight":1.45},"button":{"colorToken":"ink","fontSize":15,"fontWeight":700,"lineHeight":1.25},"cardTitle":{"colorToken":"ink","fontSize":19,"fontWeight":700,"lineHeight":1.3},"input":{"colorToken":"ink","fontSize":15,"fontWeight":400,"lineHeight":1.35},"label":{"colorToken":"ink","fontSize":15,"fontWeight":600,"lineHeight":1.3},"small":{"colorToken":"ink","fontSize":12,"fontWeight":500,"lineHeight":1.3},"title":{"colorToken":"ink","fontSize":18,"fontWeight":700,"lineHeight":1.3}},"motions":{"easeOut":{"points":[0,0,0.58,1],"type":"bezier"},"fade":{"points":[0.25,0.1,0.25,1],"type":"bezier"},"gentleSpring":{"damping":0.82,"stiffness":170,"type":"spring"},"linear":{"points":[0,0,1,1],"type":"bezier"}}},
+ "组件注册表": [
+  {
+   "种": "素描纸根容器",
+   "名": "素描纸根容器",
+   "种类": "绘制",
+   "分组": "绘制",
+   "父类": "绘制根布局",
+   "容器": true,
+   "抽象": false,
+   "内部": false,
+   "可拖放": true,
+   "说明": "手绘风UI库根容器",
+   "来源": "adapter_aster.py 生成",
+   "行为": [
+    {
+     "primitive": "rootContainer"
+    }
+   ],
+   "公共属性段": [
+    "前段"
+   ],
+   "属性schema": [],
+   "事件集": [],
+   "默认属性": {
+    "宽度": -2,
+    "高度": -2,
+    "可见": true,
+    "可用": true
+   },
+   "示例属性": {}
+  },
+  {
+   "种": "手绘标题栏",
+   "名": "手绘标题栏",
+   "种类": "绘制",
+   "分组": "绘制",
+   "父类": "绘制组件基类",
+   "容器": false,
+   "抽象": false,
+   "内部": false,
+   "可拖放": true,
+   "说明": "手绘标题栏",
+   "来源": "adapter_aster.py 生成",
+   "行为": [
+    {
+     "primitive": "tap"
+    },
+    {
+     "params": {
+      "order": [
+       "bg"
+      ],
+      "wrap": true
+     },
+     "primitive": "focus"
+    },
+    {
+     "params": {
+      "kinds": [
+       "tap"
+      ]
+     },
+     "primitive": "gesture"
+    }
+   ],
+   "语义": {
+    "focusable": true,
+    "labelFrom": "text",
+    "role": "button",
+    "stableId": "title-bar"
+   },
+   "状态机": null,
+   "焦点序": 0,
+   "公共属性段": [
+    "前段",
+    "后段"
+   ],
+   "属性schema": [{"名":"文字","类型":"文本","原始类型":"文本","通道":"自身","默认值":"我的小旅行","单位":"","分组":"绘制","可设计":true,"可读":true,"可写":true,"适用":["手绘标题栏"],"声明于":"手绘标题栏"},{"名":"色调","类型":"文本","原始类型":"文本","通道":"自身","默认值":"plain","单位":"","分组":"变体","可设计":true,"可读":true,"可写":true,"可选值":["plain","sky"],"适用":["手绘标题栏"],"声明于":"手绘标题栏"}],
+   "事件集": [
+    {
+     "名": "被单击",
+     "签名": "被单击()"
+    },
+    {
+     "名": "backClicked",
+     "签名": "backClicked()"
+    },
+    {
+     "名": "actionClicked",
+     "签名": "actionClicked()"
+    }
+   ],
+   "默认属性": {
+    "宽度": 340,
+    "高度": 64,
+    "可见": true,
+    "可用": true
+   },
+   "示例属性": {},
+   "预览形态": "按钮",
+   "绘制预览": {"schema":"drawlib-preview/1.3","markers":[],"behaviors":[{"primitive":"tap"},{"params":{"order":["bg"],"wrap":true},"primitive":"focus"},{"params":{"kinds":["tap"]},"primitive":"gesture"}],"stateMachine":null,"semantics":{"focusable":true,"labelFrom":"text","role":"button","stableId":"title-bar"},"designSize":[340,64],"layers":[{"id":"bg","kind":"path","顶点引用":[0,0,64],"fill":{"token":"paperCard"},"stroke":{"cap":"round","join":"round","token":"pencil","width":2.05},"shadow":{"blur":5.0,"dx":3,"dy":4,"opacity":0.13,"token":"shadow"},"constraints":null,"opacity":1.0,"backdrop":false,"layout":false,"scroll":false,"overlay":false,"textEdit":false,"positionBinding":null,"visible":true},{"id":"bgInner","kind":"path","顶点引用":[1,0,64],"fill":null,"stroke":{"cap":"round","join":"round","token":"pencilSoft","width":1.05},"shadow":null,"constraints":null,"opacity":0.38,"backdrop":false,"layout":false,"scroll":false,"overlay":false,"textEdit":false,"positionBinding":null,"visible":true},{"id":"bgScribble","kind":"path","顶点引用":[2,0,64],"fill":{"token":"pencilSoft"},"stroke":null,"shadow":null,"constraints":null,"opacity":0.2,"backdrop":false,"layout":false,"scroll":false,"overlay":false,"textEdit":false,"positionBinding":null,"visible":true},{"id":"backBtn","kind":"path","顶点引用":[3,0,64],"fill":{"token":"paper"},"stroke":{"cap":"round","join":"round","token":"pencil","width":1.9},"shadow":null,"constraints":null,"opacity":1.0,"backdrop":false,"layout":false,"scroll":false,"overlay":false,"textEdit":false,"positionBinding":null,"visible":true},{"id":"backChevron","kind":"path","顶点引用":[4,0,64],"fill":{"token":"pencil"},"stroke":null,"shadow":null,"constraints":null,"opacity":1.0,"backdrop":false,"layout":false,"scroll":false,"overlay":false,"textEdit":false,"positionBinding":null,"visible":true},{"id":"title","kind":"text","rect":[70,20,200,26],"content":"内部文字","fill":{"token":"ink"},"fontSize":18,"align":"center","opacity":1,"backdrop":false,"layout":false,"scroll":false,"overlay":false,"textEdit":false,"positionBinding":null,"visible":true},{"id":"titleUnderline","kind":"path","顶点引用":[6,0,64],"fill":{"token":"coral"},"stroke":null,"shadow":null,"constraints":null,"opacity":0.85,"backdrop":false,"layout":false,"scroll":false,"overlay":false,"textEdit":false,"positionBinding":null,"visible":true},{"id":"bell","kind":"path","顶点引用":[7,0,64],"fill":{"token":"pencil"},"stroke":null,"shadow":null,"constraints":null,"opacity":1,"backdrop":false,"layout":false,"scroll":false,"overlay":false,"textEdit":false,"positionBinding":null,"visible":true},{"id":"bellDot","kind":"path","顶点引用":[8,0,64],"fill":{"token":"coral"},"stroke":{"cap":"round","join":"round","token":"pencil","width":1.4},"shadow":null,"constraints":null,"opacity":1.0,"backdrop":false,"layout":false,"scroll":false,"overlay":false,"textEdit":false,"positionBinding":null,"visible":true},{"id":"dots","kind":"text","rect":[306,22,22,20],"content":"[[···]]","fill":{"token":"ink"},"fontSize":18,"align":"center","opacity":1,"backdrop":false,"layout":false,"scroll":false,"overlay":false,"textEdit":false,"positionBinding":null,"visible":true},{"id":"starDoodle","kind":"path","顶点引用":[10,0,64],"fill":{"token":"warm"},"stroke":{"cap":"round","join":"round","token":"pencil","width":1.2},"shadow":null,"constraints":null,"opacity":1.0,"backdrop":false,"layout":false,"scroll":false,"overlay":false,"textEdit":false,"positionBinding":null,"visible":true}],"states":["normal","hover","focused","pressed","selected","expanded","disabled"],"stateOverrides":{"disabled":{"bg":{"opacity":0.45}},"expanded":{"bg":{"stroke":{"token":"mintDeep","width":2.8}}},"focused":{"bg":{"stroke":{"token":"skyDeep","width":3.0}}},"hover":{"bg":{"stroke":{"token":"pencil","width":2.8}}},"pressed":{"bg":{"opacity":0.82}},"selected":{"bg":{"stroke":{"token":"coralDeep","width":2.8}}}},"variantAxes":[{"default":"plain","id":"tone","values":["plain","sky"]}],"variantOverrides":{"tone":{"sky":{"bg":{"fill":{"token":"skySoft"}}}}},"appear":{"durationMs":320,"motion":"gentleSpring","keyframes":[{"at":0,"layers":{"bg":{"born":"seed","seed":[170,32]}}},{"at":1,"layers":{"bg":{"rest":true}}}]}}
+  },
+  {
+   "种": "手绘搜索框",
+   "名": "手绘搜索框",
+   "种类": "绘制",
+   "分组": "绘制",
+   "父类": "绘制组件基类",
+   "容器": false,
+   "抽象": false,
+   "内部": false,
+   "可拖放": true,
+   "说明": "手绘搜索框",
+   "来源": "adapter_aster.py 生成",
+   "行为": [
+    {
+     "event": "textChanged",
+     "params": {
+      "action": "search",
+      "inputType": "search",
+      "placeholder": "搜索组件、灵感、笔记…",
+      "submitEvent": "submitted",
+      "textLayer": "inputText"
+     },
+     "primitive": "textEdit",
+     "property": "text"
+    },
+    {
+     "params": {
+      "order": [
+       "bg"
+      ],
+      "wrap": true
+     },
+     "primitive": "focus"
+    },
+    {
+     "primitive": "tap"
+    }
+   ],
+   "语义": {
+    "focusable": true,
+    "label": "搜索",
+    "role": "textbox",
+    "stableId": "search-box",
+    "valueFrom": "text"
+   },
+   "状态机": null,
+   "焦点序": 1,
+   "公共属性段": [
+    "前段",
+    "后段"
+   ],
+   "属性schema": [{"名":"文字","类型":"文本","原始类型":"文本","通道":"自身","默认值":"","单位":"","分组":"绘制","可设计":true,"可读":true,"可写":true,"适用":["手绘搜索框"],"声明于":"手绘搜索框"}],
+   "事件集": [
+    {
+     "名": "被单击",
+     "签名": "被单击()"
+    },
+    {
+     "名": "文字变化",
+     "签名": "文字变化()"
+    },
+    {
+     "名": "已提交",
+     "签名": "已提交()"
+    },
+    {
+     "名": "焦点变化",
+     "签名": "焦点变化()"
+    }
+   ],
+   "默认属性": {
+    "宽度": 340,
+    "高度": 64,
+    "可见": true,
+    "可用": true
+   },
+   "示例属性": {},
+   "预览形态": "输入框",
+   "绘制预览": {"schema":"drawlib-preview/1.3","markers":["textEdit"],"behaviors":[{"event":"textChanged","params":{"action":"search","inputType":"search","placeholder":"搜索组件、灵感、笔记…","submitEvent":"submitted","textLayer":"inputText"},"primitive":"textEdit","property":"text"},{"params":{"order":["bg"],"wrap":true},"primitive":"focus"},{"primitive":"tap"}],"stateMachine":null,"semantics":{"focusable":true,"label":"搜索","role":"textbox","stableId":"search-box","valueFrom":"text"},"designSize":[340,64],"layers":[{"id":"bg","kind":"path","顶点引用":[0,0,64],"fill":{"token":"paperCard"},"stroke":{"cap":"round","join":"round","token":"pencil","width":2.05},"shadow":{"blur":5.0,"dx":3,"dy":4,"opacity":0.13,"token":"shadow"},"constraints":null,"opacity":1.0,"backdrop":false,"layout":false,"scroll":false,"overlay":false,"textEdit":false,"positionBinding":null,"visible":true},{"id":"bgInner","kind":"path","顶点引用":[1,0,64],"fill":null,"stroke":{"cap":"round","join":"round","token":"pencilSoft","width":1.05},"shadow":null,"constraints":null,"opacity":0.38,"backdrop":false,"layout":false,"scroll":false,"overlay":false,"textEdit":false,"positionBinding":null,"visible":true},{"id":"bgScribble","kind":"path","顶点引用":[2,0,64],"fill":{"token":"pencilSoft"},"stroke":null,"shadow":null,"constraints":null,"opacity":0.2,"backdrop":false,"layout":false,"scroll":false,"overlay":false,"textEdit":false,"positionBinding":null,"visible":true},{"id":"magGlass","kind":"path","顶点引用":[3,0,64],"fill":null,"stroke":{"cap":"round","join":"round","token":"pencil","width":2.4},"shadow":null,"constraints":null,"opacity":1.0,"backdrop":false,"layout":false,"scroll":false,"overlay":false,"textEdit":false,"positionBinding":null,"visible":true},{"id":"magHandle","kind":"path","顶点引用":[4,0,64],"fill":{"token":"pencil"},"stroke":null,"shadow":null,"constraints":null,"opacity":1.0,"backdrop":false,"layout":false,"scroll":false,"overlay":false,"textEdit":false,"positionBinding":null,"visible":true},{"id":"inputText","kind":"text","rect":[52,20,196,24],"content":"编辑显示文本()","fill":{"token":"ink"},"fontSize":15,"align":"left","opacity":1,"backdrop":false,"layout":false,"scroll":false,"overlay":false,"textEdit":true,"positionBinding":null,"visible":true},{"id":"searchBtn","kind":"path","顶点引用":[6,0,64],"fill":{"token":"coralSoft"},"stroke":{"cap":"round","join":"round","token":"pencil","width":2.05},"shadow":null,"constraints":null,"opacity":1.0,"backdrop":false,"layout":false,"scroll":false,"overlay":false,"textEdit":false,"positionBinding":null,"visible":true},{"id":"searchBtnHatch0","kind":"path","顶点引用":[7,0,64],"fill":{"token":"coral"},"stroke":null,"shadow":null,"constraints":null,"opacity":0.167,"backdrop":false,"layout":false,"scroll":false,"overlay":false,"textEdit":false,"positionBinding":null,"visible":true},{"id":"searchBtnHatch1","kind":"path","顶点引用":[8,0,64],"fill":{"token":"coral"},"stroke":null,"shadow":null,"constraints":null,"opacity":0.291,"backdrop":false,"layout":false,"scroll":false,"overlay":false,"textEdit":false,"positionBinding":null,"visible":true},{"id":"searchLabel","kind":"text","rect":[258,21,66,22],"content":"[[搜索]]","fill":{"token":"onCoral"},"fontSize":15,"align":"center","opacity":1,"backdrop":false,"layout":false,"scroll":false,"overlay":false,"textEdit":false,"positionBinding":null,"visible":true},{"id":"clearX1","kind":"path","顶点引用":[10,0,64],"fill":{"token":"pencilSoft"},"stroke":null,"shadow":null,"constraints":null,"opacity":1.0,"backdrop":false,"layout":false,"scroll":false,"overlay":false,"textEdit":false,"positionBinding":null,"visible":true},{"id":"clearX2","kind":"path","顶点引用":[11,0,64],"fill":{"token":"pencilSoft"},"stroke":null,"shadow":null,"constraints":null,"opacity":1.0,"backdrop":false,"layout":false,"scroll":false,"overlay":false,"textEdit":false,"positionBinding":null,"visible":true},{"id":"focusWave","kind":"path","顶点引用":[12,0,64],"fill":{"token":"sky"},"stroke":null,"shadow":null,"constraints":null,"opacity":0.7,"backdrop":false,"layout":false,"scroll":false,"overlay":false,"textEdit":false,"positionBinding":null,"visible":true}],"states":["normal","hover","focused","pressed","selected","expanded","disabled"],"stateOverrides":{"disabled":{"bg":{"opacity":0.45}},"expanded":{"bg":{"stroke":{"token":"mintDeep","width":2.8}}},"focused":{"bg":{"stroke":{"token":"skyDeep","width":3.2}}},"hover":{"bg":{"stroke":{"token":"pencil","width":2.8}}},"pressed":{"bg":{"opacity":0.82}},"selected":{"bg":{"stroke":{"token":"coralDeep","width":2.8}}}},"variantAxes":[],"variantOverrides":{},"appear":null}
+  },
+  {
+   "种": "手绘按钮",
+   "名": "手绘按钮",
+   "种类": "绘制",
+   "分组": "绘制",
+   "父类": "绘制组件基类",
+   "容器": false,
+   "抽象": false,
+   "内部": false,
+   "可拖放": true,
+   "说明": "手绘按钮",
+   "来源": "adapter_aster.py 生成",
+   "行为": [
+    {
+     "primitive": "tap"
+    },
+    {
+     "params": {
+      "order": [
+       "bg"
+      ],
+      "wrap": true
+     },
+     "primitive": "focus"
+    },
+    {
+     "params": {
+      "kinds": [
+       "tap"
+      ]
+     },
+     "primitive": "gesture"
+    }
+   ],
+   "语义": {
+    "focusable": true,
+    "labelFrom": "text",
+    "role": "button",
+    "stableId": "hand-button"
+   },
+   "状态机": null,
+   "焦点序": 2,
+   "公共属性段": [
+    "前段",
+    "后段"
+   ],
+   "属性schema": [{"名":"文字","类型":"文本","原始类型":"文本","通道":"自身","默认值":"主要按钮","单位":"","分组":"绘制","可设计":true,"可读":true,"可写":true,"适用":["手绘按钮"],"声明于":"手绘按钮"},{"名":"色调","类型":"文本","原始类型":"文本","通道":"自身","默认值":"primary","单位":"","分组":"变体","可设计":true,"可读":true,"可写":true,"可选值":["primary","warm","mint","sky","outline","dashed","ghost","danger"],"适用":["手绘按钮"],"声明于":"手绘按钮"}],
+   "事件集": [
+    {
+     "名": "被单击",
+     "签名": "被单击()"
+    }
+   ],
+   "默认属性": {
+    "宽度": 168,
+    "高度": 56,
+    "可见": true,
+    "可用": true
+   },
+   "示例属性": {},
+   "预览形态": "按钮",
+   "绘制预览": {"schema":"drawlib-preview/1.3","markers":[],"behaviors":[{"primitive":"tap"},{"params":{"order":["bg"],"wrap":true},"primitive":"focus"},{"params":{"kinds":["tap"]},"primitive":"gesture"}],"stateMachine":null,"semantics":{"focusable":true,"labelFrom":"text","role":"button","stableId":"hand-button"},"designSize":[168,56],"layers":[{"id":"bg","kind":"path","顶点引用":[0,0,64],"fill":{"token":"coralSoft"},"stroke":{"cap":"round","join":"round","token":"pencil","width":2.05},"shadow":{"blur":5.0,"dx":3,"dy":4,"opacity":0.13,"token":"shadow"},"constraints":null,"opacity":1.0,"backdrop":false,"layout":false,"scroll":false,"overlay":false,"textEdit":false,"positionBinding":null,"visible":true},{"id":"bgHatch0","kind":"path","顶点引用":[1,0,64],"fill":{"token":"coral"},"stroke":null,"shadow":null,"constraints":null,"opacity":0.291,"backdrop":false,"layout":false,"scroll":false,"overlay":false,"textEdit":false,"positionBinding":null,"visible":true},{"id":"bgHatch1","kind":"path","顶点引用":[2,0,64],"fill":{"token":"coral"},"stroke":null,"shadow":null,"constraints":null,"opacity":0.223,"backdrop":false,"layout":false,"scroll":false,"overlay":false,"textEdit":false,"positionBinding":null,"visible":true},{"id":"bgHatch2","kind":"path","顶点引用":[3,0,64],"fill":{"token":"coral"},"stroke":null,"shadow":null,"constraints":null,"opacity":0.292,"backdrop":false,"layout":false,"scroll":false,"overlay":false,"textEdit":false,"positionBinding":null,"visible":true},{"id":"bgInner","kind":"path","顶点引用":[4,0,64],"fill":null,"stroke":{"cap":"round","join":"round","token":"pencilSoft","width":1.05},"shadow":null,"constraints":null,"opacity":0.38,"backdrop":false,"layout":false,"scroll":false,"overlay":false,"textEdit":false,"positionBinding":null,"visible":true},{"id":"bgScribble","kind":"path","顶点引用":[5,0,64],"fill":{"token":"pencilSoft"},"stroke":null,"shadow":null,"constraints":null,"opacity":0.2,"backdrop":false,"layout":false,"scroll":false,"overlay":false,"textEdit":false,"positionBinding":null,"visible":true},{"id":"dashStroke","kind":"path","顶点引用":[6,0,64],"fill":null,"stroke":{"cap":"round","dash":{"off":4,"on":6},"join":"round","token":"pencil","width":2.4},"shadow":null,"constraints":null,"opacity":0.0,"backdrop":false,"layout":false,"scroll":false,"overlay":false,"textEdit":false,"positionBinding":null,"visible":true},{"id":"label","kind":"text","rect":[14,17,118,24],"content":"内部文字","fill":{"token":"onCoral"},"fontSize":15,"align":"center","opacity":1,"backdrop":false,"layout":false,"scroll":false,"overlay":false,"textEdit":false,"positionBinding":null,"visible":true},{"id":"heartDoodle","kind":"path","顶点引用":[8,0,64],"fill":{"token":"cloudPaper"},"stroke":{"cap":"round","join":"round","token":"pencil","width":1.1},"shadow":null,"constraints":null,"opacity":0.95,"backdrop":false,"layout":false,"scroll":false,"overlay":false,"textEdit":false,"positionBinding":null,"visible":true}],"states":["normal","hover","focused","pressed","selected","expanded","disabled"],"stateOverrides":{"disabled":{"bg":{"opacity":0.4},"label":{"opacity":0.5}},"expanded":{"bg":{"stroke":{"token":"mintDeep","width":2.8}}},"focused":{"bg":{"stroke":{"token":"skyDeep","width":3.0}}},"hover":{"bg":{"stroke":{"token":"pencil","width":2.8}}},"pressed":{"bg":{"opacity":0.78},"label":{"opacity":0.85}},"selected":{"bg":{"stroke":{"token":"coralDeep","width":2.8}}}},"variantAxes":[{"default":"primary","id":"tone","values":["primary","warm","mint","sky","outline","dashed","ghost","danger"]}],"variantOverrides":{"tone":{"danger":{"bg":{"fill":{"token":"paperCard"},"stroke":{"token":"coralDeep","width":2.4}},"bgHatch0":{"opacity":0},"bgHatch1":{"opacity":0},"bgHatch2":{"opacity":0},"label":{"fill":{"token":"coralDeep"}}},"dashed":{"bg":{"fill":{"token":"paperCard"},"stroke":{"token":"paperCard","width":2.2}},"bgHatch0":{"opacity":0},"bgHatch1":{"opacity":0},"bgHatch2":{"opacity":0},"dashStroke":{"opacity":1},"label":{"fill":{"token":"ink"}}},"ghost":{"bg":{"fill":{"token":"paper"}},"bgHatch0":{"opacity":0},"bgHatch1":{"opacity":0},"bgHatch2":{"opacity":0},"label":{"fill":{"token":"ink"}}},"mint":{"bg":{"fill":{"token":"mintSoft"}},"label":{"fill":{"token":"ink"}}},"outline":{"bg":{"fill":{"token":"paperCard"}},"bgHatch0":{"opacity":0},"bgHatch1":{"opacity":0},"bgHatch2":{"opacity":0},"label":{"fill":{"token":"ink"}}},"primary":{"bg":{"fill":{"token":"coralSoft"}},"label":{"fill":{"token":"onCoral"}}},"sky":{"bg":{"fill":{"token":"skySoft"}},"label":{"fill":{"token":"ink"}}},"warm":{"bg":{"fill":{"token":"warmSoft"}},"label":{"fill":{"token":"ink"}}}}},"appear":{"durationMs":320,"motion":"gentleSpring","keyframes":[{"at":0,"layers":{"bg":{"born":"seed","seed":[84,28]}}},{"at":1,"layers":{"bg":{"rest":true}}}]}}
+  },
+  {
+   "种": "手绘卡片",
+   "名": "手绘卡片",
+   "种类": "绘制",
+   "分组": "绘制",
+   "父类": "绘制组件基类",
+   "容器": false,
+   "抽象": false,
+   "内部": false,
+   "可拖放": true,
+   "说明": "手绘卡片",
+   "来源": "adapter_aster.py 生成",
+   "行为": [
+    {
+     "primitive": "tap"
+    },
+    {
+     "params": {
+      "align": "start",
+      "direction": "stack",
+      "gap": 0,
+      "items": [
+       "bg",
+       "cover",
+       "title",
+       "body",
+       "tag",
+       "action"
+      ],
+      "justify": "start",
+      "padding": 0
+     },
+     "primitive": "layout"
+    },
+    {
+     "params": {
+      "order": [
+       "bg"
+      ],
+      "wrap": true
+     },
+     "primitive": "focus"
+    }
+   ],
+   "语义": {
+    "focusable": false,
+    "labelFrom": "title",
+    "role": "container",
+    "stableId": "hand-card"
+   },
+   "状态机": null,
+   "焦点序": 3,
+   "公共属性段": [
+    "前段",
+    "后段"
+   ],
+   "属性schema": [{"名":"标题","类型":"文本","原始类型":"文本","通道":"自身","默认值":"周末去海边露营","单位":"","分组":"绘制","可设计":true,"可读":true,"可写":true,"适用":["手绘卡片"],"声明于":"手绘卡片"},{"名":"正文","类型":"文本","原始类型":"文本","通道":"自身","默认值":"3天2夜 · 海边 · 6人同行","单位":"","分组":"绘制","可设计":true,"可读":true,"可写":true,"适用":["手绘卡片"],"声明于":"手绘卡片"}],
+   "事件集": [
+    {
+     "名": "被单击",
+     "签名": "被单击()"
+    }
+   ],
+   "默认属性": {
+    "宽度": 320,
+    "高度": 240,
+    "可见": true,
+    "可用": true
+   },
+   "示例属性": {},
+   "预览形态": "容器",
+   "绘制预览": {"schema":"drawlib-preview/1.3","markers":["layout"],"behaviors":[{"primitive":"tap"},{"params":{"align":"start","direction":"stack","gap":0,"items":["bg","cover","title","body","tag","action"],"justify":"start","padding":0},"primitive":"layout"},{"params":{"order":["bg"],"wrap":true},"primitive":"focus"}],"stateMachine":null,"semantics":{"focusable":false,"labelFrom":"title","role":"container","stableId":"hand-card"},"designSize":[320,240],"layers":[{"id":"bg","kind":"path","顶点引用":[0,0,64],"fill":{"token":"paperCard"},"stroke":{"cap":"round","join":"round","token":"pencil","width":2.05},"shadow":{"blur":5.0,"dx":3,"dy":4,"opacity":0.13,"token":"shadow"},"constraints":null,"opacity":1.0,"backdrop":false,"layout":true,"scroll":false,"overlay":false,"textEdit":false,"positionBinding":null,"visible":true},{"id":"bgInner","kind":"path","顶点引用":[1,0,64],"fill":null,"stroke":{"cap":"round","join":"round","token":"pencilSoft","width":1.05},"shadow":null,"constraints":null,"opacity":0.38,"backdrop":false,"layout":false,"scroll":false,"overlay":false,"textEdit":false,"positionBinding":null,"visible":true},{"id":"bgScribble","kind":"path","顶点引用":[2,0,64],"fill":{"token":"pencilSoft"},"stroke":null,"shadow":null,"constraints":null,"opacity":0.2,"backdrop":false,"layout":false,"scroll":false,"overlay":false,"textEdit":false,"positionBinding":null,"visible":true},{"id":"bgGrain0","kind":"path","顶点引用":[3,0,64],"fill":{"token":"pencilSoft"},"stroke":null,"shadow":null,"constraints":null,"opacity":0.121,"backdrop":false,"layout":false,"scroll":false,"overlay":false,"textEdit":false,"positionBinding":null,"visible":true},{"id":"bgGrain1","kind":"path","顶点引用":[4,0,64],"fill":{"token":"pencilSoft"},"stroke":null,"shadow":null,"constraints":null,"opacity":0.128,"backdrop":false,"layout":false,"scroll":false,"overlay":false,"textEdit":false,"positionBinding":null,"visible":true},{"id":"bgGrain2","kind":"path","顶点引用":[5,0,64],"fill":{"token":"pencilSoft"},"stroke":null,"shadow":null,"constraints":null,"opacity":0.129,"backdrop":false,"layout":false,"scroll":false,"overlay":false,"textEdit":false,"positionBinding":null,"visible":true},{"id":"bgGrain3","kind":"path","顶点引用":[6,0,64],"fill":{"token":"pencilSoft"},"stroke":null,"shadow":null,"constraints":null,"opacity":0.144,"backdrop":false,"layout":false,"scroll":false,"overlay":false,"textEdit":false,"positionBinding":null,"visible":true},{"id":"bgGrain4","kind":"path","顶点引用":[7,0,64],"fill":{"token":"pencilSoft"},"stroke":null,"shadow":null,"constraints":null,"opacity":0.132,"backdrop":false,"layout":false,"scroll":false,"overlay":false,"textEdit":false,"positionBinding":null,"visible":true},{"id":"bgGrain5","kind":"path","顶点引用":[8,0,64],"fill":{"token":"pencilSoft"},"stroke":null,"shadow":null,"constraints":null,"opacity":0.155,"backdrop":false,"layout":false,"scroll":false,"overlay":false,"textEdit":false,"positionBinding":null,"visible":true},{"id":"bgGrain6","kind":"path","顶点引用":[9,0,64],"fill":{"token":"pencilSoft"},"stroke":null,"shadow":null,"constraints":null,"opacity":0.154,"backdrop":false,"layout":false,"scroll":false,"overlay":false,"textEdit":false,"positionBinding":null,"visible":true},{"id":"cover","kind":"path","顶点引用":[10,0,64],"fill":{"token":"skySoft"},"stroke":{"cap":"round","join":"round","token":"pencil","width":2.05},"shadow":null,"constraints":null,"opacity":1.0,"backdrop":false,"layout":true,"scroll":false,"overlay":false,"textEdit":false,"positionBinding":null,"visible":true},{"id":"coverHatch0","kind":"path","顶点引用":[11,0,64],"fill":{"token":"sky"},"stroke":null,"shadow":null,"constraints":null,"opacity":0.276,"backdrop":false,"layout":false,"scroll":false,"overlay":false,"textEdit":false,"positionBinding":null,"visible":true},{"id":"coverHatch1","kind":"path","顶点引用":[12,0,64],"fill":{"token":"sky"},"stroke":null,"shadow":null,"constraints":null,"opacity":0.299,"backdrop":false,"layout":false,"scroll":false,"overlay":false,"textEdit":false,"positionBinding":null,"visible":true},{"id":"coverHatch2","kind":"path","顶点引用":[13,0,64],"fill":{"token":"sky"},"stroke":null,"shadow":null,"constraints":null,"opacity":0.21,"backdrop":false,"layout":false,"scroll":false,"overlay":false,"textEdit":false,"positionBinding":null,"visible":true},{"id":"coverHatch3","kind":"path","顶点引用":[14,0,64],"fill":{"token":"sky"},"stroke":null,"shadow":null,"constraints":null,"opacity":0.24,"backdrop":false,"layout":false,"scroll":false,"overlay":false,"textEdit":false,"positionBinding":null,"visible":true},{"id":"coverHatch4","kind":"path","顶点引用":[15,0,64],"fill":{"token":"sky"},"stroke":null,"shadow":null,"constraints":null,"opacity":0.254,"backdrop":false,"layout":false,"scroll":false,"overlay":false,"textEdit":false,"positionBinding":null,"visible":true},{"id":"coverHatch5","kind":"path","顶点引用":[16,0,64],"fill":{"token":"sky"},"stroke":null,"shadow":null,"constraints":null,"opacity":0.282,"backdrop":false,"layout":false,"scroll":false,"overlay":false,"textEdit":false,"positionBinding":null,"visible":true},{"id":"coverHatch6","kind":"path","顶点引用":[17,0,64],"fill":{"token":"sky"},"stroke":null,"shadow":null,"constraints":null,"opacity":0.16,"backdrop":false,"layout":false,"scroll":false,"overlay":false,"textEdit":false,"positionBinding":null,"visible":true},{"id":"coverHatch7","kind":"path","顶点引用":[18,0,64],"fill":{"token":"sky"},"stroke":null,"shadow":null,"constraints":null,"opacity":0.158,"backdrop":false,"layout":false,"scroll":false,"overlay":false,"textEdit":false,"positionBinding":null,"visible":true},{"id":"sun","kind":"path","顶点引用":[19,0,64],"fill":{"token":"warm"},"stroke":{"cap":"round","join":"round","token":"pencil","width":1.6},"shadow":null,"constraints":null,"opacity":1.0,"backdrop":false,"layout":false,"scroll":false,"overlay":false,"textEdit":false,"positionBinding":null,"visible":true},{"id":"sunRay0","kind":"path","顶点引用":[20,0,64],"fill":{"token":"warmDeep"},"stroke":null,"shadow":null,"constraints":null,"opacity":1.0,"backdrop":false,"layout":false,"scroll":false,"overlay":false,"textEdit":false,"positionBinding":null,"visible":true},{"id":"sunRay1","kind":"path","顶点引用":[21,0,64],"fill":{"token":"warmDeep"},"stroke":null,"shadow":null,"constraints":null,"opacity":1.0,"backdrop":false,"layout":false,"scroll":false,"overlay":false,"textEdit":false,"positionBinding":null,"visible":true},{"id":"sunRay2","kind":"path","顶点引用":[22,0,64],"fill":{"token":"warmDeep"},"stroke":null,"shadow":null,"constraints":null,"opacity":1.0,"backdrop":false,"layout":false,"scroll":false,"overlay":false,"textEdit":false,"positionBinding":null,"visible":true},{"id":"sunRay3","kind":"path","顶点引用":[23,0,64],"fill":{"token":"warmDeep"},"stroke":null,"shadow":null,"constraints":null,"opacity":1.0,"backdrop":false,"layout":false,"scroll":false,"overlay":false,"textEdit":false,"positionBinding":null,"visible":true},{"id":"sunRay4","kind":"path","顶点引用":[24,0,64],"fill":{"token":"warmDeep"},"stroke":null,"shadow":null,"constraints":null,"opacity":1.0,"backdrop":false,"layout":false,"scroll":false,"overlay":false,"textEdit":false,"positionBinding":null,"visible":true},{"id":"sunRay5","kind":"path","顶点引用":[25,0,64],"fill":{"token":"warmDeep"},"stroke":null,"shadow":null,"constraints":null,"opacity":1.0,"backdrop":false,"layout":false,"scroll":false,"overlay":false,"textEdit":false,"positionBinding":null,"visible":true},{"id":"sunRay6","kind":"path","顶点引用":[26,0,64],"fill":{"token":"warmDeep"},"stroke":null,"shadow":null,"constraints":null,"opacity":1.0,"backdrop":false,"layout":false,"scroll":false,"overlay":false,"textEdit":false,"positionBinding":null,"visible":true},{"id":"sunRay7","kind":"path","顶点引用":[27,0,64],"fill":{"token":"warmDeep"},"stroke":null,"shadow":null,"constraints":null,"opacity":1.0,"backdrop":false,"layout":false,"scroll":false,"overlay":false,"textEdit":false,"positionBinding":null,"visible":true},{"id":"cloud","kind":"path","顶点引用":[28,0,64],"fill":{"token":"cloudPaper"},"stroke":{"cap":"round","join":"round","token":"pencil","width":1.6},"shadow":null,"constraints":null,"opacity":1.0,"backdrop":false,"layout":false,"scroll":false,"overlay":false,"textEdit":false,"positionBinding":null,"visible":true},{"id":"hillBack","kind":"path","顶点引用":[29,0,64],"fill":{"token":"mintSoft"},"stroke":{"cap":"round","join":"round","token":"pencil","width":1.6},"shadow":null,"constraints":null,"opacity":1.0,"backdrop":false,"layout":false,"scroll":false,"overlay":false,"textEdit":false,"positionBinding":null,"visible":true},{"id":"hillFront","kind":"path","顶点引用":[30,0,64],"fill":{"token":"mint"},"stroke":{"cap":"round","join":"round","token":"pencil","width":1.6},"shadow":null,"constraints":null,"opacity":0.85,"backdrop":false,"layout":false,"scroll":false,"overlay":false,"textEdit":false,"positionBinding":null,"visible":true},{"id":"title","kind":"text","rect":[18,128,250,28],"content":"内部标题","fill":{"token":"ink"},"fontSize":19,"align":"left","opacity":1,"backdrop":false,"layout":true,"scroll":false,"overlay":false,"textEdit":false,"positionBinding":null,"visible":true},{"id":"body","kind":"text","rect":[18,158,250,22],"content":"内部正文","fill":{"token":"muted"},"fontSize":13,"align":"left","opacity":1,"backdrop":false,"layout":true,"scroll":false,"overlay":false,"textEdit":false,"positionBinding":null,"visible":true},{"id":"heartDoodle","kind":"path","顶点引用":[33,0,64],"fill":null,"stroke":{"cap":"round","join":"round","token":"coralDeep","width":2.0},"shadow":null,"constraints":null,"opacity":1.0,"backdrop":false,"layout":false,"scroll":false,"overlay":false,"textEdit":false,"positionBinding":null,"visible":true},{"id":"tag/bg","kind":"path","顶点引用":[34,0,64],"fill":{"token":"coralSoft"},"stroke":{"cap":"round","join":"round","token":"pencil","width":2.05},"shadow":null,"constraints":null,"opacity":1.0,"backdrop":false,"layout":true,"scroll":false,"overlay":false,"textEdit":false,"positionBinding":null,"visible":true},{"id":"tag/bgHatch0","kind":"path","顶点引用":[35,0,64],"fill":{"token":"coral"},"stroke":null,"shadow":null,"constraints":null,"opacity":0.221,"backdrop":false,"layout":true,"scroll":false,"overlay":false,"textEdit":false,"positionBinding":null,"visible":true},{"id":"tag/bgHatch1","kind":"path","顶点引用":[36,0,64],"fill":{"token":"coral"},"stroke":null,"shadow":null,"constraints":null,"opacity":0.251,"backdrop":false,"layout":true,"scroll":false,"overlay":false,"textEdit":false,"positionBinding":null,"visible":true},{"id":"tag/bgHatch2","kind":"path","顶点引用":[37,0,64],"fill":{"token":"coral"},"stroke":null,"shadow":null,"constraints":null,"opacity":0.219,"backdrop":false,"layout":true,"scroll":false,"overlay":false,"textEdit":false,"positionBinding":null,"visible":true},{"id":"tag/bgInner","kind":"path","顶点引用":[38,0,64],"fill":null,"stroke":{"cap":"round","join":"round","token":"pencilSoft","width":1.05},"shadow":null,"constraints":null,"opacity":0.38,"backdrop":false,"layout":true,"scroll":false,"overlay":false,"textEdit":false,"positionBinding":null,"visible":true},{"id":"tag/label","kind":"text","rect":[22.560000000000002,199.8125,31.92,12.375],"content":"[[热门]]","fill":{"token":"onCoral"},"fontSize":13,"align":"center","opacity":1,"backdrop":false,"layout":true,"scroll":false,"overlay":false,"textEdit":false,"positionBinding":null,"visible":true},{"id":"tag/starDoodle","kind":"path","顶点引用":[40,0,64],"fill":{"token":"warm"},"stroke":{"cap":"round","join":"round","token":"pencil","width":1.1},"shadow":null,"constraints":null,"opacity":1.0,"backdrop":false,"layout":true,"scroll":false,"overlay":false,"textEdit":false,"positionBinding":null,"visible":true},{"id":"tag/bell","kind":"path","顶点引用":[41,0,64],"fill":{"token":"pencil"},"stroke":null,"shadow":null,"constraints":null,"opacity":1,"backdrop":false,"layout":true,"scroll":false,"overlay":false,"textEdit":false,"positionBinding":null,"visible":false},{"id":"tag/countDot","kind":"path","顶点引用":[42,0,64],"fill":{"token":"coral"},"stroke":{"cap":"round","join":"round","token":"pencil","width":1.6},"shadow":null,"constraints":null,"opacity":1.0,"backdrop":false,"layout":true,"scroll":false,"overlay":false,"textEdit":false,"positionBinding":null,"visible":false},{"id":"tag/countLabel","kind":"text","rect":[79.56,196.4375,9.88,10.125],"content":"[[]]","fill":{"token":"onCoral"},"fontSize":13,"align":"center","opacity":1,"backdrop":false,"layout":true,"scroll":false,"overlay":false,"textEdit":false,"positionBinding":null,"visible":false},{"id":"action/bg","kind":"path","顶点引用":[44,0,64],"fill":{"token":"mintSoft"},"stroke":{"cap":"round","join":"round","token":"pencil","width":2.05},"shadow":{"blur":3.6904761904761907,"dx":2.2857142857142856,"dy":2.857142857142857,"opacity":0.13,"token":"shadow"},"constraints":null,"opacity":1.0,"backdrop":false,"layout":true,"scroll":false,"overlay":false,"textEdit":false,"positionBinding":null,"visible":true},{"id":"action/bgHatch0","kind":"path","顶点引用":[45,0,64],"fill":{"token":"coral"},"stroke":null,"shadow":null,"constraints":null,"opacity":0.291,"backdrop":false,"layout":true,"scroll":false,"overlay":false,"textEdit":false,"positionBinding":null,"visible":true},{"id":"action/bgHatch1","kind":"path","顶点引用":[46,0,64],"fill":{"token":"coral"},"stroke":null,"shadow":null,"constraints":null,"opacity":0.223,"backdrop":false,"layout":true,"scroll":false,"overlay":false,"textEdit":false,"positionBinding":null,"visible":true},{"id":"action/bgHatch2","kind":"path","顶点引用":[47,0,64],"fill":{"token":"coral"},"stroke":null,"shadow":null,"constraints":null,"opacity":0.292,"backdrop":false,"layout":true,"scroll":false,"overlay":false,"textEdit":false,"positionBinding":null,"visible":true},{"id":"action/bgInner","kind":"path","顶点引用":[48,0,64],"fill":null,"stroke":{"cap":"round","join":"round","token":"pencilSoft","width":1.05},"shadow":null,"constraints":null,"opacity":0.38,"backdrop":false,"layout":true,"scroll":false,"overlay":false,"textEdit":false,"positionBinding":null,"visible":true},{"id":"action/bgScribble","kind":"path","顶点引用":[49,0,64],"fill":{"token":"pencilSoft"},"stroke":null,"shadow":null,"constraints":null,"opacity":0.2,"backdrop":false,"layout":true,"scroll":false,"overlay":false,"textEdit":false,"positionBinding":null,"visible":true},{"id":"action/dashStroke","kind":"path","顶点引用":[50,0,64],"fill":null,"stroke":{"cap":"round","dash":{"off":4,"on":6},"join":"round","token":"pencil","width":2.4},"shadow":null,"constraints":null,"opacity":0.0,"backdrop":false,"layout":true,"scroll":false,"overlay":false,"textEdit":false,"positionBinding":null,"visible":true},{"id":"action/label","kind":"text","rect":[186.66666666666666,198.14285714285714,89.9047619047619,17.142857142857142],"content":"[[查看详情 →]]","fill":{"token":"ink"},"fontSize":15,"align":"center","opacity":1,"backdrop":false,"layout":true,"scroll":false,"overlay":false,"textEdit":false,"positionBinding":null,"visible":true},{"id":"action/heartDoodle","kind":"path","顶点引用":[52,0,64],"fill":{"token":"cloudPaper"},"stroke":{"cap":"round","join":"round","token":"pencil","width":1.1},"shadow":null,"constraints":null,"opacity":0.95,"backdrop":false,"layout":true,"scroll":false,"overlay":false,"textEdit":false,"positionBinding":null,"visible":true}],"states":["normal","hover","focused","pressed","selected","expanded","disabled"],"stateOverrides":{"disabled":{"bg":{"opacity":0.45}},"expanded":{"bg":{"stroke":{"token":"mintDeep","width":2.8}}},"focused":{"bg":{"stroke":{"token":"skyDeep","width":3.0}}},"hover":{"bg":{"stroke":{"token":"pencil","width":2.8}}},"pressed":{"bg":{"opacity":0.82}},"selected":{"bg":{"stroke":{"token":"coralDeep","width":2.8}}}},"variantAxes":[],"variantOverrides":{},"appear":{"durationMs":320,"motion":"gentleSpring","keyframes":[{"at":0,"layers":{"bg":{"born":"seed","seed":[160,120]}}},{"at":1,"layers":{"bg":{"rest":true}}}]}}
+  },
+  {
+   "种": "手绘开关",
+   "名": "手绘开关",
+   "种类": "绘制",
+   "分组": "绘制",
+   "父类": "绘制组件基类",
+   "容器": false,
+   "抽象": false,
+   "内部": false,
+   "可拖放": true,
+   "说明": "手绘开关",
+   "来源": "adapter_aster.py 生成",
+   "行为": [
+    {
+     "event": "selectionChanged",
+     "params": {
+      "mode": "toggle"
+     },
+     "primitive": "select",
+     "property": "selected"
+    },
+    {
+     "params": {
+      "order": [
+       "bg"
+      ],
+      "wrap": true
+     },
+     "primitive": "focus"
+    },
+    {
+     "primitive": "tap"
+    }
+   ],
+   "语义": {
+    "focusable": true,
+    "labelFrom": "text",
+    "role": "switch",
+    "stableId": "hand-switch",
+    "valueFrom": "selected"
+   },
+   "状态机": {
+    "initial": "off",
+    "transitions": [
+     {
+      "from": "off",
+      "to": "on",
+      "trigger": "toggle"
+     },
+     {
+      "from": "on",
+      "to": "off",
+      "trigger": "toggle"
+     }
+    ]
+   },
+   "焦点序": 4,
+   "公共属性段": [
+    "前段",
+    "后段"
+   ],
+   "属性schema": [{"名":"文字","类型":"文本","原始类型":"文本","通道":"自身","默认值":"开启","单位":"","分组":"绘制","可设计":true,"可读":true,"可写":true,"适用":["手绘开关"],"声明于":"手绘开关"},{"名":"开关量","类型":"小数","原始类型":"小数","通道":"自身","默认值":0,"单位":"","分组":"绘制","可设计":true,"可读":true,"可写":true,"适用":["手绘开关"],"声明于":"手绘开关"}],
+   "事件集": [
+    {
+     "名": "被单击",
+     "签名": "被单击()"
+    },
+    {
+     "名": "选择变化",
+     "签名": "选择变化()"
+    },
+    {
+     "名": "焦点变化",
+     "签名": "焦点变化()"
+    }
+   ],
+   "默认属性": {
+    "宽度": 320,
+    "高度": 56,
+    "可见": true,
+    "可用": true
+   },
+   "示例属性": {},
+   "预览形态": "开关",
+   "绘制预览": {"schema":"drawlib-preview/1.3","markers":[],"behaviors":[{"event":"selectionChanged","params":{"mode":"toggle"},"primitive":"select","property":"selected"},{"params":{"order":["bg"],"wrap":true},"primitive":"focus"},{"primitive":"tap"}],"stateMachine":{"initial":"off","transitions":[{"from":"off","to":"on","trigger":"toggle"},{"from":"on","to":"off","trigger":"toggle"}]},"semantics":{"focusable":true,"labelFrom":"text","role":"switch","stableId":"hand-switch","valueFrom":"selected"},"designSize":[320,56],"layers":[{"id":"bg","kind":"path","顶点引用":[0,0,64],"fill":{"token":"paperCard"},"stroke":{"cap":"round","join":"round","token":"pencil","width":2.05},"shadow":null,"constraints":null,"opacity":1.0,"backdrop":false,"layout":false,"scroll":false,"overlay":false,"textEdit":false,"positionBinding":null,"visible":true},{"id":"bgInner","kind":"path","顶点引用":[1,0,64],"fill":null,"stroke":{"cap":"round","join":"round","token":"pencilSoft","width":1.05},"shadow":null,"constraints":null,"opacity":0.38,"backdrop":false,"layout":false,"scroll":false,"overlay":false,"textEdit":false,"positionBinding":null,"visible":true},{"id":"label","kind":"text","rect":[16,17,200,24],"content":"内部文字","fill":{"token":"ink"},"fontSize":15,"align":"left","opacity":1,"backdrop":false,"layout":false,"scroll":false,"overlay":false,"textEdit":false,"positionBinding":null,"visible":true},{"id":"track","kind":"path","顶点引用":[3,0,64],"fill":{"token":"trackOff"},"stroke":{"cap":"round","join":"round","token":"pencil","width":2.05},"shadow":null,"constraints":null,"opacity":1.0,"backdrop":false,"layout":false,"scroll":false,"overlay":false,"textEdit":false,"positionBinding":null,"visible":true},{"id":"thumbPath","kind":"path","顶点引用":[4,0,64],"fill":{"token":"trackOff"},"stroke":null,"shadow":null,"constraints":null,"opacity":1,"backdrop":false,"layout":false,"scroll":false,"overlay":false,"textEdit":false,"positionBinding":null,"visible":false},{"id":"trackCheck","kind":"path","顶点引用":[5,0,64],"fill":{"token":"cloudPaper"},"stroke":null,"shadow":null,"constraints":null,"opacity":0.0,"backdrop":false,"layout":false,"scroll":false,"overlay":false,"textEdit":false,"positionBinding":null,"visible":true},{"id":"thumb","kind":"path","顶点引用":[6,0,64],"fill":{"token":"cloudPaper"},"stroke":{"cap":"round","join":"round","token":"pencil","width":2.0},"shadow":null,"constraints":null,"opacity":1.0,"backdrop":false,"layout":false,"scroll":false,"overlay":false,"textEdit":false,"positionBinding":{"max":1,"min":0,"pathLayer":"thumbPath","property":"onAmount"},"visible":true}],"states":["normal","hover","focused","pressed","selected","expanded","disabled"],"stateOverrides":{"disabled":{"bg":{"opacity":0.45}},"expanded":{"bg":{"stroke":{"token":"mintDeep","width":2.8}},"track":{"fill":{"token":"mint"}}},"focused":{"bg":{"stroke":{"token":"skyDeep","width":3.0}}},"hover":{"bg":{"stroke":{"token":"pencil","width":2.8}}},"pressed":{"bg":{"opacity":0.82}},"selected":{"bg":{"stroke":{"token":"pencil","width":2.2}},"track":{"fill":{"token":"mint"}},"trackCheck":{"opacity":0.95}}},"variantAxes":[],"variantOverrides":{},"appear":null}
+  },
+  {
+   "种": "手绘滑杆",
+   "名": "手绘滑杆",
+   "种类": "绘制",
+   "分组": "绘制",
+   "父类": "绘制组件基类",
+   "容器": false,
+   "抽象": false,
+   "内部": false,
+   "可拖放": true,
+   "说明": "手绘滑杆",
+   "来源": "adapter_aster.py 生成",
+   "行为": [
+    {
+     "event": "valueChanged",
+     "params": {
+      "axis": "path",
+      "max": 100,
+      "min": 0,
+      "pathLayer": "thumbPath",
+      "step": 1,
+      "trackLayer": "track"
+     },
+     "primitive": "valueDrag",
+     "property": "value"
+    },
+    {
+     "params": {
+      "kinds": [
+       "tap",
+       "drag"
+      ]
+     },
+     "primitive": "gesture"
+    },
+    {
+     "params": {
+      "order": [
+       "bg"
+      ],
+      "wrap": true
+     },
+     "primitive": "focus"
+    },
+    {
+     "primitive": "tap"
+    }
+   ],
+   "语义": {
+    "focusable": true,
+    "labelFrom": "text",
+    "role": "slider",
+    "stableId": "hand-slider",
+    "valueFrom": "value"
+   },
+   "状态机": null,
+   "焦点序": 5,
+   "公共属性段": [
+    "前段",
+    "后段"
+   ],
+   "属性schema": [{"名":"文字","类型":"文本","原始类型":"文本","通道":"自身","默认值":"音量","单位":"","分组":"绘制","可设计":true,"可读":true,"可写":true,"适用":["手绘滑杆"],"声明于":"手绘滑杆"},{"名":"值","类型":"小数","原始类型":"小数","通道":"自身","默认值":70,"单位":"","分组":"绘制","可设计":true,"可读":true,"可写":true,"适用":["手绘滑杆"],"声明于":"手绘滑杆"},{"名":"值文本","类型":"文本","原始类型":"文本","通道":"自身","默认值":"70","单位":"","分组":"绘制","可设计":true,"可读":true,"可写":true,"适用":["手绘滑杆"],"声明于":"手绘滑杆"}],
+   "事件集": [
+    {
+     "名": "被单击",
+     "签名": "被单击()"
+    },
+    {
+     "名": "值变化",
+     "签名": "值变化()"
+    },
+    {
+     "名": "焦点变化",
+     "签名": "焦点变化()"
+    }
+   ],
+   "默认属性": {
+    "宽度": 320,
+    "高度": 80,
+    "可见": true,
+    "可用": true
+   },
+   "示例属性": {},
+   "预览形态": "滑杆",
+   "绘制预览": {"schema":"drawlib-preview/1.3","markers":[],"behaviors":[{"event":"valueChanged","params":{"axis":"path","max":100,"min":0,"pathLayer":"thumbPath","step":1,"trackLayer":"track"},"primitive":"valueDrag","property":"value"},{"params":{"kinds":["tap","drag"]},"primitive":"gesture"},{"params":{"order":["bg"],"wrap":true},"primitive":"focus"},{"primitive":"tap"}],"stateMachine":null,"semantics":{"focusable":true,"labelFrom":"text","role":"slider","stableId":"hand-slider","valueFrom":"value"},"designSize":[320,80],"layers":[{"id":"bg","kind":"path","顶点引用":[0,0,64],"fill":{"token":"paperCard"},"stroke":{"cap":"round","join":"round","token":"pencil","width":2.05},"shadow":null,"constraints":null,"opacity":1.0,"backdrop":false,"layout":false,"scroll":false,"overlay":false,"textEdit":false,"positionBinding":null,"visible":true},{"id":"bgInner","kind":"path","顶点引用":[1,0,64],"fill":null,"stroke":{"cap":"round","join":"round","token":"pencilSoft","width":1.05},"shadow":null,"constraints":null,"opacity":0.38,"backdrop":false,"layout":false,"scroll":false,"overlay":false,"textEdit":false,"positionBinding":null,"visible":true},{"id":"label","kind":"text","rect":[16,10,160,22],"content":"内部文字","fill":{"token":"ink"},"fontSize":15,"align":"left","opacity":1,"backdrop":false,"layout":false,"scroll":false,"overlay":false,"textEdit":false,"positionBinding":null,"visible":true},{"id":"bubble","kind":"path","顶点引用":[3,0,64],"fill":{"token":"coralSoft"},"stroke":{"cap":"round","join":"round","token":"pencil","width":2.05},"shadow":null,"constraints":null,"opacity":1.0,"backdrop":false,"layout":false,"scroll":false,"overlay":false,"textEdit":false,"positionBinding":null,"visible":true},{"id":"valueLabel","kind":"text","rect":[238,10,44,20],"content":"内部值文本","fill":{"token":"onCoral"},"fontSize":13,"align":"center","opacity":1,"backdrop":false,"layout":false,"scroll":false,"overlay":false,"textEdit":false,"positionBinding":null,"visible":true},{"id":"track","kind":"path","顶点引用":[5,0,64],"fill":{"token":"trackOff"},"stroke":{"cap":"round","join":"round","token":"pencil","width":1.6},"shadow":null,"constraints":null,"opacity":1.0,"backdrop":false,"layout":false,"scroll":false,"overlay":false,"textEdit":false,"positionBinding":null,"visible":true},{"id":"fillBar","kind":"path","顶点引用":[6,0,64],"fill":{"token":"coralSoft"},"stroke":{"cap":"round","join":"round","token":"coralDeep","width":1.4},"shadow":null,"constraints":null,"opacity":1.0,"backdrop":false,"layout":false,"scroll":false,"overlay":false,"textEdit":false,"positionBinding":null,"visible":true},{"id":"thumbPath","kind":"path","顶点引用":[7,0,64],"fill":{"token":"trackOff"},"stroke":null,"shadow":null,"constraints":null,"opacity":1,"backdrop":false,"layout":false,"scroll":false,"overlay":false,"textEdit":false,"positionBinding":null,"visible":false},{"id":"thumb","kind":"path","顶点引用":[8,0,64],"fill":{"token":"cloudPaper"},"stroke":{"cap":"round","join":"round","token":"pencil","width":2.2},"shadow":null,"constraints":null,"opacity":1.0,"backdrop":false,"layout":false,"scroll":false,"overlay":false,"textEdit":false,"positionBinding":{"max":100,"min":0,"pathLayer":"thumbPath","property":"value"},"visible":true},{"id":"minLabel","kind":"text","rect":[18,58,24,16],"content":"[[0]]","fill":{"token":"ink"},"fontSize":12,"align":"center","opacity":1,"backdrop":false,"layout":false,"scroll":false,"overlay":false,"textEdit":false,"positionBinding":null,"visible":true},{"id":"maxLabel","kind":"text","rect":[278,58,28,16],"content":"[[100]]","fill":{"token":"ink"},"fontSize":12,"align":"center","opacity":1,"backdrop":false,"layout":false,"scroll":false,"overlay":false,"textEdit":false,"positionBinding":null,"visible":true}],"states":["normal","hover","focused","pressed","selected","expanded","disabled"],"stateOverrides":{"disabled":{"bg":{"opacity":0.45}},"expanded":{"bg":{"stroke":{"token":"mintDeep","width":2.8}},"thumb":{"fill":{"token":"warm"}}},"focused":{"bg":{"stroke":{"token":"skyDeep","width":3.0}}},"hover":{"bg":{"stroke":{"token":"pencil","width":2.8}}},"pressed":{"bg":{"opacity":0.82}},"selected":{"bg":{"stroke":{"token":"coralDeep","width":2.8}},"thumb":{"fill":{"token":"warm"}}}},"variantAxes":[],"variantOverrides":{},"appear":null}
+  },
+  {
+   "种": "手绘进度条",
+   "名": "手绘进度条",
+   "种类": "绘制",
+   "分组": "绘制",
+   "父类": "绘制组件基类",
+   "容器": false,
+   "抽象": false,
+   "内部": false,
+   "可拖放": true,
+   "说明": "手绘进度条",
+   "来源": "adapter_aster.py 生成",
+   "行为": [
+    {
+     "primitive": "tap"
+    },
+    {
+     "params": {
+      "order": [
+       "bg"
+      ],
+      "wrap": true
+     },
+     "primitive": "focus"
+    },
+    {
+     "params": {
+      "kinds": [
+       "tap"
+      ]
+     },
+     "primitive": "gesture"
+    }
+   ],
+   "语义": {
+    "focusable": true,
+    "labelFrom": "text",
+    "role": "slider",
+    "stableId": "hand-progress",
+    "valueFrom": "value"
+   },
+   "状态机": null,
+   "焦点序": 6,
+   "公共属性段": [
+    "前段",
+    "后段"
+   ],
+   "属性schema": [{"名":"文字","类型":"文本","原始类型":"文本","通道":"自身","默认值":"下载中…","单位":"","分组":"绘制","可设计":true,"可读":true,"可写":true,"适用":["手绘进度条"],"声明于":"手绘进度条"},{"名":"值","类型":"小数","原始类型":"小数","通道":"自身","默认值":70,"单位":"","分组":"绘制","可设计":true,"可读":true,"可写":true,"适用":["手绘进度条"],"声明于":"手绘进度条"},{"名":"值文本","类型":"文本","原始类型":"文本","通道":"自身","默认值":"70%","单位":"","分组":"绘制","可设计":true,"可读":true,"可写":true,"适用":["手绘进度条"],"声明于":"手绘进度条"},{"名":"色调","类型":"文本","原始类型":"文本","通道":"自身","默认值":"coral","单位":"","分组":"变体","可设计":true,"可读":true,"可写":true,"可选值":["coral","warm","mint"],"适用":["手绘进度条"],"声明于":"手绘进度条"}],
+   "事件集": [
+    {
+     "名": "被单击",
+     "签名": "被单击()"
+    }
+   ],
+   "默认属性": {
+    "宽度": 320,
+    "高度": 72,
+    "可见": true,
+    "可用": true
+   },
+   "示例属性": {},
+   "预览形态": "滑杆",
+   "绘制预览": {"schema":"drawlib-preview/1.3","markers":[],"behaviors":[{"primitive":"tap"},{"params":{"order":["bg"],"wrap":true},"primitive":"focus"},{"params":{"kinds":["tap"]},"primitive":"gesture"}],"stateMachine":null,"semantics":{"focusable":true,"labelFrom":"text","role":"slider","stableId":"hand-progress","valueFrom":"value"},"designSize":[320,72],"layers":[{"id":"bg","kind":"path","顶点引用":[0,0,64],"fill":{"token":"paperCard"},"stroke":{"cap":"round","join":"round","token":"pencil","width":2.05},"shadow":null,"constraints":null,"opacity":1.0,"backdrop":false,"layout":false,"scroll":false,"overlay":false,"textEdit":false,"positionBinding":null,"visible":true},{"id":"bgInner","kind":"path","顶点引用":[1,0,64],"fill":null,"stroke":{"cap":"round","join":"round","token":"pencilSoft","width":1.05},"shadow":null,"constraints":null,"opacity":0.38,"backdrop":false,"layout":false,"scroll":false,"overlay":false,"textEdit":false,"positionBinding":null,"visible":true},{"id":"label","kind":"text","rect":[16,10,200,22],"content":"内部文字","fill":{"token":"ink"},"fontSize":15,"align":"left","opacity":1,"backdrop":false,"layout":false,"scroll":false,"overlay":false,"textEdit":false,"positionBinding":null,"visible":true},{"id":"percent","kind":"text","rect":[262,10,44,22],"content":"内部值文本","fill":{"token":"ink"},"fontSize":15,"align":"right","opacity":1,"backdrop":false,"layout":false,"scroll":false,"overlay":false,"textEdit":false,"positionBinding":null,"visible":true},{"id":"starDoodle","kind":"path","顶点引用":[4,0,64],"fill":{"token":"warm"},"stroke":{"cap":"round","join":"round","token":"pencil","width":1.1},"shadow":null,"constraints":null,"opacity":1.0,"backdrop":false,"layout":false,"scroll":false,"overlay":false,"textEdit":false,"positionBinding":null,"visible":true},{"id":"track","kind":"path","顶点引用":[5,0,64],"fill":{"token":"trackOff"},"stroke":{"cap":"round","join":"round","token":"pencil","width":1.8},"shadow":null,"constraints":null,"opacity":1.0,"backdrop":false,"layout":false,"scroll":false,"overlay":false,"textEdit":false,"positionBinding":null,"visible":true},{"id":"fillBar","kind":"path","顶点引用":[6,0,64],"fill":{"token":"coralSoft"},"stroke":{"cap":"round","join":"round","token":"coralDeep","width":1.4},"shadow":null,"constraints":null,"opacity":1.0,"backdrop":false,"layout":false,"scroll":false,"overlay":false,"textEdit":false,"positionBinding":null,"visible":true},{"id":"fillHatch0","kind":"path","顶点引用":[7,0,64],"fill":{"token":"coral"},"stroke":null,"shadow":null,"constraints":null,"opacity":0.383,"backdrop":false,"layout":false,"scroll":false,"overlay":false,"textEdit":false,"positionBinding":null,"visible":true}],"states":["normal","hover","focused","pressed","selected","expanded","disabled"],"stateOverrides":{"disabled":{"bg":{"opacity":0.45}},"expanded":{"bg":{"stroke":{"token":"mintDeep","width":2.8}}},"focused":{"bg":{"stroke":{"token":"skyDeep","width":3.0}}},"hover":{"bg":{"stroke":{"token":"pencil","width":2.8}}},"pressed":{"bg":{"opacity":0.82}},"selected":{"bg":{"stroke":{"token":"coralDeep","width":2.8}}}},"variantAxes":[{"default":"coral","id":"tone","values":["coral","warm","mint"]}],"variantOverrides":{"tone":{"mint":{"fillBar":{"fill":{"token":"mintSoft"},"stroke":{"token":"mintDeep","width":1.4}}},"warm":{"fillBar":{"fill":{"token":"warmSoft"},"stroke":{"token":"warmDeep","width":1.4}}}}},"appear":null}
+  },
+  {
+   "种": "手绘单选复选",
+   "名": "手绘单选复选",
+   "种类": "绘制",
+   "分组": "绘制",
+   "父类": "绘制组件基类",
+   "容器": false,
+   "抽象": false,
+   "内部": false,
+   "可拖放": true,
+   "说明": "手绘单选复选",
+   "来源": "adapter_aster.py 生成",
+   "行为": [
+    {
+     "event": "selectionChanged",
+     "id": "radioSelect",
+     "params": {
+      "group": "handRadio",
+      "mode": "single",
+      "value": "option-a"
+     },
+     "primitive": "select",
+     "property": "selected"
+    },
+    {
+     "event": "checkChanged",
+     "id": "checkSelect",
+     "params": {
+      "mode": "toggle"
+     },
+     "primitive": "select",
+     "property": "checked"
+    },
+    {
+     "params": {
+      "order": [
+       "radioOn",
+       "checkOn"
+      ],
+      "wrap": true
+     },
+     "primitive": "focus"
+    },
+    {
+     "primitive": "tap"
+    }
+   ],
+   "语义": {
+    "focusable": true,
+    "label": "单选与复选",
+    "role": "radio",
+    "stableId": "choice-group",
+    "valueFrom": "value"
+   },
+   "状态机": null,
+   "焦点序": 7,
+   "公共属性段": [
+    "前段",
+    "后段"
+   ],
+   "属性schema": [{"名":"checked","类型":"逻辑型","原始类型":"逻辑型","通道":"自身","默认值":true,"单位":"","分组":"绘制","可设计":true,"可读":true,"可写":true,"适用":["手绘单选复选"],"声明于":"手绘单选复选"},{"名":"值","类型":"文本","原始类型":"文本","通道":"自身","默认值":"option-a","单位":"","分组":"绘制","可设计":true,"可读":true,"可写":true,"适用":["手绘单选复选"],"声明于":"手绘单选复选"}],
+   "事件集": [
+    {
+     "名": "被单击",
+     "签名": "被单击()"
+    },
+    {
+     "名": "选择变化",
+     "签名": "选择变化()"
+    },
+    {
+     "名": "checkChanged",
+     "签名": "checkChanged()"
+    },
+    {
+     "名": "焦点变化",
+     "签名": "焦点变化()"
+    }
+   ],
+   "默认属性": {
+    "宽度": 320,
+    "高度": 150,
+    "可见": true,
+    "可用": true
+   },
+   "示例属性": {},
+   "预览形态": "按钮",
+   "绘制预览": {"schema":"drawlib-preview/1.3","markers":[],"behaviors":[{"event":"selectionChanged","id":"radioSelect","params":{"group":"handRadio","mode":"single","value":"option-a"},"primitive":"select","property":"selected"},{"event":"checkChanged","id":"checkSelect","params":{"mode":"toggle"},"primitive":"select","property":"checked"},{"params":{"order":["radioOn","checkOn"],"wrap":true},"primitive":"focus"},{"primitive":"tap"}],"stateMachine":null,"semantics":{"focusable":true,"label":"单选与复选","role":"radio","stableId":"choice-group","valueFrom":"value"},"designSize":[320,150],"layers":[{"id":"bg","kind":"path","顶点引用":[0,0,64],"fill":{"token":"paperCard"},"stroke":{"cap":"round","join":"round","token":"pencil","width":2.05},"shadow":null,"constraints":null,"opacity":1.0,"backdrop":false,"layout":false,"scroll":false,"overlay":false,"textEdit":false,"positionBinding":null,"visible":true},{"id":"bgInner","kind":"path","顶点引用":[1,0,64],"fill":null,"stroke":{"cap":"round","join":"round","token":"pencilSoft","width":1.05},"shadow":null,"constraints":null,"opacity":0.38,"backdrop":false,"layout":false,"scroll":false,"overlay":false,"textEdit":false,"positionBinding":null,"visible":true},{"id":"bgGrain0","kind":"path","顶点引用":[2,0,64],"fill":{"token":"pencilSoft"},"stroke":null,"shadow":null,"constraints":null,"opacity":0.157,"backdrop":false,"layout":false,"scroll":false,"overlay":false,"textEdit":false,"positionBinding":null,"visible":true},{"id":"bgGrain1","kind":"path","顶点引用":[3,0,64],"fill":{"token":"pencilSoft"},"stroke":null,"shadow":null,"constraints":null,"opacity":0.145,"backdrop":false,"layout":false,"scroll":false,"overlay":false,"textEdit":false,"positionBinding":null,"visible":true},{"id":"bgGrain2","kind":"path","顶点引用":[4,0,64],"fill":{"token":"pencilSoft"},"stroke":null,"shadow":null,"constraints":null,"opacity":0.153,"backdrop":false,"layout":false,"scroll":false,"overlay":false,"textEdit":false,"positionBinding":null,"visible":true},{"id":"bgGrain3","kind":"path","顶点引用":[5,0,64],"fill":{"token":"pencilSoft"},"stroke":null,"shadow":null,"constraints":null,"opacity":0.139,"backdrop":false,"layout":false,"scroll":false,"overlay":false,"textEdit":false,"positionBinding":null,"visible":true},{"id":"bgGrain4","kind":"path","顶点引用":[6,0,64],"fill":{"token":"pencilSoft"},"stroke":null,"shadow":null,"constraints":null,"opacity":0.143,"backdrop":false,"layout":false,"scroll":false,"overlay":false,"textEdit":false,"positionBinding":null,"visible":true},{"id":"bgGrain5","kind":"path","顶点引用":[7,0,64],"fill":{"token":"pencilSoft"},"stroke":null,"shadow":null,"constraints":null,"opacity":0.132,"backdrop":false,"layout":false,"scroll":false,"overlay":false,"textEdit":false,"positionBinding":null,"visible":true},{"id":"bgGrain6","kind":"path","顶点引用":[8,0,64],"fill":{"token":"pencilSoft"},"stroke":null,"shadow":null,"constraints":null,"opacity":0.143,"backdrop":false,"layout":false,"scroll":false,"overlay":false,"textEdit":false,"positionBinding":null,"visible":true},{"id":"radioOn","kind":"path","顶点引用":[9,0,64],"fill":{"token":"paper"},"stroke":{"cap":"round","join":"round","token":"pencil","width":1.9},"shadow":null,"constraints":null,"opacity":1.0,"backdrop":false,"layout":false,"scroll":false,"overlay":false,"textEdit":false,"positionBinding":null,"visible":true},{"id":"radioDot","kind":"path","顶点引用":[10,0,64],"fill":{"token":"coral"},"stroke":{"cap":"round","join":"round","token":"pencil","width":1.2},"shadow":null,"constraints":null,"opacity":1.0,"backdrop":false,"layout":false,"scroll":false,"overlay":false,"textEdit":false,"positionBinding":null,"visible":true},{"id":"radioOnLabel","kind":"text","rect":[56,24,90,22],"content":"[[已选中]]","fill":{"token":"ink"},"fontSize":15,"align":"left","opacity":1,"backdrop":false,"layout":false,"scroll":false,"overlay":false,"textEdit":false,"positionBinding":null,"visible":true},{"id":"radioOff","kind":"path","顶点引用":[12,0,64],"fill":{"token":"paper"},"stroke":{"cap":"round","join":"round","token":"pencil","width":1.9},"shadow":null,"constraints":null,"opacity":1.0,"backdrop":false,"layout":false,"scroll":false,"overlay":false,"textEdit":false,"positionBinding":null,"visible":true},{"id":"radioOffLabel","kind":"text","rect":[56,64,90,22],"content":"[[未选中]]","fill":{"token":"ink"},"fontSize":15,"align":"left","opacity":1,"backdrop":false,"layout":false,"scroll":false,"overlay":false,"textEdit":false,"positionBinding":null,"visible":true},{"id":"radioDis","kind":"path","顶点引用":[14,0,64],"fill":{"token":"trackOff"},"stroke":{"cap":"round","join":"round","token":"pencil","width":1.9},"shadow":null,"constraints":null,"opacity":1.0,"backdrop":false,"layout":false,"scroll":false,"overlay":false,"textEdit":false,"positionBinding":null,"visible":true},{"id":"radioDisLabel","kind":"text","rect":[56,104,90,22],"content":"[[禁用]]","fill":{"token":"muted"},"fontSize":15,"align":"left","opacity":1,"backdrop":false,"layout":false,"scroll":false,"overlay":false,"textEdit":false,"positionBinding":null,"visible":true},{"id":"checkOn","kind":"path","顶点引用":[16,0,64],"fill":{"token":"mintSoft"},"stroke":{"cap":"round","join":"round","token":"pencil","width":2.05},"shadow":null,"constraints":null,"opacity":1.0,"backdrop":false,"layout":false,"scroll":false,"overlay":false,"textEdit":false,"positionBinding":null,"visible":true},{"id":"checkMark","kind":"path","顶点引用":[17,0,64],"fill":{"token":"mintDeep"},"stroke":null,"shadow":null,"constraints":null,"opacity":1.0,"backdrop":false,"layout":false,"scroll":false,"overlay":false,"textEdit":false,"positionBinding":null,"visible":true},{"id":"checkOnLabel","kind":"text","rect":[212,24,90,22],"content":"[[已勾选]]","fill":{"token":"ink"},"fontSize":15,"align":"left","opacity":1,"backdrop":false,"layout":false,"scroll":false,"overlay":false,"textEdit":false,"positionBinding":null,"visible":true},{"id":"checkOff","kind":"path","顶点引用":[19,0,64],"fill":{"token":"paper"},"stroke":{"cap":"round","join":"round","token":"pencil","width":2.05},"shadow":null,"constraints":null,"opacity":1.0,"backdrop":false,"layout":false,"scroll":false,"overlay":false,"textEdit":false,"positionBinding":null,"visible":true},{"id":"checkOffLabel","kind":"text","rect":[212,64,90,22],"content":"[[未勾选]]","fill":{"token":"ink"},"fontSize":15,"align":"left","opacity":1,"backdrop":false,"layout":false,"scroll":false,"overlay":false,"textEdit":false,"positionBinding":null,"visible":true},{"id":"checkPart","kind":"path","顶点引用":[21,0,64],"fill":{"token":"warmSoft"},"stroke":{"cap":"round","join":"round","token":"pencil","width":2.05},"shadow":null,"constraints":null,"opacity":1.0,"backdrop":false,"layout":false,"scroll":false,"overlay":false,"textEdit":false,"positionBinding":null,"visible":true},{"id":"partMark","kind":"path","顶点引用":[22,0,64],"fill":{"token":"warmDeep"},"stroke":null,"shadow":null,"constraints":null,"opacity":1.0,"backdrop":false,"layout":false,"scroll":false,"overlay":false,"textEdit":false,"positionBinding":null,"visible":true},{"id":"checkPartLabel","kind":"text","rect":[212,104,100,22],"content":"[[部分选中]]","fill":{"token":"ink"},"fontSize":15,"align":"left","opacity":1,"backdrop":false,"layout":false,"scroll":false,"overlay":false,"textEdit":false,"positionBinding":null,"visible":true},{"id":"heartDoodle","kind":"path","顶点引用":[24,0,64],"fill":null,"stroke":{"cap":"round","join":"round","token":"coralDeep","width":1.6},"shadow":null,"constraints":null,"opacity":1.0,"backdrop":false,"layout":false,"scroll":false,"overlay":false,"textEdit":false,"positionBinding":null,"visible":true}],"states":["normal","hover","focused","pressed","selected","expanded","disabled"],"stateOverrides":{"disabled":{"bg":{"opacity":0.5},"radioDis":{"opacity":0.6}},"expanded":{"bg":{"stroke":{"token":"mintDeep","width":2.8}}},"focused":{"bg":{"stroke":{"token":"skyDeep","width":3.0}}},"hover":{"bg":{"stroke":{"token":"pencil","width":2.8}}},"pressed":{"bg":{"opacity":0.82}},"selected":{"bg":{"stroke":{"token":"coralDeep","width":2.8}},"checkMark":{"opacity":1},"radioDot":{"fill":{"token":"coralDeep"}}}},"variantAxes":[],"variantOverrides":{},"appear":null}
+  },
+  {
+   "种": "手绘对话框",
+   "名": "手绘对话框",
+   "种类": "绘制",
+   "分组": "绘制",
+   "父类": "绘制组件基类",
+   "容器": false,
+   "抽象": false,
+   "内部": false,
+   "可拖放": true,
+   "说明": "手绘对话框",
+   "来源": "adapter_aster.py 生成",
+   "行为": [
+    {
+     "event": "selectionChanged",
+     "params": {
+      "mode": "toggle"
+     },
+     "primitive": "select",
+     "property": "expanded"
+    },
+    {
+     "event": "overlayChanged",
+     "params": {
+      "anchor": "header",
+      "content": [
+       "panel",
+       "panelInner",
+       "tape",
+       "heartDoodle",
+       "sparkL",
+       "sparkR",
+       "dialogTitle",
+       "bodyText",
+       "closeX1",
+       "closeX2",
+       "cancelBtn",
+       "cancelLabel",
+       "confirmBtn",
+       "confirmLabel",
+       "confirmStar",
+       "headerHatch0",
+       "headerHatch1",
+       "headerHatch2",
+       "panelScribble",
+       "panelGrain0",
+       "panelGrain1",
+       "panelGrain2",
+       "panelGrain3",
+       "panelGrain4",
+       "panelGrain5",
+       "panelGrain6",
+       "confirmBtnHatch0",
+       "confirmBtnHatch1",
+       "confirmBtnHatch2"
+      ],
+      "dismissOnBack": true,
+      "dismissOnOutside": true,
+      "focusTrap": true,
+      "kind": "dialog",
+      "modal": true
+     },
+     "primitive": "overlay",
+     "property": "expanded"
+    },
+    {
+     "params": {
+      "order": [
+       "header"
+      ],
+      "wrap": true
+     },
+     "primitive": "focus"
+    },
+    {
+     "primitive": "tap"
+    }
+   ],
+   "语义": {
+    "focusable": true,
+    "labelFrom": "title",
+    "role": "button",
+    "stableId": "hand-dialog"
+   },
+   "状态机": {
+    "initial": "collapsed",
+    "transitions": [
+     {
+      "animation": "expand",
+      "from": "collapsed",
+      "to": "expanded",
+      "trigger": "toggle"
+     },
+     {
+      "animation": "expand",
+      "from": "expanded",
+      "to": "collapsed",
+      "trigger": "toggle"
+     }
+    ]
+   },
+   "焦点序": 8,
+   "公共属性段": [
+    "前段",
+    "后段"
+   ],
+   "属性schema": [{"名":"标题","类型":"文本","原始类型":"文本","通道":"自身","默认值":"保存成功！","单位":"","分组":"绘制","可设计":true,"可读":true,"可写":true,"适用":["手绘对话框"],"声明于":"手绘对话框"},{"名":"正文","类型":"文本","原始类型":"文本","通道":"自身","默认值":"你的手绘组件已保存到草稿箱啦～","单位":"","分组":"绘制","可设计":true,"可读":true,"可写":true,"适用":["手绘对话框"],"声明于":"手绘对话框"},{"名":"取消文字","类型":"文本","原始类型":"文本","通道":"自身","默认值":"取消","单位":"","分组":"绘制","可设计":true,"可读":true,"可写":true,"适用":["手绘对话框"],"声明于":"手绘对话框"},{"名":"确认文字","类型":"文本","原始类型":"文本","通道":"自身","默认值":"确定","单位":"","分组":"绘制","可设计":true,"可读":true,"可写":true,"适用":["手绘对话框"],"声明于":"手绘对话框"},{"名":"展开进度","类型":"小数","原始类型":"小数","通道":"自身","默认值":0,"单位":"","分组":"绘制","可设计":true,"可读":true,"可写":true,"适用":["手绘对话框"],"声明于":"手绘对话框"}],
+   "事件集": [
+    {
+     "名": "被单击",
+     "签名": "被单击()"
+    },
+    {
+     "名": "选择变化",
+     "签名": "选择变化()"
+    },
+    {
+     "名": "浮层变化",
+     "签名": "浮层变化()"
+    },
+    {
+     "名": "已确认",
+     "签名": "已确认()"
+    },
+    {
+     "名": "已取消",
+     "签名": "已取消()"
+    },
+    {
+     "名": "焦点变化",
+     "签名": "焦点变化()"
+    }
+   ],
+   "默认属性": {
+    "宽度": 320,
+    "高度": 240,
+    "可见": true,
+    "可用": true
+   },
+   "示例属性": {},
+   "预览形态": "按钮",
+   "绘制预览": {"schema":"drawlib-preview/1.3","markers":["overlay"],"behaviors":[{"event":"selectionChanged","params":{"mode":"toggle"},"primitive":"select","property":"expanded"},{"event":"overlayChanged","params":{"anchor":"header","content":["panel","panelInner","tape","heartDoodle","sparkL","sparkR","dialogTitle","bodyText","closeX1","closeX2","cancelBtn","cancelLabel","confirmBtn","confirmLabel","confirmStar","headerHatch0","headerHatch1","headerHatch2","panelScribble","panelGrain0","panelGrain1","panelGrain2","panelGrain3","panelGrain4","panelGrain5","panelGrain6","confirmBtnHatch0","confirmBtnHatch1","confirmBtnHatch2"],"dismissOnBack":true,"dismissOnOutside":true,"focusTrap":true,"kind":"dialog","modal":true},"primitive":"overlay","property":"expanded"},{"params":{"order":["header"],"wrap":true},"primitive":"focus"},{"primitive":"tap"}],"stateMachine":{"initial":"collapsed","transitions":[{"animation":"expand","from":"collapsed","to":"expanded","trigger":"toggle"},{"animation":"expand","from":"expanded","to":"collapsed","trigger":"toggle"}]},"semantics":{"focusable":true,"labelFrom":"title","role":"button","stableId":"hand-dialog"},"designSize":[320,240],"layers":[{"id":"header","kind":"path","顶点引用":[0,0,64],"fill":{"token":"skySoft"},"stroke":{"cap":"round","join":"round","token":"pencil","width":2.05},"shadow":null,"constraints":null,"opacity":1.0,"backdrop":false,"layout":false,"scroll":false,"overlay":false,"textEdit":false,"positionBinding":null,"visible":true},{"id":"headerHatch0","kind":"path","顶点引用":[4,0,64],"fill":{"token":"sky"},"stroke":null,"shadow":null,"constraints":null,"opacity":0.249,"backdrop":false,"layout":false,"scroll":false,"overlay":true,"textEdit":false,"positionBinding":null,"visible":true},{"id":"headerHatch1","kind":"path","顶点引用":[5,0,64],"fill":{"token":"sky"},"stroke":null,"shadow":null,"constraints":null,"opacity":0.187,"backdrop":false,"layout":false,"scroll":false,"overlay":true,"textEdit":false,"positionBinding":null,"visible":true},{"id":"headerHatch2","kind":"path","顶点引用":[6,0,64],"fill":{"token":"sky"},"stroke":null,"shadow":null,"constraints":null,"opacity":0.134,"backdrop":false,"layout":false,"scroll":false,"overlay":true,"textEdit":false,"positionBinding":null,"visible":true},{"id":"headerInner","kind":"path","顶点引用":[1,0,64],"fill":null,"stroke":{"cap":"round","join":"round","token":"pencilSoft","width":1.05},"shadow":null,"constraints":null,"opacity":0.38,"backdrop":false,"layout":false,"scroll":false,"overlay":false,"textEdit":false,"positionBinding":null,"visible":true},{"id":"headerTitle","kind":"text","rect":[60,14,200,24],"content":"[[点我打开对话框 ♡]]","fill":{"token":"ink"},"fontSize":15,"align":"center","opacity":1,"backdrop":false,"layout":false,"scroll":false,"overlay":false,"textEdit":false,"positionBinding":null,"visible":true},{"id":"headerChevron","kind":"path","顶点引用":[3,0,64],"fill":{"token":"pencil"},"stroke":null,"shadow":null,"constraints":null,"opacity":1.0,"backdrop":false,"layout":false,"scroll":false,"overlay":false,"textEdit":false,"positionBinding":null,"visible":true},{"id":"panel","kind":"path","顶点引用":[7,0,64],"fill":{"token":"paperCard"},"stroke":{"cap":"round","join":"round","token":"pencil","width":2.05},"shadow":{"blur":5.0,"dx":3,"dy":4,"opacity":0.13,"token":"shadow"},"constraints":null,"opacity":1.0,"backdrop":false,"layout":false,"scroll":false,"overlay":true,"textEdit":false,"positionBinding":null,"visible":true},{"id":"panelInner","kind":"path","顶点引用":[8,0,64],"fill":null,"stroke":{"cap":"round","join":"round","token":"pencilSoft","width":1.05},"shadow":null,"constraints":null,"opacity":0.38,"backdrop":false,"layout":false,"scroll":false,"overlay":true,"textEdit":false,"positionBinding":null,"visible":true},{"id":"panelScribble","kind":"path","顶点引用":[9,0,64],"fill":{"token":"pencilSoft"},"stroke":null,"shadow":null,"constraints":null,"opacity":0.2,"backdrop":false,"layout":false,"scroll":false,"overlay":true,"textEdit":false,"positionBinding":null,"visible":true},{"id":"panelGrain0","kind":"path","顶点引用":[10,0,64],"fill":{"token":"pencilSoft"},"stroke":null,"shadow":null,"constraints":null,"opacity":0.129,"backdrop":false,"layout":false,"scroll":false,"overlay":true,"textEdit":false,"positionBinding":null,"visible":true},{"id":"panelGrain1","kind":"path","顶点引用":[11,0,64],"fill":{"token":"pencilSoft"},"stroke":null,"shadow":null,"constraints":null,"opacity":0.122,"backdrop":false,"layout":false,"scroll":false,"overlay":true,"textEdit":false,"positionBinding":null,"visible":true},{"id":"panelGrain2","kind":"path","顶点引用":[12,0,64],"fill":{"token":"pencilSoft"},"stroke":null,"shadow":null,"constraints":null,"opacity":0.136,"backdrop":false,"layout":false,"scroll":false,"overlay":true,"textEdit":false,"positionBinding":null,"visible":true},{"id":"panelGrain3","kind":"path","顶点引用":[13,0,64],"fill":{"token":"pencilSoft"},"stroke":null,"shadow":null,"constraints":null,"opacity":0.151,"backdrop":false,"layout":false,"scroll":false,"overlay":true,"textEdit":false,"positionBinding":null,"visible":true},{"id":"panelGrain4","kind":"path","顶点引用":[14,0,64],"fill":{"token":"pencilSoft"},"stroke":null,"shadow":null,"constraints":null,"opacity":0.127,"backdrop":false,"layout":false,"scroll":false,"overlay":true,"textEdit":false,"positionBinding":null,"visible":true},{"id":"panelGrain5","kind":"path","顶点引用":[15,0,64],"fill":{"token":"pencilSoft"},"stroke":null,"shadow":null,"constraints":null,"opacity":0.106,"backdrop":false,"layout":false,"scroll":false,"overlay":true,"textEdit":false,"positionBinding":null,"visible":true},{"id":"panelGrain6","kind":"path","顶点引用":[16,0,64],"fill":{"token":"pencilSoft"},"stroke":null,"shadow":null,"constraints":null,"opacity":0.108,"backdrop":false,"layout":false,"scroll":false,"overlay":true,"textEdit":false,"positionBinding":null,"visible":true},{"id":"tape","kind":"path","顶点引用":[17,0,64],"fill":{"token":"warm"},"stroke":{"cap":"round","join":"round","token":"pencilSoft","width":1.2},"shadow":null,"constraints":null,"opacity":0.75,"backdrop":false,"layout":false,"scroll":false,"overlay":true,"textEdit":false,"positionBinding":null,"visible":true},{"id":"heartDoodle","kind":"path","顶点引用":[18,0,64],"fill":{"token":"coralSoft"},"stroke":{"cap":"round","join":"round","token":"coralDeep","width":1.8},"shadow":null,"constraints":null,"opacity":1.0,"backdrop":false,"layout":false,"scroll":false,"overlay":true,"textEdit":false,"positionBinding":null,"visible":true},{"id":"sparkL","kind":"path","顶点引用":[19,0,64],"fill":{"token":"warm"},"stroke":{"cap":"round","join":"round","token":"pencil","width":1.0},"shadow":null,"constraints":null,"opacity":1.0,"backdrop":false,"layout":false,"scroll":false,"overlay":true,"textEdit":false,"positionBinding":null,"visible":true},{"id":"sparkR","kind":"path","顶点引用":[20,0,64],"fill":{"token":"warm"},"stroke":{"cap":"round","join":"round","token":"pencil","width":1.0},"shadow":null,"constraints":null,"opacity":1.0,"backdrop":false,"layout":false,"scroll":false,"overlay":true,"textEdit":false,"positionBinding":null,"visible":true},{"id":"dialogTitle","kind":"text","rect":[60,116,200,28],"content":"内部标题","fill":{"token":"ink"},"fontSize":19,"align":"center","opacity":1,"backdrop":false,"layout":false,"scroll":false,"overlay":true,"textEdit":false,"positionBinding":null,"visible":true},{"id":"bodyText","kind":"text","rect":[40,148,240,22],"content":"内部正文","fill":{"token":"muted"},"fontSize":13,"align":"center","opacity":1,"backdrop":false,"layout":false,"scroll":false,"overlay":true,"textEdit":false,"positionBinding":null,"visible":true},{"id":"closeX1","kind":"path","顶点引用":[23,0,64],"fill":{"token":"pencil"},"stroke":null,"shadow":null,"constraints":null,"opacity":1.0,"backdrop":false,"layout":false,"scroll":false,"overlay":true,"textEdit":false,"positionBinding":null,"visible":true},{"id":"closeX2","kind":"path","顶点引用":[24,0,64],"fill":{"token":"pencil"},"stroke":null,"shadow":null,"constraints":null,"opacity":1.0,"backdrop":false,"layout":false,"scroll":false,"overlay":true,"textEdit":false,"positionBinding":null,"visible":true},{"id":"cancelBtn","kind":"path","顶点引用":[25,0,64],"fill":{"token":"paperCard"},"stroke":{"cap":"round","join":"round","token":"pencil","width":2.05},"shadow":null,"constraints":null,"opacity":1.0,"backdrop":false,"layout":false,"scroll":false,"overlay":true,"textEdit":false,"positionBinding":null,"visible":true},{"id":"cancelLabel","kind":"text","rect":[44,189,104,22],"content":"内部取消文字","fill":{"token":"ink"},"fontSize":15,"align":"center","opacity":1,"backdrop":false,"layout":false,"scroll":false,"overlay":true,"textEdit":false,"positionBinding":null,"visible":true},{"id":"confirmBtn","kind":"path","顶点引用":[27,0,64],"fill":{"token":"coralSoft"},"stroke":{"cap":"round","join":"round","token":"pencil","width":2.05},"shadow":null,"constraints":null,"opacity":1.0,"backdrop":false,"layout":false,"scroll":false,"overlay":true,"textEdit":false,"positionBinding":null,"visible":true},{"id":"confirmBtnHatch0","kind":"path","顶点引用":[28,0,64],"fill":{"token":"coral"},"stroke":null,"shadow":null,"constraints":null,"opacity":0.172,"backdrop":false,"layout":false,"scroll":false,"overlay":true,"textEdit":false,"positionBinding":null,"visible":true},{"id":"confirmBtnHatch1","kind":"path","顶点引用":[29,0,64],"fill":{"token":"coral"},"stroke":null,"shadow":null,"constraints":null,"opacity":0.133,"backdrop":false,"layout":false,"scroll":false,"overlay":true,"textEdit":false,"positionBinding":null,"visible":true},{"id":"confirmBtnHatch2","kind":"path","顶点引用":[30,0,64],"fill":{"token":"coral"},"stroke":null,"shadow":null,"constraints":null,"opacity":0.195,"backdrop":false,"layout":false,"scroll":false,"overlay":true,"textEdit":false,"positionBinding":null,"visible":true},{"id":"confirmLabel","kind":"text","rect":[172,189,104,22],"content":"内部确认文字","fill":{"token":"onCoral"},"fontSize":15,"align":"center","opacity":1,"backdrop":false,"layout":false,"scroll":false,"overlay":true,"textEdit":false,"positionBinding":null,"visible":true},{"id":"confirmStar","kind":"path","顶点引用":[32,0,64],"fill":{"token":"warm"},"stroke":{"cap":"round","join":"round","token":"pencil","width":1.0},"shadow":null,"constraints":null,"opacity":1.0,"backdrop":false,"layout":false,"scroll":false,"overlay":true,"textEdit":false,"positionBinding":null,"visible":true}],"states":["normal","hover","focused","pressed","selected","expanded","disabled"],"stateOverrides":{"disabled":{"header":{"opacity":0.45}},"expanded":{"header":{"stroke":{"token":"mintDeep","width":2.8}}},"focused":{"header":{"stroke":{"token":"skyDeep","width":3.0}}},"hover":{"header":{"stroke":{"token":"pencil","width":2.8}}},"pressed":{"header":{"opacity":0.82}},"selected":{"header":{"stroke":{"token":"coralDeep","width":2.8}}}},"variantAxes":[],"variantOverrides":{},"appear":null}
+  },
+  {
+   "种": "手绘列表",
+   "名": "手绘列表",
+   "种类": "绘制",
+   "分组": "绘制",
+   "父类": "绘制组件基类",
+   "容器": false,
+   "抽象": false,
+   "内部": false,
+   "可拖放": true,
+   "说明": "手绘列表",
+   "来源": "adapter_aster.py 生成",
+   "行为": [
+    {
+     "event": "scrollChanged",
+     "params": {
+      "axis": "vertical",
+      "contentSize": [
+       320,
+       264
+      ],
+      "itemCount": 4,
+      "itemSize": 62,
+      "items": [
+       "row1",
+       "row1Avatar",
+       "row1Doodle",
+       "row1Title",
+       "row1Sub",
+       "row1Chevron",
+       "row1Divider",
+       "row2",
+       "row2Avatar",
+       "row2Doodle",
+       "row2Title",
+       "row2Sub",
+       "row2Chevron",
+       "row2Divider",
+       "row3",
+       "row3Avatar",
+       "row3Doodle",
+       "row3Title",
+       "row3Sub",
+       "row3Chevron",
+       "row3Divider",
+       "row4",
+       "row4Avatar",
+       "row4Doodle",
+       "row4Title",
+       "row4Sub"
+      ],
+      "overscan": 62,
+      "viewport": [
+       0,
+       8,
+       320,
+       248
+      ],
+      "virtual": false
+     },
+     "primitive": "scroll",
+     "property": "scrollOffset"
+    },
+    {
+     "event": "selectionChanged",
+     "params": {
+      "group": "handRows",
+      "mode": "single"
+     },
+     "primitive": "select",
+     "property": "value"
+    },
+    {
+     "params": {
+      "kinds": [
+       "tap",
+       "longPress",
+       "swipe"
+      ],
+      "longPressMs": 450,
+      "swipeThreshold": 48
+     },
+     "primitive": "gesture"
+    },
+    {
+     "params": {
+      "order": [
+       "bg"
+      ],
+      "wrap": true
+     },
+     "primitive": "focus"
+    },
+    {
+     "primitive": "tap"
+    }
+   ],
+   "语义": {
+    "focusable": true,
+    "labelFrom": "text",
+    "role": "list",
+    "stableId": "hand-list",
+    "valueFrom": "value"
+   },
+   "状态机": null,
+   "焦点序": 9,
+   "公共属性段": [
+    "前段",
+    "后段"
+   ],
+   "属性schema": [{"名":"文字","类型":"文本","原始类型":"文本","通道":"自身","默认值":"小熊的笔记","单位":"","分组":"绘制","可设计":true,"可读":true,"可写":true,"适用":["手绘列表"],"声明于":"手绘列表"},{"名":"值","类型":"文本","原始类型":"文本","通道":"自身","默认值":"row1","单位":"","分组":"绘制","可设计":true,"可读":true,"可写":true,"适用":["手绘列表"],"声明于":"手绘列表"},{"名":"滚动偏移","类型":"小数","原始类型":"小数","通道":"自身","默认值":0,"单位":"","分组":"绘制","可设计":true,"可读":true,"可写":true,"适用":["手绘列表"],"声明于":"手绘列表"}],
+   "事件集": [
+    {
+     "名": "被单击",
+     "签名": "被单击()"
+    },
+    {
+     "名": "选择变化",
+     "签名": "选择变化()"
+    },
+    {
+     "名": "被长按",
+     "签名": "被长按()"
+    },
+    {
+     "名": "被滑动",
+     "签名": "被滑动()"
+    },
+    {
+     "名": "焦点变化",
+     "签名": "焦点变化()"
+    },
+    {
+     "名": "滚动变化",
+     "签名": "滚动变化()"
+    }
+   ],
+   "默认属性": {
+    "宽度": 320,
+    "高度": 264,
+    "可见": true,
+    "可用": true
+   },
+   "示例属性": {},
+   "预览形态": "列表",
+   "绘制预览": {"schema":"drawlib-preview/1.3","markers":["scroll"],"behaviors":[{"event":"scrollChanged","params":{"axis":"vertical","contentSize":[320,264],"itemCount":4,"itemSize":62,"items":["row1","row1Avatar","row1Doodle","row1Title","row1Sub","row1Chevron","row1Divider","row2","row2Avatar","row2Doodle","row2Title","row2Sub","row2Chevron","row2Divider","row3","row3Avatar","row3Doodle","row3Title","row3Sub","row3Chevron","row3Divider","row4","row4Avatar","row4Doodle","row4Title","row4Sub"],"overscan":62,"viewport":[0,8,320,248],"virtual":false},"primitive":"scroll","property":"scrollOffset"},{"event":"selectionChanged","params":{"group":"handRows","mode":"single"},"primitive":"select","property":"value"},{"params":{"kinds":["tap","longPress","swipe"],"longPressMs":450,"swipeThreshold":48},"primitive":"gesture"},{"params":{"order":["bg"],"wrap":true},"primitive":"focus"},{"primitive":"tap"}],"stateMachine":null,"semantics":{"focusable":true,"labelFrom":"text","role":"list","stableId":"hand-list","valueFrom":"value"},"designSize":[320,264],"layers":[{"id":"bg","kind":"path","顶点引用":[0,0,64],"fill":{"token":"paperCard"},"stroke":{"cap":"round","join":"round","token":"pencil","width":2.05},"shadow":{"blur":5.0,"dx":3,"dy":4,"opacity":0.13,"token":"shadow"},"constraints":null,"opacity":1.0,"backdrop":false,"layout":false,"scroll":false,"overlay":false,"textEdit":false,"positionBinding":null,"visible":true},{"id":"bgInner","kind":"path","顶点引用":[1,0,64],"fill":null,"stroke":{"cap":"round","join":"round","token":"pencilSoft","width":1.05},"shadow":null,"constraints":null,"opacity":0.38,"backdrop":false,"layout":false,"scroll":false,"overlay":false,"textEdit":false,"positionBinding":null,"visible":true},{"id":"bgScribble","kind":"path","顶点引用":[2,0,64],"fill":{"token":"pencilSoft"},"stroke":null,"shadow":null,"constraints":null,"opacity":0.2,"backdrop":false,"layout":false,"scroll":false,"overlay":false,"textEdit":false,"positionBinding":null,"visible":true},{"id":"bgGrain0","kind":"path","顶点引用":[3,0,64],"fill":{"token":"pencilSoft"},"stroke":null,"shadow":null,"constraints":null,"opacity":0.159,"backdrop":false,"layout":false,"scroll":false,"overlay":false,"textEdit":false,"positionBinding":null,"visible":true},{"id":"bgGrain1","kind":"path","顶点引用":[4,0,64],"fill":{"token":"pencilSoft"},"stroke":null,"shadow":null,"constraints":null,"opacity":0.154,"backdrop":false,"layout":false,"scroll":false,"overlay":false,"textEdit":false,"positionBinding":null,"visible":true},{"id":"bgGrain2","kind":"path","顶点引用":[5,0,64],"fill":{"token":"pencilSoft"},"stroke":null,"shadow":null,"constraints":null,"opacity":0.126,"backdrop":false,"layout":false,"scroll":false,"overlay":false,"textEdit":false,"positionBinding":null,"visible":true},{"id":"bgGrain3","kind":"path","顶点引用":[6,0,64],"fill":{"token":"pencilSoft"},"stroke":null,"shadow":null,"constraints":null,"opacity":0.153,"backdrop":false,"layout":false,"scroll":false,"overlay":false,"textEdit":false,"positionBinding":null,"visible":true},{"id":"bgGrain4","kind":"path","顶点引用":[7,0,64],"fill":{"token":"pencilSoft"},"stroke":null,"shadow":null,"constraints":null,"opacity":0.127,"backdrop":false,"layout":false,"scroll":false,"overlay":false,"textEdit":false,"positionBinding":null,"visible":true},{"id":"bgGrain5","kind":"path","顶点引用":[8,0,64],"fill":{"token":"pencilSoft"},"stroke":null,"shadow":null,"constraints":null,"opacity":0.157,"backdrop":false,"layout":false,"scroll":false,"overlay":false,"textEdit":false,"positionBinding":null,"visible":true},{"id":"bgGrain6","kind":"path","顶点引用":[9,0,64],"fill":{"token":"pencilSoft"},"stroke":null,"shadow":null,"constraints":null,"opacity":0.15,"backdrop":false,"layout":false,"scroll":false,"overlay":false,"textEdit":false,"positionBinding":null,"visible":true},{"id":"row1","kind":"path","顶点引用":[10,0,64],"fill":{"token":"paper"},"stroke":{"cap":"round","join":"round","token":"pencil","width":2.05},"shadow":null,"constraints":null,"opacity":1.0,"backdrop":false,"layout":false,"scroll":true,"overlay":false,"textEdit":false,"positionBinding":null,"visible":true},{"id":"row1Avatar","kind":"path","顶点引用":[11,0,64],"fill":{"token":"coralSoft"},"stroke":{"cap":"round","join":"round","token":"pencil","width":1.6},"shadow":null,"constraints":null,"opacity":1.0,"backdrop":false,"layout":false,"scroll":true,"overlay":false,"textEdit":false,"positionBinding":null,"visible":true},{"id":"row1Doodle","kind":"path","顶点引用":[12,0,64],"fill":{"token":"coral"},"stroke":{"cap":"round","join":"round","token":"pencil","width":1.2},"shadow":null,"constraints":null,"opacity":1.0,"backdrop":false,"layout":false,"scroll":true,"overlay":false,"textEdit":false,"positionBinding":null,"visible":true},{"id":"row1Title","kind":"text","rect":[70,20,190,22],"content":"[[小熊的笔记]]","fill":{"token":"ink"},"fontSize":15,"align":"left","opacity":1,"backdrop":false,"layout":false,"scroll":true,"overlay":false,"textEdit":false,"positionBinding":null,"visible":true},{"id":"row1Sub","kind":"text","rect":[70,43,190,18],"content":"[[刚刚更新 · 12条组件]]","fill":{"token":"muted"},"fontSize":12,"align":"left","opacity":1,"backdrop":false,"layout":false,"scroll":true,"overlay":false,"textEdit":false,"positionBinding":null,"visible":true},{"id":"row1Chevron","kind":"path","顶点引用":[15,0,64],"fill":{"token":"pencilSoft"},"stroke":null,"shadow":null,"constraints":null,"opacity":1.0,"backdrop":false,"layout":false,"scroll":true,"overlay":false,"textEdit":false,"positionBinding":null,"visible":true},{"id":"row1Divider","kind":"path","顶点引用":[16,0,64],"fill":{"token":"pencilSoft"},"stroke":null,"shadow":null,"constraints":null,"opacity":0.5,"backdrop":false,"layout":false,"scroll":true,"overlay":false,"textEdit":false,"positionBinding":null,"visible":true},{"id":"row2","kind":"path","顶点引用":[17,0,64],"fill":{"token":"paperCard"},"stroke":{"cap":"round","join":"round","token":"pencil","width":2.05},"shadow":null,"constraints":null,"opacity":1.0,"backdrop":false,"layout":false,"scroll":true,"overlay":false,"textEdit":false,"positionBinding":null,"visible":true},{"id":"row2Avatar","kind":"path","顶点引用":[18,0,64],"fill":{"token":"warmSoft"},"stroke":{"cap":"round","join":"round","token":"pencil","width":1.6},"shadow":null,"constraints":null,"opacity":1.0,"backdrop":false,"layout":false,"scroll":true,"overlay":false,"textEdit":false,"positionBinding":null,"visible":true},{"id":"row2Doodle","kind":"path","顶点引用":[19,0,64],"fill":{"token":"warm"},"stroke":{"cap":"round","join":"round","token":"pencil","width":1.4},"shadow":null,"constraints":null,"opacity":1.0,"backdrop":false,"layout":false,"scroll":true,"overlay":false,"textEdit":false,"positionBinding":null,"visible":true},{"id":"row2Title","kind":"text","rect":[70,82,190,22],"content":"[[灵感收藏]]","fill":{"token":"ink"},"fontSize":15,"align":"left","opacity":1,"backdrop":false,"layout":false,"scroll":true,"overlay":false,"textEdit":false,"positionBinding":null,"visible":true},{"id":"row2Sub","kind":"text","rect":[70,105,190,18],"content":"[[手绘 / 涂鸦 / 贴纸]]","fill":{"token":"muted"},"fontSize":12,"align":"left","opacity":1,"backdrop":false,"layout":false,"scroll":true,"overlay":false,"textEdit":false,"positionBinding":null,"visible":true},{"id":"row2Chevron","kind":"path","顶点引用":[22,0,64],"fill":{"token":"pencilSoft"},"stroke":null,"shadow":null,"constraints":null,"opacity":1.0,"backdrop":false,"layout":false,"scroll":true,"overlay":false,"textEdit":false,"positionBinding":null,"visible":true},{"id":"row2Divider","kind":"path","顶点引用":[23,0,64],"fill":{"token":"pencilSoft"},"stroke":null,"shadow":null,"constraints":null,"opacity":0.5,"backdrop":false,"layout":false,"scroll":true,"overlay":false,"textEdit":false,"positionBinding":null,"visible":true},{"id":"row3","kind":"path","顶点引用":[24,0,64],"fill":{"token":"paper"},"stroke":{"cap":"round","join":"round","token":"pencil","width":2.05},"shadow":null,"constraints":null,"opacity":1.0,"backdrop":false,"layout":false,"scroll":true,"overlay":false,"textEdit":false,"positionBinding":null,"visible":true},{"id":"row3Avatar","kind":"path","顶点引用":[25,0,64],"fill":{"token":"mintSoft"},"stroke":{"cap":"round","join":"round","token":"pencil","width":1.6},"shadow":null,"constraints":null,"opacity":1.0,"backdrop":false,"layout":false,"scroll":true,"overlay":false,"textEdit":false,"positionBinding":null,"visible":true},{"id":"row3Doodle","kind":"path","顶点引用":[26,0,64],"fill":{"token":"coral"},"stroke":{"cap":"round","join":"round","token":"pencil","width":1.2},"shadow":null,"constraints":null,"opacity":1.0,"backdrop":false,"layout":false,"scroll":true,"overlay":false,"textEdit":false,"positionBinding":null,"visible":true},{"id":"row3Title","kind":"text","rect":[70,144,190,22],"content":"[[我的收藏]]","fill":{"token":"ink"},"fontSize":15,"align":"left","opacity":1,"backdrop":false,"layout":false,"scroll":true,"overlay":false,"textEdit":false,"positionBinding":null,"visible":true},{"id":"row3Sub","kind":"text","rect":[70,167,190,18],"content":"[[共 28 个]]","fill":{"token":"muted"},"fontSize":12,"align":"left","opacity":1,"backdrop":false,"layout":false,"scroll":true,"overlay":false,"textEdit":false,"positionBinding":null,"visible":true},{"id":"row3Chevron","kind":"path","顶点引用":[29,0,64],"fill":{"token":"pencilSoft"},"stroke":null,"shadow":null,"constraints":null,"opacity":1.0,"backdrop":false,"layout":false,"scroll":true,"overlay":false,"textEdit":false,"positionBinding":null,"visible":true},{"id":"row3Divider","kind":"path","顶点引用":[30,0,64],"fill":{"token":"pencilSoft"},"stroke":null,"shadow":null,"constraints":null,"opacity":0.5,"backdrop":false,"layout":false,"scroll":true,"overlay":false,"textEdit":false,"positionBinding":null,"visible":true},{"id":"row4","kind":"path","顶点引用":[31,0,64],"fill":{"token":"paperCard"},"stroke":{"cap":"round","join":"round","token":"pencil","width":2.05},"shadow":null,"constraints":null,"opacity":1.0,"backdrop":false,"layout":false,"scroll":true,"overlay":false,"textEdit":false,"positionBinding":null,"visible":true},{"id":"row4Avatar","kind":"path","顶点引用":[32,0,64],"fill":{"token":"skySoft"},"stroke":{"cap":"round","join":"round","token":"pencil","width":1.6},"shadow":null,"constraints":null,"opacity":1.0,"backdrop":false,"layout":false,"scroll":true,"overlay":false,"textEdit":false,"positionBinding":null,"visible":true},{"id":"row4Doodle","kind":"path","顶点引用":[33,0,64],"fill":{"token":"pencil"},"stroke":null,"shadow":null,"constraints":null,"opacity":1.0,"backdrop":false,"layout":false,"scroll":true,"overlay":false,"textEdit":false,"positionBinding":null,"visible":true},{"id":"row4Title","kind":"text","rect":[70,206,190,22],"content":"[[设置]]","fill":{"token":"ink"},"fontSize":15,"align":"left","opacity":1,"backdrop":false,"layout":false,"scroll":true,"overlay":false,"textEdit":false,"positionBinding":null,"visible":true},{"id":"row4Sub","kind":"text","rect":[70,229,190,18],"content":"[[深色模式 / 字体大小]]","fill":{"token":"muted"},"fontSize":12,"align":"left","opacity":1,"backdrop":false,"layout":false,"scroll":true,"overlay":false,"textEdit":false,"positionBinding":null,"visible":true},{"id":"rowSwitch","kind":"path","顶点引用":[36,0,64],"fill":{"token":"mint"},"stroke":{"cap":"round","join":"round","token":"pencil","width":2.05},"shadow":null,"constraints":null,"opacity":1.0,"backdrop":false,"layout":false,"scroll":false,"overlay":false,"textEdit":false,"positionBinding":null,"visible":true},{"id":"rowSwitchThumb","kind":"path","顶点引用":[37,0,64],"fill":{"token":"cloudPaper"},"stroke":{"cap":"round","join":"round","token":"pencil","width":1.6},"shadow":null,"constraints":null,"opacity":1.0,"backdrop":false,"layout":false,"scroll":false,"overlay":false,"textEdit":false,"positionBinding":null,"visible":true}],"states":["normal","hover","focused","pressed","selected","expanded","disabled"],"stateOverrides":{"disabled":{"bg":{"opacity":0.45}},"expanded":{"bg":{"stroke":{"token":"mintDeep","width":2.8}}},"focused":{"bg":{"stroke":{"token":"skyDeep","width":3.0}}},"hover":{"bg":{"stroke":{"token":"pencil","width":2.8}}},"pressed":{"bg":{"opacity":0.82}},"selected":{"bg":{"stroke":{"token":"coralDeep","width":2.8}},"row1":{"fill":{"token":"warmSoft"}}}},"variantAxes":[],"variantOverrides":{},"appear":null}
+  },
+  {
+   "种": "手绘底部导航",
+   "名": "手绘底部导航",
+   "种类": "绘制",
+   "分组": "绘制",
+   "父类": "绘制组件基类",
+   "容器": false,
+   "抽象": false,
+   "内部": false,
+   "可拖放": true,
+   "说明": "手绘底部导航",
+   "来源": "adapter_aster.py 生成",
+   "行为": [
+    {
+     "event": "selectionChanged",
+     "params": {
+      "group": "handTabs",
+      "mode": "single"
+     },
+     "primitive": "select",
+     "property": "tab"
+    },
+    {
+     "params": {
+      "order": [
+       "bg"
+      ],
+      "wrap": true
+     },
+     "primitive": "focus"
+    },
+    {
+     "primitive": "tap"
+    }
+   ],
+   "语义": {
+    "focusable": true,
+    "label": "底部导航",
+    "role": "tab",
+    "stableId": "bottom-nav",
+    "valueFrom": "tab"
+   },
+   "状态机": null,
+   "焦点序": 10,
+   "公共属性段": [
+    "前段",
+    "后段"
+   ],
+   "属性schema": [{"名":"tab","类型":"文本","原始类型":"文本","通道":"自身","默认值":"home","单位":"","分组":"绘制","可设计":true,"可读":true,"可写":true,"适用":["手绘底部导航"],"声明于":"手绘底部导航"}],
+   "事件集": [
+    {
+     "名": "被单击",
+     "签名": "被单击()"
+    },
+    {
+     "名": "选择变化",
+     "签名": "选择变化()"
+    },
+    {
+     "名": "焦点变化",
+     "签名": "焦点变化()"
+    }
+   ],
+   "默认属性": {
+    "宽度": 360,
+    "高度": 88,
+    "可见": true,
+    "可用": true
+   },
+   "示例属性": {},
+   "预览形态": "按钮",
+   "绘制预览": {"schema":"drawlib-preview/1.3","markers":[],"behaviors":[{"event":"selectionChanged","params":{"group":"handTabs","mode":"single"},"primitive":"select","property":"tab"},{"params":{"order":["bg"],"wrap":true},"primitive":"focus"},{"primitive":"tap"}],"stateMachine":null,"semantics":{"focusable":true,"label":"底部导航","role":"tab","stableId":"bottom-nav","valueFrom":"tab"},"designSize":[360,88],"layers":[{"id":"bg","kind":"path","顶点引用":[0,0,64],"fill":{"token":"paperCard"},"stroke":{"cap":"round","join":"round","token":"pencil","width":2.05},"shadow":{"blur":5.0,"dx":3,"dy":4,"opacity":0.13,"token":"shadow"},"constraints":null,"opacity":1.0,"backdrop":false,"layout":false,"scroll":false,"overlay":false,"textEdit":false,"positionBinding":null,"visible":true},{"id":"bgInner","kind":"path","顶点引用":[1,0,64],"fill":null,"stroke":{"cap":"round","join":"round","token":"pencilSoft","width":1.05},"shadow":null,"constraints":null,"opacity":0.38,"backdrop":false,"layout":false,"scroll":false,"overlay":false,"textEdit":false,"positionBinding":null,"visible":true},{"id":"bgScribble","kind":"path","顶点引用":[2,0,64],"fill":{"token":"pencilSoft"},"stroke":null,"shadow":null,"constraints":null,"opacity":0.2,"backdrop":false,"layout":false,"scroll":false,"overlay":false,"textEdit":false,"positionBinding":null,"visible":true},{"id":"homeBlob","kind":"path","顶点引用":[3,0,64],"fill":{"token":"coralSoft"},"stroke":{"cap":"round","join":"round","token":"pencil","width":2.05},"shadow":null,"constraints":null,"opacity":1.0,"backdrop":false,"layout":false,"scroll":false,"overlay":false,"textEdit":false,"positionBinding":null,"visible":true},{"id":"homeBlobHatch0","kind":"path","顶点引用":[4,0,64],"fill":{"token":"coral"},"stroke":null,"shadow":null,"constraints":null,"opacity":0.209,"backdrop":false,"layout":false,"scroll":false,"overlay":false,"textEdit":false,"positionBinding":null,"visible":true},{"id":"homeBlobHatch1","kind":"path","顶点引用":[5,0,64],"fill":{"token":"coral"},"stroke":null,"shadow":null,"constraints":null,"opacity":0.268,"backdrop":false,"layout":false,"scroll":false,"overlay":false,"textEdit":false,"positionBinding":null,"visible":true},{"id":"homeIcon","kind":"path","顶点引用":[6,0,64],"fill":{"token":"cloudPaper"},"stroke":{"cap":"round","join":"round","token":"pencil","width":1.8},"shadow":null,"constraints":null,"opacity":1.0,"backdrop":false,"layout":false,"scroll":false,"overlay":false,"textEdit":false,"positionBinding":null,"visible":true},{"id":"homeLabel","kind":"text","rect":[16,57,56,17],"content":"[[首页]]","fill":{"token":"coralDeep"},"fontSize":12,"align":"center","opacity":1,"backdrop":false,"layout":false,"scroll":false,"overlay":false,"textEdit":false,"positionBinding":null,"visible":true},{"id":"compassIcon","kind":"path","顶点引用":[8,0,64],"fill":{"token":"cloudPaper"},"stroke":{"cap":"round","join":"round","token":"pencil","width":1.8},"shadow":null,"constraints":null,"opacity":1.0,"backdrop":false,"layout":false,"scroll":false,"overlay":false,"textEdit":false,"positionBinding":null,"visible":true},{"id":"compassNeedle","kind":"path","顶点引用":[9,0,64],"fill":{"token":"coralDeep"},"stroke":null,"shadow":null,"constraints":null,"opacity":1.0,"backdrop":false,"layout":false,"scroll":false,"overlay":false,"textEdit":false,"positionBinding":null,"visible":true},{"id":"compassLabel","kind":"text","rect":[84,57,56,17],"content":"[[发现]]","fill":{"token":"ink"},"fontSize":12,"align":"center","opacity":1,"backdrop":false,"layout":false,"scroll":false,"overlay":false,"textEdit":false,"positionBinding":null,"visible":true},{"id":"plusBtn","kind":"path","顶点引用":[11,0,64],"fill":{"token":"warmSoft"},"stroke":{"cap":"round","join":"round","token":"pencil","width":2.4},"shadow":null,"constraints":null,"opacity":1.0,"backdrop":false,"layout":false,"scroll":false,"overlay":false,"textEdit":false,"positionBinding":null,"visible":true},{"id":"plusV","kind":"path","顶点引用":[12,0,64],"fill":{"token":"pencil"},"stroke":null,"shadow":null,"constraints":null,"opacity":1.0,"backdrop":false,"layout":false,"scroll":false,"overlay":false,"textEdit":false,"positionBinding":null,"visible":true},{"id":"plusH","kind":"path","顶点引用":[13,0,64],"fill":{"token":"pencil"},"stroke":null,"shadow":null,"constraints":null,"opacity":1.0,"backdrop":false,"layout":false,"scroll":false,"overlay":false,"textEdit":false,"positionBinding":null,"visible":true},{"id":"plusLabel","kind":"text","rect":[152,57,56,17],"content":"[[发布]]","fill":{"token":"ink"},"fontSize":12,"align":"center","opacity":1,"backdrop":false,"layout":false,"scroll":false,"overlay":false,"textEdit":false,"positionBinding":null,"visible":true},{"id":"heartIcon","kind":"path","顶点引用":[15,0,64],"fill":null,"stroke":{"cap":"round","join":"round","token":"pencil","width":2.0},"shadow":null,"constraints":null,"opacity":1.0,"backdrop":false,"layout":false,"scroll":false,"overlay":false,"textEdit":false,"positionBinding":null,"visible":true},{"id":"heartLabel","kind":"text","rect":[220,57,56,17],"content":"[[收藏]]","fill":{"token":"ink"},"fontSize":12,"align":"center","opacity":1,"backdrop":false,"layout":false,"scroll":false,"overlay":false,"textEdit":false,"positionBinding":null,"visible":true},{"id":"personHead","kind":"path","顶点引用":[17,0,64],"fill":{"token":"cloudPaper"},"stroke":{"cap":"round","join":"round","token":"pencil","width":1.8},"shadow":null,"constraints":null,"opacity":1.0,"backdrop":false,"layout":false,"scroll":false,"overlay":false,"textEdit":false,"positionBinding":null,"visible":true},{"id":"personBody","kind":"path","顶点引用":[18,0,64],"fill":{"token":"skySoft"},"stroke":{"cap":"round","join":"round","token":"pencil","width":1.8},"shadow":null,"constraints":null,"opacity":1.0,"backdrop":false,"layout":false,"scroll":false,"overlay":false,"textEdit":false,"positionBinding":null,"visible":true},{"id":"personLabel","kind":"text","rect":[288,57,56,17],"content":"[[我的]]","fill":{"token":"ink"},"fontSize":12,"align":"center","opacity":1,"backdrop":false,"layout":false,"scroll":false,"overlay":false,"textEdit":false,"positionBinding":null,"visible":true},{"id":"homeDot","kind":"path","顶点引用":[20,0,64],"fill":{"token":"warm"},"stroke":{"cap":"round","join":"round","token":"pencil","width":1.2},"shadow":null,"constraints":null,"opacity":1.0,"backdrop":false,"layout":false,"scroll":false,"overlay":false,"textEdit":false,"positionBinding":null,"visible":true}],"states":["normal","hover","focused","pressed","selected","expanded","disabled"],"stateOverrides":{"disabled":{"bg":{"opacity":0.45}},"expanded":{"bg":{"stroke":{"token":"mintDeep","width":2.8}}},"focused":{"bg":{"stroke":{"token":"skyDeep","width":3.0}}},"hover":{"bg":{"stroke":{"token":"pencil","width":2.8}}},"pressed":{"bg":{"opacity":0.82}},"selected":{"bg":{"stroke":{"token":"coralDeep","width":2.8}},"homeBlob":{"opacity":1}}},"variantAxes":[],"variantOverrides":{},"appear":null}
+  },
+  {
+   "种": "手绘徽标",
+   "名": "手绘徽标",
+   "种类": "绘制",
+   "分组": "绘制",
+   "父类": "绘制组件基类",
+   "容器": false,
+   "抽象": false,
+   "内部": false,
+   "可拖放": true,
+   "说明": "手绘徽标",
+   "来源": "adapter_aster.py 生成",
+   "行为": [
+    {
+     "event": "selectionChanged",
+     "params": {
+      "mode": "toggle"
+     },
+     "primitive": "select",
+     "property": "selected"
+    },
+    {
+     "params": {
+      "order": [
+       "bg"
+      ],
+      "wrap": true
+     },
+     "primitive": "focus"
+    },
+    {
+     "primitive": "tap"
+    }
+   ],
+   "语义": {
+    "focusable": true,
+    "labelFrom": "text",
+    "role": "button",
+    "stableId": "hand-badge",
+    "valueFrom": "selected"
+   },
+   "状态机": null,
+   "焦点序": 11,
+   "公共属性段": [
+    "前段",
+    "后段"
+   ],
+   "属性schema": [{"名":"文字","类型":"文本","原始类型":"文本","通道":"自身","默认值":"NEW","单位":"","分组":"绘制","可设计":true,"可读":true,"可写":true,"适用":["手绘徽标"],"声明于":"手绘徽标"},{"名":"count","类型":"文本","原始类型":"文本","通道":"自身","默认值":"3","单位":"","分组":"绘制","可设计":true,"可读":true,"可写":true,"适用":["手绘徽标"],"声明于":"手绘徽标"},{"名":"色调","类型":"文本","原始类型":"文本","通道":"自身","默认值":"coral","单位":"","分组":"变体","可设计":true,"可读":true,"可写":true,"可选值":["coral","warm","mint","sky","outline"],"适用":["手绘徽标"],"声明于":"手绘徽标"}],
+   "事件集": [
+    {
+     "名": "被单击",
+     "签名": "被单击()"
+    },
+    {
+     "名": "选择变化",
+     "签名": "选择变化()"
+    }
+   ],
+   "默认属性": {
+    "宽度": 200,
+    "高度": 64,
+    "可见": true,
+    "可用": true
+   },
+   "示例属性": {},
+   "预览形态": "按钮",
+   "绘制预览": {"schema":"drawlib-preview/1.3","markers":[],"behaviors":[{"event":"selectionChanged","params":{"mode":"toggle"},"primitive":"select","property":"selected"},{"params":{"order":["bg"],"wrap":true},"primitive":"focus"},{"primitive":"tap"}],"stateMachine":null,"semantics":{"focusable":true,"labelFrom":"text","role":"button","stableId":"hand-badge","valueFrom":"selected"},"designSize":[200,64],"layers":[{"id":"bg","kind":"path","顶点引用":[0,0,64],"fill":{"token":"coralSoft"},"stroke":{"cap":"round","join":"round","token":"pencil","width":2.05},"shadow":null,"constraints":null,"opacity":1.0,"backdrop":false,"layout":false,"scroll":false,"overlay":false,"textEdit":false,"positionBinding":null,"visible":true},{"id":"bgHatch0","kind":"path","顶点引用":[1,0,64],"fill":{"token":"coral"},"stroke":null,"shadow":null,"constraints":null,"opacity":0.221,"backdrop":false,"layout":false,"scroll":false,"overlay":false,"textEdit":false,"positionBinding":null,"visible":true},{"id":"bgHatch1","kind":"path","顶点引用":[2,0,64],"fill":{"token":"coral"},"stroke":null,"shadow":null,"constraints":null,"opacity":0.251,"backdrop":false,"layout":false,"scroll":false,"overlay":false,"textEdit":false,"positionBinding":null,"visible":true},{"id":"bgHatch2","kind":"path","顶点引用":[3,0,64],"fill":{"token":"coral"},"stroke":null,"shadow":null,"constraints":null,"opacity":0.219,"backdrop":false,"layout":false,"scroll":false,"overlay":false,"textEdit":false,"positionBinding":null,"visible":true},{"id":"bgInner","kind":"path","顶点引用":[4,0,64],"fill":null,"stroke":{"cap":"round","join":"round","token":"pencilSoft","width":1.05},"shadow":null,"constraints":null,"opacity":0.38,"backdrop":false,"layout":false,"scroll":false,"overlay":false,"textEdit":false,"positionBinding":null,"visible":true},{"id":"label","kind":"text","rect":[12,21,84,22],"content":"内部文字","fill":{"token":"onCoral"},"fontSize":13,"align":"center","opacity":1,"backdrop":false,"layout":false,"scroll":false,"overlay":false,"textEdit":false,"positionBinding":null,"visible":true},{"id":"starDoodle","kind":"path","顶点引用":[6,0,64],"fill":{"token":"warm"},"stroke":{"cap":"round","join":"round","token":"pencil","width":1.1},"shadow":null,"constraints":null,"opacity":1.0,"backdrop":false,"layout":false,"scroll":false,"overlay":false,"textEdit":false,"positionBinding":null,"visible":true},{"id":"bell","kind":"path","顶点引用":[7,0,64],"fill":{"token":"pencil"},"stroke":null,"shadow":null,"constraints":null,"opacity":1,"backdrop":false,"layout":false,"scroll":false,"overlay":false,"textEdit":false,"positionBinding":null,"visible":true},{"id":"countDot","kind":"path","顶点引用":[8,0,64],"fill":{"token":"coral"},"stroke":{"cap":"round","join":"round","token":"pencil","width":1.6},"shadow":null,"constraints":null,"opacity":1.0,"backdrop":false,"layout":false,"scroll":false,"overlay":false,"textEdit":false,"positionBinding":null,"visible":true},{"id":"countLabel","kind":"text","rect":[162,15,26,18],"content":"内部count","fill":{"token":"onCoral"},"fontSize":13,"align":"center","opacity":1,"backdrop":false,"layout":false,"scroll":false,"overlay":false,"textEdit":false,"positionBinding":null,"visible":true}],"states":["normal","hover","focused","pressed","selected","expanded","disabled"],"stateOverrides":{"disabled":{"bg":{"opacity":0.45}},"expanded":{"bg":{"stroke":{"token":"mintDeep","width":2.8}}},"focused":{"bg":{"stroke":{"token":"skyDeep","width":3.0}}},"hover":{"bg":{"stroke":{"token":"pencil","width":2.8}}},"pressed":{"bg":{"opacity":0.82}},"selected":{"bg":{"stroke":{"token":"coralDeep","width":3.0}}}},"variantAxes":[{"default":"coral","id":"tone","values":["coral","warm","mint","sky","outline"]}],"variantOverrides":{"tone":{"coral":{"bg":{"fill":{"token":"coralSoft"}},"label":{"fill":{"token":"onCoral"}}},"mint":{"bg":{"fill":{"token":"mintSoft"}},"label":{"fill":{"token":"ink"}}},"outline":{"bg":{"fill":{"token":"paperCard"}},"bgHatch0":{"opacity":0},"bgHatch1":{"opacity":0},"bgHatch2":{"opacity":0},"label":{"fill":{"token":"ink"}}},"sky":{"bg":{"fill":{"token":"skySoft"}},"label":{"fill":{"token":"ink"}}},"warm":{"bg":{"fill":{"token":"warmSoft"}},"label":{"fill":{"token":"ink"}}}}},"appear":{"durationMs":320,"motion":"gentleSpring","keyframes":[{"at":0,"layers":{"bg":{"born":"seed","seed":[63,32]}}},{"at":1,"layers":{"bg":{"rest":true}}}]}}
+  },
+  {
+   "种": "手绘下拉列表框",
+   "名": "手绘下拉列表框",
+   "种类": "绘制",
+   "分组": "绘制",
+   "父类": "绘制组件基类",
+   "容器": false,
+   "抽象": false,
+   "内部": false,
+   "可拖放": true,
+   "说明": "手绘下拉列表框",
+   "来源": "adapter_aster.py 生成",
+   "行为": [
+    {
+     "event": "selectionChanged",
+     "params": {
+      "group": "handDropdown",
+      "mode": "single"
+     },
+     "primitive": "select",
+     "property": "value"
+    },
+    {
+     "event": "overlayChanged",
+     "params": {
+      "anchor": "bg",
+      "closeOnEvents": [
+       "option1",
+       "option2",
+       "option3",
+       "option4"
+      ],
+      "content": [
+       "panel",
+       "panelInner",
+       "panelScribble",
+       "panelGrain0",
+       "panelGrain1",
+       "panelGrain2",
+       "panelGrain3",
+       "panelGrain4",
+       "panelGrain5",
+       "panelGrain6",
+       "tape",
+       "panelStar",
+       "option1",
+       "option1Dot",
+       "option1Label",
+       "option2",
+       "option2Hatch0",
+       "option2Hatch1",
+       "option2Hatch2",
+       "option2Dot",
+       "option2Label",
+       "selCheck",
+       "option3",
+       "option3Dot",
+       "option3Label",
+       "option4",
+       "option4Dot",
+       "option4Label"
+      ],
+      "dismissOnBack": true,
+      "dismissOnOutside": true,
+      "focusTrap": false,
+      "kind": "popup",
+      "modal": false
+     },
+     "primitive": "overlay",
+     "property": "expanded"
+    },
+    {
+     "params": {
+      "order": [
+       "bg",
+       "option1",
+       "option2",
+       "option3",
+       "option4"
+      ],
+      "wrap": true
+     },
+     "primitive": "focus"
+    },
+    {
+     "primitive": "tap"
+    }
+   ],
+   "语义": {
+    "focusable": true,
+    "label": "下拉列表框",
+    "role": "button",
+    "stableId": "dropdown",
+    "valueFrom": "value"
+   },
+   "状态机": {
+    "initial": "collapsed",
+    "transitions": [
+     {
+      "animation": "expand",
+      "from": "collapsed",
+      "to": "expanded",
+      "trigger": "toggle"
+     },
+     {
+      "animation": "expand",
+      "from": "expanded",
+      "to": "collapsed",
+      "trigger": "toggle"
+     }
+    ]
+   },
+   "焦点序": 12,
+   "公共属性段": [
+    "前段",
+    "后段"
+   ],
+   "属性schema": [{"名":"文字","类型":"文本","原始类型":"文本","通道":"自身","默认值":"薄荷汽水","单位":"","分组":"绘制","可设计":true,"可读":true,"可写":true,"适用":["手绘下拉列表框"],"声明于":"手绘下拉列表框"},{"名":"值","类型":"文本","原始类型":"文本","通道":"自身","默认值":"薄荷汽水","单位":"","分组":"绘制","可设计":true,"可读":true,"可写":true,"适用":["手绘下拉列表框"],"声明于":"手绘下拉列表框"},{"名":"展开进度","类型":"小数","原始类型":"小数","通道":"自身","默认值":0,"单位":"","分组":"绘制","可设计":true,"可读":true,"可写":true,"适用":["手绘下拉列表框"],"声明于":"手绘下拉列表框"}],
+   "事件集": [
+    {
+     "名": "被单击",
+     "签名": "被单击()"
+    },
+    {
+     "名": "选择变化",
+     "签名": "选择变化()"
+    },
+    {
+     "名": "浮层变化",
+     "签名": "浮层变化()"
+    },
+    {
+     "名": "焦点变化",
+     "签名": "焦点变化()"
+    },
+    {
+     "名": "option1",
+     "签名": "option1()"
+    },
+    {
+     "名": "option2",
+     "签名": "option2()"
+    },
+    {
+     "名": "option3",
+     "签名": "option3()"
+    },
+    {
+     "名": "option4",
+     "签名": "option4()"
+    }
+   ],
+   "默认属性": {
+    "宽度": 320,
+    "高度": 264,
+    "可见": true,
+    "可用": true
+   },
+   "示例属性": {},
+   "预览形态": "按钮",
+   "绘制预览": {"schema":"drawlib-preview/1.3","markers":["overlay"],"behaviors":[{"event":"selectionChanged","params":{"group":"handDropdown","mode":"single"},"primitive":"select","property":"value"},{"event":"overlayChanged","params":{"anchor":"bg","closeOnEvents":["option1","option2","option3","option4"],"content":["panel","panelInner","panelScribble","panelGrain0","panelGrain1","panelGrain2","panelGrain3","panelGrain4","panelGrain5","panelGrain6","tape","panelStar","option1","option1Dot","option1Label","option2","option2Hatch0","option2Hatch1","option2Hatch2","option2Dot","option2Label","selCheck","option3","option3Dot","option3Label","option4","option4Dot","option4Label"],"dismissOnBack":true,"dismissOnOutside":true,"focusTrap":false,"kind":"popup","modal":false},"primitive":"overlay","property":"expanded"},{"params":{"order":["bg","option1","option2","option3","option4"],"wrap":true},"primitive":"focus"},{"primitive":"tap"}],"stateMachine":{"initial":"collapsed","transitions":[{"animation":"expand","from":"collapsed","to":"expanded","trigger":"toggle"},{"animation":"expand","from":"expanded","to":"collapsed","trigger":"toggle"}]},"semantics":{"focusable":true,"label":"下拉列表框","role":"button","stableId":"dropdown","valueFrom":"value"},"designSize":[320,264],"layers":[{"id":"bg","kind":"path","顶点引用":[0,0,64],"fill":{"token":"paperCard"},"stroke":{"cap":"round","join":"round","token":"pencil","width":2.05},"shadow":{"blur":5.0,"dx":3,"dy":4,"opacity":0.13,"token":"shadow"},"constraints":null,"opacity":1.0,"backdrop":false,"layout":false,"scroll":false,"overlay":false,"textEdit":false,"positionBinding":null,"visible":true},{"id":"bgInner","kind":"path","顶点引用":[1,0,64],"fill":null,"stroke":{"cap":"round","join":"round","token":"pencilSoft","width":1.05},"shadow":null,"constraints":null,"opacity":0.38,"backdrop":false,"layout":false,"scroll":false,"overlay":false,"textEdit":false,"positionBinding":null,"visible":true},{"id":"bgScribble","kind":"path","顶点引用":[2,0,64],"fill":{"token":"pencilSoft"},"stroke":null,"shadow":null,"constraints":null,"opacity":0.2,"backdrop":false,"layout":false,"scroll":false,"overlay":false,"textEdit":false,"positionBinding":null,"visible":true},{"id":"selDot","kind":"path","顶点引用":[3,0,64],"fill":{"token":"mintSoft"},"stroke":{"cap":"round","join":"round","token":"pencil","width":1.8},"shadow":null,"constraints":null,"opacity":1.0,"backdrop":false,"layout":false,"scroll":false,"overlay":false,"textEdit":false,"positionBinding":null,"visible":true},{"id":"selStar","kind":"path","顶点引用":[4,0,64],"fill":{"token":"warm"},"stroke":{"cap":"round","join":"round","token":"pencil","width":1.0},"shadow":null,"constraints":null,"opacity":1.0,"backdrop":false,"layout":false,"scroll":false,"overlay":false,"textEdit":false,"positionBinding":null,"visible":true},{"id":"label","kind":"text","rect":[56,18,196,24],"content":"内部文字","fill":{"token":"ink"},"fontSize":15,"align":"left","opacity":1,"backdrop":false,"layout":false,"scroll":false,"overlay":false,"textEdit":false,"positionBinding":null,"visible":true},{"id":"labelWave","kind":"path","顶点引用":[6,0,64],"fill":{"token":"coral"},"stroke":null,"shadow":null,"constraints":null,"opacity":0.7,"backdrop":false,"layout":false,"scroll":false,"overlay":false,"textEdit":false,"positionBinding":null,"visible":true},{"id":"chevronDown","kind":"path","顶点引用":[7,0,64],"fill":{"token":"pencil"},"stroke":null,"shadow":null,"constraints":null,"opacity":1.0,"backdrop":false,"layout":false,"scroll":false,"overlay":false,"textEdit":false,"positionBinding":null,"visible":true},{"id":"chevronUp","kind":"path","顶点引用":[8,0,64],"fill":{"token":"pencil"},"stroke":null,"shadow":null,"constraints":null,"opacity":0.0,"backdrop":false,"layout":false,"scroll":false,"overlay":false,"textEdit":false,"positionBinding":null,"visible":true},{"id":"panel","kind":"path","顶点引用":[9,0,64],"fill":{"token":"paperCard"},"stroke":{"cap":"round","join":"round","token":"pencil","width":2.05},"shadow":{"blur":5.0,"dx":3,"dy":4,"opacity":0.13,"token":"shadow"},"constraints":null,"opacity":1.0,"backdrop":false,"layout":false,"scroll":false,"overlay":true,"textEdit":false,"positionBinding":null,"visible":true},{"id":"panelInner","kind":"path","顶点引用":[10,0,64],"fill":null,"stroke":{"cap":"round","join":"round","token":"pencilSoft","width":1.05},"shadow":null,"constraints":null,"opacity":0.38,"backdrop":false,"layout":false,"scroll":false,"overlay":true,"textEdit":false,"positionBinding":null,"visible":true},{"id":"panelScribble","kind":"path","顶点引用":[11,0,64],"fill":{"token":"pencilSoft"},"stroke":null,"shadow":null,"constraints":null,"opacity":0.2,"backdrop":false,"layout":false,"scroll":false,"overlay":true,"textEdit":false,"positionBinding":null,"visible":true},{"id":"panelGrain0","kind":"path","顶点引用":[12,0,64],"fill":{"token":"pencilSoft"},"stroke":null,"shadow":null,"constraints":null,"opacity":0.134,"backdrop":false,"layout":false,"scroll":false,"overlay":true,"textEdit":false,"positionBinding":null,"visible":true},{"id":"panelGrain1","kind":"path","顶点引用":[13,0,64],"fill":{"token":"pencilSoft"},"stroke":null,"shadow":null,"constraints":null,"opacity":0.104,"backdrop":false,"layout":false,"scroll":false,"overlay":true,"textEdit":false,"positionBinding":null,"visible":true},{"id":"panelGrain2","kind":"path","顶点引用":[14,0,64],"fill":{"token":"pencilSoft"},"stroke":null,"shadow":null,"constraints":null,"opacity":0.129,"backdrop":false,"layout":false,"scroll":false,"overlay":true,"textEdit":false,"positionBinding":null,"visible":true},{"id":"panelGrain3","kind":"path","顶点引用":[15,0,64],"fill":{"token":"pencilSoft"},"stroke":null,"shadow":null,"constraints":null,"opacity":0.157,"backdrop":false,"layout":false,"scroll":false,"overlay":true,"textEdit":false,"positionBinding":null,"visible":true},{"id":"panelGrain4","kind":"path","顶点引用":[16,0,64],"fill":{"token":"pencilSoft"},"stroke":null,"shadow":null,"constraints":null,"opacity":0.131,"backdrop":false,"layout":false,"scroll":false,"overlay":true,"textEdit":false,"positionBinding":null,"visible":true},{"id":"panelGrain5","kind":"path","顶点引用":[17,0,64],"fill":{"token":"pencilSoft"},"stroke":null,"shadow":null,"constraints":null,"opacity":0.149,"backdrop":false,"layout":false,"scroll":false,"overlay":true,"textEdit":false,"positionBinding":null,"visible":true},{"id":"panelGrain6","kind":"path","顶点引用":[18,0,64],"fill":{"token":"pencilSoft"},"stroke":null,"shadow":null,"constraints":null,"opacity":0.155,"backdrop":false,"layout":false,"scroll":false,"overlay":true,"textEdit":false,"positionBinding":null,"visible":true},{"id":"tape","kind":"path","顶点引用":[19,0,64],"fill":{"token":"warm"},"stroke":{"cap":"round","join":"round","token":"pencilSoft","width":1.2},"shadow":null,"constraints":null,"opacity":0.75,"backdrop":false,"layout":false,"scroll":false,"overlay":true,"textEdit":false,"positionBinding":null,"visible":true},{"id":"panelStar","kind":"path","顶点引用":[20,0,64],"fill":{"token":"warm"},"stroke":{"cap":"round","join":"round","token":"pencil","width":1.1},"shadow":null,"constraints":null,"opacity":1.0,"backdrop":false,"layout":false,"scroll":false,"overlay":true,"textEdit":false,"positionBinding":null,"visible":true},{"id":"option1","kind":"path","顶点引用":[21,0,64],"fill":{"token":"paper"},"stroke":{"cap":"round","join":"round","token":"pencil","width":2.05},"shadow":null,"constraints":null,"opacity":1.0,"backdrop":false,"layout":false,"scroll":false,"overlay":true,"textEdit":false,"positionBinding":null,"visible":true},{"id":"option1Dot","kind":"path","顶点引用":[22,0,64],"fill":{"token":"skySoft"},"stroke":{"cap":"round","join":"round","token":"pencil","width":1.5},"shadow":null,"constraints":null,"opacity":1.0,"backdrop":false,"layout":false,"scroll":false,"overlay":true,"textEdit":false,"positionBinding":null,"visible":true},{"id":"option1Label","kind":"text","rect":[56,83,180,22],"content":"[[纸飞机]]","fill":{"token":"ink"},"fontSize":15,"align":"left","opacity":1,"backdrop":false,"layout":false,"scroll":false,"overlay":true,"textEdit":false,"positionBinding":null,"visible":true},{"id":"option2","kind":"path","顶点引用":[24,0,64],"fill":{"token":"mintSoft"},"stroke":{"cap":"round","join":"round","token":"pencil","width":2.05},"shadow":null,"constraints":null,"opacity":1.0,"backdrop":false,"layout":false,"scroll":false,"overlay":true,"textEdit":false,"positionBinding":null,"visible":true},{"id":"option2Hatch0","kind":"path","顶点引用":[25,0,64],"fill":{"token":"mint"},"stroke":null,"shadow":null,"constraints":null,"opacity":0.278,"backdrop":false,"layout":false,"scroll":false,"overlay":true,"textEdit":false,"positionBinding":null,"visible":true},{"id":"option2Hatch1","kind":"path","顶点引用":[26,0,64],"fill":{"token":"mint"},"stroke":null,"shadow":null,"constraints":null,"opacity":0.273,"backdrop":false,"layout":false,"scroll":false,"overlay":true,"textEdit":false,"positionBinding":null,"visible":true},{"id":"option2Hatch2","kind":"path","顶点引用":[27,0,64],"fill":{"token":"mint"},"stroke":null,"shadow":null,"constraints":null,"opacity":0.275,"backdrop":false,"layout":false,"scroll":false,"overlay":true,"textEdit":false,"positionBinding":null,"visible":true},{"id":"option2Dot","kind":"path","顶点引用":[28,0,64],"fill":{"token":"mintSoft"},"stroke":{"cap":"round","join":"round","token":"pencil","width":1.5},"shadow":null,"constraints":null,"opacity":1.0,"backdrop":false,"layout":false,"scroll":false,"overlay":true,"textEdit":false,"positionBinding":null,"visible":true},{"id":"option2Label","kind":"text","rect":[56,127,180,22],"content":"[[薄荷汽水]]","fill":{"token":"ink"},"fontSize":15,"align":"left","opacity":1,"backdrop":false,"layout":false,"scroll":false,"overlay":true,"textEdit":false,"positionBinding":null,"visible":true},{"id":"selCheck","kind":"path","顶点引用":[30,0,64],"fill":{"token":"mintDeep"},"stroke":null,"shadow":null,"constraints":null,"opacity":1.0,"backdrop":false,"layout":false,"scroll":false,"overlay":true,"textEdit":false,"positionBinding":null,"visible":true},{"id":"option3","kind":"path","顶点引用":[31,0,64],"fill":{"token":"paper"},"stroke":{"cap":"round","join":"round","token":"pencil","width":2.05},"shadow":null,"constraints":null,"opacity":1.0,"backdrop":false,"layout":false,"scroll":false,"overlay":true,"textEdit":false,"positionBinding":null,"visible":true},{"id":"option3Dot","kind":"path","顶点引用":[32,0,64],"fill":{"token":"coralSoft"},"stroke":{"cap":"round","join":"round","token":"pencil","width":1.5},"shadow":null,"constraints":null,"opacity":1.0,"backdrop":false,"layout":false,"scroll":false,"overlay":true,"textEdit":false,"positionBinding":null,"visible":true},{"id":"option3Label","kind":"text","rect":[56,171,180,22],"content":"[[小熊软糖]]","fill":{"token":"ink"},"fontSize":15,"align":"left","opacity":1,"backdrop":false,"layout":false,"scroll":false,"overlay":true,"textEdit":false,"positionBinding":null,"visible":true},{"id":"option4","kind":"path","顶点引用":[34,0,64],"fill":{"token":"paper"},"stroke":{"cap":"round","join":"round","token":"pencil","width":2.05},"shadow":null,"constraints":null,"opacity":1.0,"backdrop":false,"layout":false,"scroll":false,"overlay":true,"textEdit":false,"positionBinding":null,"visible":true},{"id":"option4Dot","kind":"path","顶点引用":[35,0,64],"fill":{"token":"warmSoft"},"stroke":{"cap":"round","join":"round","token":"pencil","width":1.5},"shadow":null,"constraints":null,"opacity":1.0,"backdrop":false,"layout":false,"scroll":false,"overlay":true,"textEdit":false,"positionBinding":null,"visible":true},{"id":"option4Label","kind":"text","rect":[56,215,180,22],"content":"[[星星贴纸]]","fill":{"token":"ink"},"fontSize":15,"align":"left","opacity":1,"backdrop":false,"layout":false,"scroll":false,"overlay":true,"textEdit":false,"positionBinding":null,"visible":true}],"states":["normal","hover","focused","pressed","selected","expanded","disabled"],"stateOverrides":{"disabled":{"bg":{"opacity":0.45},"chevronDown":{"opacity":0.4},"label":{"opacity":0.5}},"expanded":{"bg":{"stroke":{"token":"mintDeep","width":2.8}},"chevronDown":{"opacity":0},"chevronUp":{"opacity":1}},"focused":{"bg":{"stroke":{"token":"skyDeep","width":3.0}}},"hover":{"bg":{"stroke":{"token":"pencil","width":2.8}}},"pressed":{"bg":{"opacity":0.82}},"selected":{"bg":{"stroke":{"token":"coralDeep","width":2.8}}}},"variantAxes":[],"variantOverrides":{},"appear":null}
+  }
+ ]
+}

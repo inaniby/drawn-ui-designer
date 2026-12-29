@@ -1,0 +1,52 @@
+{
+ "name": "手绘风UI库",
+ "version": "1.0.0",
+ "schemaVersion": 1,
+ "package": "绘制.handdrawn_lib",
+ "testEntry": "源代码/初始代码.t（测试入口，制作绳包打包排除）",
+ "layout": "工程根/{lib.json,绳包.json,README.md,组件元数据.json,源代码/*.t}（内核并入源代码单包）",
+ "sourceModel": {
+  "id": "handdrawn-lib",
+  "schema": "drawlib/1.3"
+ },
+ "componentCount": 14,
+ "paletteCount": 14,
+ "dependencies": [],
+ "files": [
+  {
+   "path": "README.md",
+   "bytes": 533,
+   "sha256": "e2e4e8bc5916479abd60caccad0d916cc904dee3198bdd0724af0fd700b6b30f"
+  },
+  {
+   "path": "lib.json",
+   "bytes": 198,
+   "sha256": "bbebd54da353f8656364a2d77581902fe630bcc29e1e9f9283756073cb13a58b"
+  },
+  {
+   "path": "源代码/内核.t",
+   "bytes": 297592,
+   "sha256": "7caff27f10be89acab581885dbe7f87dbd4fabdc3d84c527828ddf9355775d79"
+  },
+  {
+   "path": "源代码/初始代码.t",
+   "bytes": 2132,
+   "sha256": "9ee29c587c74aac0c287cfbb1808ce5f60346fd71703f5fb1839280d238af337"
+  },
+  {
+   "path": "源代码/字形.t",
+   "bytes": 26691,
+   "sha256": "7ddb2c15fcff6bb71156d8b3f77627537fe1b139ad338be5b2974513076ce713"
+  },
+  {
+   "path": "源代码/组件.t",
+   "bytes": 267931,
+   "sha256": "41e4d0eabde294c4096990e8a1b35719b4f6106e0a223c17cb6214c03b3201a9"
+  },
+  {
+   "path": "组件元数据.json",
+   "bytes": 134661,
+   "sha256": "c3ac17417ff3c0fae62a1ace444d562d105d04bb6d689566dfd032417ae25071"
+  }
+ ]
+}

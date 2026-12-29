@@ -1,0 +1,52 @@
+{
+ "name": "国风UI库",
+ "version": "1.0.0",
+ "schemaVersion": 1,
+ "package": "绘制.guofeng_lib",
+ "testEntry": "源代码/初始代码.t（测试入口，制作绳包打包排除）",
+ "layout": "绳包/国风UI库/{lib.json,绳包.json,README.md,组件元数据.json,源代码/*.t}",
+ "sourceModel": {
+  "id": "guofeng-lib",
+  "schema": "drawlib/1.3"
+ },
+ "componentCount": 14,
+ "paletteCount": 14,
+ "dependencies": [],
+ "files": [
+  {
+   "path": "README.md",
+   "bytes": 453,
+   "sha256": "64ef8f528c04b0cf5cdf9fe6ed9fd72a0f3b746d7e72513eeecd6858fba9b40b"
+  },
+  {
+   "path": "lib.json",
+   "bytes": 190,
+   "sha256": "df821f3e99aa51e6868846d6d4edbf8d7ca99e10194537830f53a8d8c0f8314a"
+  },
+  {
+   "path": "源代码/内核.t",
+   "bytes": 262237,
+   "sha256": "3edc771aeebbbe04999451af00023afc42b9e1c0650a2288807030dfa41c8672"
+  },
+  {
+   "path": "源代码/初始代码.t",
+   "bytes": 2110,
+   "sha256": "24318a1718f51d6373080d7517fe5e07378537f499bcb1473f2c9c4ac2c9920e"
+  },
+  {
+   "path": "源代码/字形.t",
+   "bytes": 25905,
+   "sha256": "ad06d5b9afb60b3719d45f1e1f2ab8a05733fe0daad872503eaeab695d7cc539"
+  },
+  {
+   "path": "源代码/组件.t",
+   "bytes": 199156,
+   "sha256": "8baa96167fa9ea55d3a96d63f5443c4604110c4484df7967c6165e95029950b5"
+  },
+  {
+   "path": "组件元数据.json",
+   "bytes": 126849,
+   "sha256": "6dd8f9d9100a2dd5975105e5f3ca872a3b985544ed348ca6eac8b476487b7710"
+  }
+ ]
+}

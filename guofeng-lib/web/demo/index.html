@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>国风UI库 · Web Canvas 演示</title>
+<style>body{font-family:system-ui,sans-serif;margin:24px;background:#eef1f6}
+section{background:#fff;border-radius:16px;padding:16px;margin:16px 0}
+canvas{display:block;max-width:100%}small{color:#888}
+.log{color:#1763eb;min-height:1.2em;font-size:13px}</style></head>
+<body><h1>国风UI库 v1.0.0</h1>
+<p>drawlib 中立模型经 Web Canvas 适配器生成；点按/拖动/滚动/键盘/输入法均可交互。</p>
+<section><h2>国风标题栏 <small>guofeng-topbar</small></h2><canvas data-component="guofeng-topbar"></canvas><p class="log" id="log-guofeng-topbar"></p></section>
+<section><h2>国风搜索框 <small>guofeng-search</small></h2><canvas data-component="guofeng-search"></canvas><p class="log" id="log-guofeng-search"></p></section>
+<section><h2>云纹按钮 <small>guofeng-button</small></h2><canvas data-component="guofeng-button"></canvas><p class="log" id="log-guofeng-button"></p></section>
+<section><h2>卷轴卡片 <small>guofeng-scroll-card</small></h2><canvas data-component="guofeng-scroll-card"></canvas><p class="log" id="log-guofeng-scroll-card"></p></section>
+<section><h2>祥云开关 <small>guofeng-switch</small></h2><canvas data-component="guofeng-switch"></canvas><p class="log" id="log-guofeng-switch"></p></section>
+<section><h2>玉佩滑杆 <small>guofeng-slider</small></h2><canvas data-component="guofeng-slider"></canvas><p class="log" id="log-guofeng-slider"></p></section>
+<section><h2>竹节进度 <small>guofeng-progress</small></h2><canvas data-component="guofeng-progress"></canvas><p class="log" id="log-guofeng-progress"></p></section>
+<section><h2>梅花单选 <small>guofeng-radio</small></h2><canvas data-component="guofeng-radio"></canvas><p class="log" id="log-guofeng-radio"></p></section>
+<section><h2>窗棂对话框 <small>guofeng-dialog</small></h2><canvas data-component="guofeng-dialog"></canvas><p class="log" id="log-guofeng-dialog"></p></section>
+<section><h2>国风列表行 <small>guofeng-list-row</small></h2><canvas data-component="guofeng-list-row"></canvas><p class="log" id="log-guofeng-list-row"></p></section>
+<section><h2>山水底栏 <small>guofeng-tabbar</small></h2><canvas data-component="guofeng-tabbar"></canvas><p class="log" id="log-guofeng-tabbar"></p></section>
+<section><h2>国风徽标 <small>guofeng-badge</small></h2><canvas data-component="guofeng-badge"></canvas><p class="log" id="log-guofeng-badge"></p></section>
+<section><h2>国风下拉列表框 <small>guofeng-dropdown</small></h2><canvas data-component="guofeng-dropdown"></canvas><p class="log" id="log-guofeng-dropdown"></p></section>
+<script type="module">
+import lib from "../src/index.js";
+for (const canvas of document.querySelectorAll("canvas[data-component]")) {
+  const id = canvas.dataset.component;
+  lib.mount(canvas, id, { onEvent: e => {
+    document.getElementById("log-" + id).textContent =
+      e.event + " = " + JSON.stringify(e.value);
+  } });
+}
+</script></body></html>

@@ -1,0 +1,45 @@
+{
+  "name": "guofeng-lib-web",
+  "version": "1.0.0",
+  "description": "国风UI库（drawlib Web Canvas 生成库）",
+  "type": "module",
+  "main": "src/index.js",
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "dependencies": {},
+  "drawlib": {
+    "schema": "drawlib/1.3",
+    "adapter": "web-canvas/1",
+    "components": [
+      "guofeng-topbar",
+      "guofeng-search",
+      "guofeng-button",
+      "guofeng-scroll-card",
+      "guofeng-switch",
+      "guofeng-slider",
+      "guofeng-progress",
+      "guofeng-radio",
+      "guofeng-dialog",
+      "guofeng-list-row",
+      "guofeng-tabbar",
+      "guofeng-badge",
+      "guofeng-dropdown"
+    ],
+    "examples": [
+      "guofeng-topbar",
+      "guofeng-search",
+      "guofeng-button",
+      "guofeng-scroll-card",
+      "guofeng-switch",
+      "guofeng-slider",
+      "guofeng-progress",
+      "guofeng-radio",
+      "guofeng-dialog",
+      "guofeng-list-row",
+      "guofeng-tabbar",
+      "guofeng-badge",
+      "guofeng-dropdown"
+    ]
+  }
+}
